@@ -138,7 +138,7 @@ const AmenitiesIconGrid = ({ project }) => {
             <div className="lux-container">
 
                 {/* Section Header */}
-                <div className="text-center mb-16 animate-fade-up">
+                <div className="text-center mb-10 sm:mb-16 animate-fade-up">
                     <span className="text-gold uppercase tracking-[0.3em] text-[12px] sm:text-[13px] font-bold mb-3 block">
                         WORLD-CLASS LIVING
                     </span>
@@ -150,34 +150,34 @@ const AmenitiesIconGrid = ({ project }) => {
                     </p>
                 </div>
 
-                {/* 12 Amenities Grid (3x4) */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 animate-fade-up animate-delay-1">
+                {/* 12 Amenities Grid (2 per row on mobile, 2 on sm, 3 on lg, 4 on xl) */}
+                <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6 animate-fade-up animate-delay-1">
                     {majorAmenities.map((amenity, index) => (
                         <div
                             key={index}
                             onClick={() => setIsModalOpen(true)}
-                            className="p-6 rounded-xl border border-gray-100 bg-[#fff0f5]/30 hover:bg-white hover:border-gold/40 hover:shadow-xl transition-all duration-500 flex flex-col justify-between group cursor-pointer"
+                            className="p-3.5 sm:p-6 rounded-xl border border-pink-100 bg-[#fff0f5]/35 hover:bg-white hover:border-gold/40 hover:shadow-xl transition-all duration-500 flex flex-col justify-between group cursor-pointer"
                         >
                             <div>
-                                <div className="flex items-center justify-between mb-4">
-                                    <div className="w-14 h-14 rounded-lg bg-white shadow-xs border border-gray-100 flex items-center justify-center text-gold group-hover:scale-110 group-hover:bg-gold group-hover:text-white transition-all duration-500">
+                                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 sm:gap-2 mb-2.5 sm:mb-4">
+                                    <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-lg bg-white shadow-xs border border-gray-100 flex items-center justify-center text-gold group-hover:scale-110 group-hover:bg-gold group-hover:text-white transition-all duration-500 [&>svg]:w-6 [&>svg]:h-6 sm:[&>svg]:w-10 sm:[&>svg]:h-10 md:[&>svg]:w-11 md:[&>svg]:h-11">
                                         {amenity.icon}
                                     </div>
-                                    <span className="text-[10px] uppercase font-bold tracking-wider text-gray-400 group-hover:text-gold transition-colors">
+                                    <span className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider text-gray-400 group-hover:text-gold transition-colors">
                                         {amenity.tag}
                                     </span>
                                 </div>
-                                <h4 className="text-lg font-heading font-bold text-luxury-black mb-2 group-hover:text-gold transition-colors">
+                                <h4 className="text-[14px] sm:text-lg font-heading font-bold text-luxury-black mb-1 sm:mb-2 group-hover:text-gold transition-colors leading-snug">
                                     {amenity.title}
                                 </h4>
-                                <p className="text-xs text-gray-500 leading-relaxed font-sans">
+                                <p className="hidden sm:block text-xs text-gray-500 leading-relaxed font-sans">
                                     {amenity.description}
                                 </p>
                             </div>
 
-                            <div className="mt-4 pt-3 border-t border-gray-100/80 flex items-center gap-1 text-[11px] font-bold text-gold uppercase tracking-wider group-hover:translate-x-1 transition-transform">
+                            <div className="mt-3 sm:mt-4 pt-2.5 sm:pt-3 border-t border-gray-200/70 flex items-center justify-between sm:justify-start gap-1 text-[10px] sm:text-[11px] font-bold text-gold uppercase tracking-wider group-hover:translate-x-1 transition-transform">
                                 <span>Learn More</span>
-                                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                                <svg className="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                                 </svg>
                             </div>
@@ -186,13 +186,13 @@ const AmenitiesIconGrid = ({ project }) => {
                 </div>
 
                 {/* Bottom CTA Button */}
-                <div className="mt-12 text-center">
+                <div className="mt-10 sm:mt-12 text-center">
                     <button
                         onClick={() => setIsModalOpen(true)}
-                        className="btn-gold !py-3.5 !px-8 text-xs font-bold tracking-wider uppercase shadow-lg inline-flex items-center gap-2 cursor-pointer"
+                        className="btn-gold w-full sm:w-auto max-w-full !py-3.5 !px-4 sm:!px-8 !text-[11px] sm:!text-xs font-bold !tracking-normal sm:!tracking-wider uppercase shadow-lg inline-flex items-center justify-center gap-2 cursor-pointer !whitespace-normal sm:!whitespace-nowrap text-center"
                     >
                         <span>Download Full Amenities Brochure</span>
-                        <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                        <svg className="w-4 h-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v13m0 0l-4-4m4 4l4-4M3 20h18" />
                         </svg>
                     </button>

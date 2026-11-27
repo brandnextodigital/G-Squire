@@ -129,7 +129,9 @@ const LocationHighlights = ({ project }) => {
                                 }`}
                             >
                                 {/* Image Part with crisp natural photo colors */}
-                                <div className="relative h-[220px] sm:h-[260px] lg:h-full w-full lg:w-[210px] lg:min-w-[190px] shrink-0 overflow-hidden bg-gray-100">
+                                <div className={`relative h-[220px] sm:h-[260px] lg:h-full w-full shrink-0 overflow-hidden bg-gray-100 ${
+                                    isActive ? 'lg:w-[210px] lg:min-w-[190px]' : 'lg:w-full'
+                                }`}>
                                     <img 
                                         src={loc.img} 
                                         alt={loc.title}
@@ -150,13 +152,13 @@ const LocationHighlights = ({ project }) => {
                                 </div>
 
                                 {/* Info Div (Slides out when active) */}
-                                <div className={`bg-white transition-all duration-700 ease-in-out overflow-hidden flex flex-col justify-center items-start flex-1 min-w-0 ${
+                                <div className={`bg-white transition-all duration-500 ease-in-out overflow-hidden flex flex-col justify-center items-start min-w-0 ${
                                     isActive 
-                                        ? 'w-full px-4 sm:px-6 h-auto lg:h-full py-5 lg:py-4' 
-                                        : 'w-full lg:w-0 px-0 h-0 lg:h-full py-0'
+                                        ? 'w-full px-4 sm:px-6 max-h-[700px] py-5 lg:max-h-none lg:flex-1 lg:h-full lg:py-4' 
+                                        : 'w-full px-0 max-h-0 py-0 lg:max-h-none lg:flex-none lg:w-0 lg:h-full'
                                 }`}>
-                                    <div className={`w-full transition-opacity duration-500 delay-200 ${
-                                        isActive ? 'opacity-100' : 'opacity-0'
+                                    <div className={`w-full transition-opacity duration-500 delay-150 ${
+                                        isActive ? 'opacity-100' : 'opacity-0 pointer-events-none'
                                     }`}>
                                         <div className="mb-2">
                                             {loc.icon}
@@ -191,7 +193,7 @@ const LocationHighlights = ({ project }) => {
 
                 {/* Footer Action Row */}
                 <div className="mt-12 flex flex-col md:flex-row items-center justify-center gap-6 animate-fade-up">
-                    <button onClick={() => setIsModalOpen(true)} className="btn-gold !flex items-center justify-center gap-3 whitespace-nowrap w-full md:w-auto">
+                    <button onClick={() => setIsModalOpen(true)} className="btn-gold !flex items-center justify-center gap-2 sm:gap-3 !px-4 sm:!px-7 !whitespace-normal sm:!whitespace-nowrap text-center w-full md:w-auto">
                         <svg className="w-5 h-5 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                             <path strokeLinecap="round" strokeLinejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />

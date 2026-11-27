@@ -36,9 +36,9 @@ const Hero = ({ project }) => {
   };
 
   return (
-    <section id="home" className="relative flex flex-col justify-center min-h-[calc(100vh-72px)] lg:min-h-screen pt-[72px] lg:pt-[80px] pb-8 lg:pb-12 overflow-hidden bg-[#fff0f5] lg:bg-white">
+    <section id="home" className="relative flex flex-col justify-center min-h-[calc(100vh-72px)] lg:min-h-screen pt-[72px] lg:pt-[88px] pb-8 lg:pb-12 overflow-hidden bg-[#fff0f5] lg:bg-white">
       {/* Background Image - Desktop */}
-      <div className="hidden lg:block lg:absolute lg:inset-0 lg:top-[72px] lg:h-[calc(100%-72px)] z-0">
+      <div className="hidden lg:block lg:absolute lg:inset-0 lg:top-[84px] lg:h-[calc(100%-84px)] z-0">
         <img
           src={heroBg}
           alt={project?.name || "Project Hero"}
@@ -109,12 +109,12 @@ const Hero = ({ project }) => {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className={`w-full !bg-[var(--t2-blue,#0284c7)] hover:!bg-[var(--t2-navy,#0C2340)] !text-white font-bold uppercase tracking-widest py-3.5 text-xs rounded-md shadow-lg transition-all duration-300 mt-3 cursor-pointer flex items-center justify-center gap-2 ${isSubmitting ? 'opacity-70 cursor-not-allowed' : ''}`}
+                  className={`w-full !bg-white hover:!bg-gray-100 lg:!bg-[var(--t2-blue,#0284c7)] lg:hover:!bg-[var(--t2-navy,#0C2340)] !text-[var(--t2-brand-navy,#0C2340)] lg:!text-white font-bold uppercase tracking-widest py-3.5 text-xs rounded-md shadow-lg transition-all duration-300 mt-3 cursor-pointer flex items-center justify-center gap-2 ${isSubmitting ? 'opacity-70 cursor-not-allowed' : ''}`}
                 >
-                  <svg className="w-4 h-4 !text-white shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                  <svg className="w-4 h-4 text-current shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                   </svg>
-                  <span className="!text-white font-bold tracking-wider">
+                  <span className="text-current font-bold tracking-wider">
                     {isSubmitting ? 'Submitting...' : 'Submit Now'}
                   </span>
                 </button>
