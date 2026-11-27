@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+/* Point 3: Custom Typography - Recoleta + Berthold (Akzidenz Grotesk) */
+@font-face {
+  font-family: 'Recoleta';
+  font-style: normal;
+  font-weight: 400 900;
+  src: url('/fonts/recoleta.woff') format('woff');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Berthold';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/fonts/berthold-regular.woff') format('woff');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Berthold';
+  font-style: normal;
+  font-weight: 700 900;
+  src: url('/fonts/berthold-bold.woff') format('woff');
+  font-display: swap;
+}
+
+@theme {
+  --font-heading: "Fraunces", "Recoleta", "Berthold", serif;
+  --font-body: "Berthold", "Recoleta", "Plus Jakarta Sans", sans-serif;
+  
+  --color-brand-blue: #2d66af;
+  --color-brand-blue-dark: #1b4b8a;
+  --color-brand-gold: #D97706;
+  --color-brand-gold-light: #F59E0B;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  font-family: "Berthold", "Recoleta", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1a1a1a;
+  background-color: #ffffff;
+}
+
+body {
+  font-family: "Berthold", "Recoleta", "Plus Jakarta Sans", sans-serif;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Fraunces", "Recoleta", "Berthold", serif;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+
+/* Hide scrollbar but keep functionality */
+.hide-scroll::-webkit-scrollbar {
+  display: none;
+}
+.hide-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-reveal {
+  animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Scroll reveal smooth animation on section reach */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(32px) scale(0.985);
+  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.reveal-on-scroll.is-visible h2 {
+  animation: slideFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes slideFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Minimal Luxury Preloader Progress Animation */
+@keyframes preloaderFill {
+  0% {
+    width: 0%;
+  }
+  60% {
+    width: 75%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.animate-preloaderFill {
+  animation: preloaderFill 1.1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Authentic Rubber Stamp Slam Impact Animation from Top View */
+@keyframes stampImpact {
+  0% {
+    opacity: 0;
+    transform: scale(3) rotate(-32deg);
+    filter: blur(6px);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.92) rotate(-14deg);
+    filter: blur(0px);
+  }
+  75% {
+    opacity: 0.32;
+    transform: scale(1.06) rotate(-11deg);
+  }
+  100% {
+    opacity: 0.24;
+    transform: scale(1) rotate(-13deg);
+    filter: drop-shadow(0 6px 14px rgba(22, 101, 52, 0.2));
+  }
+}
+
+.stamp-rubber {
+  opacity: 0;
+  transform: scale(3) rotate(-32deg);
+  will-change: transform, opacity;
+}
+
+.reveal-on-scroll.is-visible .stamp-rubber,
+.animate-stamp-active {
+  animation: stampImpact 0.85s cubic-bezier(0.18, 0.89, 0.32, 1.28) 0.3s forwards;
+}
+
+/* Smooth button pulse & hover effects - exact #2d66af theme */
+.btn-gradient {
+  background-image: linear-gradient(135deg, #2d66af 0%, #1f4b82 100%);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-gradient:hover {
+  background-image: linear-gradient(135deg, #3574c4 0%, #2d66af 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -6px rgba(45, 102, 175, 0.45);
+}
+
+/* Premium CTA Button Glow - exact #2d66af */
+@keyframes buttonLuxuryGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(45, 102, 175, 0.45), 0 0 30px rgba(45, 102, 175, 0.25), 0 4px 12px rgba(0, 0, 0, 0.12);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(45, 102, 175, 0.85), 0 0 50px rgba(45, 102, 175, 0.55), 0 6px 20px rgba(0, 0, 0, 0.22);
+    transform: translateY(-1px) scale(1.02);
+  }
+}
+
+.btn-glow {
+  animation: buttonLuxuryGlow 2.8s infinite ease-in-out;
+}
+
+/* Animated vertical traveling glowing dots for Offer banner */
+@keyframes travelDotVerticalLeft {
+  0% {
+    top: 6%;
+  }
+  100% {
+    top: 94%;
+  }
+}
+
+@keyframes travelDotVerticalRight {
+  0% {
+    top: 94%;
+  }
+  100% {
+    top: 6%;
+  }
+}
