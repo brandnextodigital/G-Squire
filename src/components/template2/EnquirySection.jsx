@@ -4,10 +4,7 @@ import { submitLead } from '../../utils/submitLead';
 import SuccessModal from './SuccessModal';
 
 const EnquirySection = ({ project }) => {
-    const [formData, setFormData] = useState({
-        fullName: '',
-        email: ''
-    });
+    const [fullName, setFullName] = useState('');
     const [phone, setPhone] = useState('');
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [showSuccess, setShowSuccess] = useState(false);
@@ -40,17 +37,12 @@ const EnquirySection = ({ project }) => {
     const img1 = project?.assets?.aboutImage || project?.assets?.gallery?.[0]?.src || '/projects/artistic-enclave/free/free_enquiry_villa.jpg';
     const img2 = project?.assets?.gallery?.[1]?.src || '/projects/artistic-enclave/free/free_enquiry_community.jpg';
 
-    const handleInputChange = (e) => {
-        const { name, value } = e.target;
-        setFormData(prev => ({ ...prev, [name]: value }));
-    };
-
     const handleSubmit = async (e) => {
         e.preventDefault();
         setIsSubmitting(true);
         
         await submitLead({
-            ...formData,
+            fullName,
             mobile: phone,
             project: project?.name || 'G Square Project',
             formType: 'Footer Enquiry Section'
@@ -117,8 +109,8 @@ const EnquirySection = ({ project }) => {
                                 <input 
                                     type="text" 
                                     name="fullName"
-                                    value={formData.fullName}
-                                    onChange={handleInputChange}
+                                    value={fullName}
+                                    onChange={(e) => setFullName(e.target.value)}
                                     required 
                                     placeholder="Your Full Name" 
                                     className="w-full bg-gray-50 border border-gray-200 px-4 py-3 text-luxury-black placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors rounded-sm" 
@@ -127,18 +119,6 @@ const EnquirySection = ({ project }) => {
                             <div>
                                 <label className="text-[10px] uppercase tracking-[0.2em] text-gray-500 mb-2 block font-bold">Phone Number *</label>
                                 <PhoneInputField theme="light" value={phone} onChange={setPhone} required={true} placeholder="Mobile Number" />
-                            </div>
-                            <div>
-                                <label className="text-[10px] uppercase tracking-[0.2em] text-gray-500 mb-2 block font-bold">Email Address *</label>
-                                <input 
-                                    type="email" 
-                                    name="email"
-                                    value={formData.email}
-                                    onChange={handleInputChange}
-                                    required 
-                                    placeholder="email@example.com" 
-                                    className="w-full bg-gray-50 border border-gray-200 px-4 py-3 text-luxury-black placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors rounded-sm" 
-                                />
                             </div>
                             
                             <button 

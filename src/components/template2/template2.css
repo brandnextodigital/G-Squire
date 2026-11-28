@@ -87,6 +87,14 @@
 .template2-root .fill-gold {
   fill: var(--t2-blue) !important;
 }
+.template2-root .group:hover .group-hover\:text-white,
+.template2-root .group:hover .group-hover\:\!text-white {
+  color: #ffffff !important;
+}
+.template2-root .group:hover .group-hover\:text-white\/90,
+.template2-root .group:hover .group-hover\:\!text-white\/90 {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
 
 /* Replace Everbloom pinks with luxury brand tint */
 .template2-root .bg-\[\#fff0f5\] {

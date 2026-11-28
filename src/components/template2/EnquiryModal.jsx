@@ -4,27 +4,19 @@ import { submitLead } from '../../utils/submitLead';
 import SuccessModal from './SuccessModal';
 
 const EnquiryModal = ({ isOpen, onClose, projectTitle = "Project Enquiry", initialAction = "Enquire Now" }) => {
-    const [formData, setFormData] = useState({
-        fullName: '',
-        email: ''
-    });
+    const [fullName, setFullName] = useState('');
     const [phone, setPhone] = useState('');
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [showSuccess, setShowSuccess] = useState(false);
 
     if (!isOpen && !showSuccess) return null;
 
-    const handleInputChange = (e) => {
-        const { name, value } = e.target;
-        setFormData(prev => ({ ...prev, [name]: value }));
-    };
-
     const handleSubmit = async (e) => {
         e.preventDefault();
         setIsSubmitting(true);
         
         await submitLead({
-            ...formData,
+            fullName,
             mobile: phone,
             project: projectTitle,
             formType: initialAction
@@ -65,28 +57,16 @@ const EnquiryModal = ({ isOpen, onClose, projectTitle = "Project Enquiry", initi
                                     <input 
                                         type="text" 
                                         name="fullName"
-                                        value={formData.fullName}
-                                        onChange={handleInputChange}
+                                        value={fullName}
+                                        onChange={(e) => setFullName(e.target.value)}
                                         required 
                                         placeholder="Your Name" 
                                         className="w-full bg-gray-50 border border-gray-200 px-4 py-2 text-luxury-black placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors" 
                                     />
                                 </div>
                                 <div>
-                                    <label className="text-[10px] uppercase tracking-[0.2em] text-gray-500 mb-2 block font-bold">Phone Number</label>
-                                    <PhoneInputField theme="light" value={phone} onChange={setPhone} required={false} placeholder="Phone Number" />
-                                </div>
-                                <div>
-                                    <label className="text-[10px] uppercase tracking-[0.2em] text-gray-500 mb-2 block font-bold">Email Address *</label>
-                                    <input 
-                                        type="email" 
-                                        name="email"
-                                        value={formData.email}
-                                        onChange={handleInputChange}
-                                        required 
-                                        placeholder="email@example.com" 
-                                        className="w-full bg-gray-50 border border-gray-200 px-4 py-2 text-luxury-black placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors" 
-                                    />
+                                    <label className="text-[10px] uppercase tracking-[0.2em] text-gray-500 mb-2 block font-bold">Phone Number *</label>
+                                    <PhoneInputField theme="light" value={phone} onChange={setPhone} required={true} placeholder="Phone Number" />
                                 </div>
                                 
                                 <button 

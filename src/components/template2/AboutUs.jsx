@@ -87,7 +87,15 @@ const AboutUs = ({ project }) => {
                         </span>
                         
                         <h2 className="text-[32px] md:text-[40px] font-heading mb-5 leading-[1.2] text-luxury-black">
-                            Timeless Elegance, <br /> <span className="text-gold italic">Refined Living</span>
+                            {project?.slug === 'blue-hills' ? (
+                                <>
+                                    Dindigul is now <br /> <span className="text-gold italic">Ready for Luxury Living</span>
+                                </>
+                            ) : (
+                                <>
+                                    Timeless Elegance, <br /> <span className="text-gold italic">Refined Living</span>
+                                </>
+                            )}
                         </h2>
                         
                         <div className="mb-6">

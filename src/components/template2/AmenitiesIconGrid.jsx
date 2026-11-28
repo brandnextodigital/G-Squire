@@ -160,14 +160,14 @@ const AmenitiesIconGrid = ({ project }) => {
                         >
                             <div>
                                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 sm:gap-2 mb-2.5 sm:mb-4">
-                                    <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-lg bg-white shadow-xs border border-gray-100 flex items-center justify-center text-gold group-hover:scale-110 group-hover:bg-gold group-hover:text-white transition-all duration-500 [&>svg]:w-6 [&>svg]:h-6 sm:[&>svg]:w-10 sm:[&>svg]:h-10 md:[&>svg]:w-11 md:[&>svg]:h-11">
+                                    <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-lg bg-white shadow-xs border border-gray-100 flex items-center justify-center text-[var(--t2-blue,#0284c7)] group-hover:scale-110 group-hover:bg-[var(--t2-blue,#0284c7)] group-hover:!text-white transition-all duration-500 [&>svg]:w-6 [&>svg]:h-6 sm:[&>svg]:w-10 sm:[&>svg]:h-10 md:[&>svg]:w-11 md:[&>svg]:h-11">
                                         {amenity.icon}
                                     </div>
-                                    <span className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider text-gray-400 group-hover:text-gold transition-colors">
+                                    <span className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider text-gray-400 group-hover:text-[var(--t2-blue,#0284c7)] transition-colors">
                                         {amenity.tag}
                                     </span>
                                 </div>
-                                <h4 className="text-[14px] sm:text-lg font-heading font-bold text-luxury-black mb-1 sm:mb-2 group-hover:text-gold transition-colors leading-snug">
+                                <h4 className="text-[14px] sm:text-lg font-heading font-bold text-luxury-black mb-1 sm:mb-2 group-hover:text-[var(--t2-blue,#0284c7)] transition-colors leading-snug">
                                     {amenity.title}
                                 </h4>
                                 <p className="hidden sm:block text-xs text-gray-500 leading-relaxed font-sans">

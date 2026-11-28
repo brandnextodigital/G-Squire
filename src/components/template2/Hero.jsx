@@ -4,10 +4,7 @@ import { submitLead } from '../../utils/submitLead';
 import SuccessModal from './SuccessModal';
 
 const Hero = ({ project }) => {
-  const [formData, setFormData] = useState({
-    fullName: '',
-    email: ''
-  });
+  const [fullName, setFullName] = useState('');
   const [phone, setPhone] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
@@ -15,17 +12,12 @@ const Hero = ({ project }) => {
   const heroBg = project?.assets?.heroBanner || '/projects/artistic-enclave/free/free_hero_villa.jpg';
   const heroMobileBg = project?.assets?.mobileBanner || '/projects/artistic-enclave/free/free_hero_mobile.jpg';
 
-  const handleInputChange = (e) => {
-    const { name, value } = e.target;
-    setFormData(prev => ({ ...prev, [name]: value }));
-  };
-
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
 
     await submitLead({
-      ...formData,
+      fullName,
       mobile: phone,
       project: project?.name || 'G Square Project',
       formType: 'Hero Enquiry Form'
@@ -78,8 +70,8 @@ const Hero = ({ project }) => {
                   <input
                     type="text"
                     name="fullName"
-                    value={formData.fullName}
-                    onChange={handleInputChange}
+                    value={fullName}
+                    onChange={(e) => setFullName(e.target.value)}
                     required
                     placeholder="Your Name"
                     className="w-full bg-white/10 lg:bg-gray-50 border border-white/20 lg:border-gray-300 px-3.5 py-2 text-white lg:text-[#222222] placeholder:text-white/60 lg:placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors"
@@ -93,18 +85,6 @@ const Hero = ({ project }) => {
                   <div className="hidden lg:block">
                     <PhoneInputField theme="light" value={phone} onChange={setPhone} required={true} placeholder="Phone Number" />
                   </div>
-                </div>
-                <div>
-                  <label className="text-[10px] uppercase tracking-[0.2em] text-white lg:text-gray-700 mb-1.5 block font-bold">Email Address *</label>
-                  <input
-                    type="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleInputChange}
-                    required
-                    placeholder="email@example.com"
-                    className="w-full bg-white/10 lg:bg-gray-50 border border-white/20 lg:border-gray-300 px-3.5 py-2 text-white lg:text-[#222222] placeholder:text-white/60 lg:placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors"
-                  />
                 </div>
                 <button
                   type="submit"

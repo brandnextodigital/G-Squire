@@ -86,14 +86,14 @@ const ProjectHighlights = ({ project }) => {
                             className="group bg-white rounded-[4px] min-h-[220px] p-6 lg:p-8 flex flex-col items-center justify-center text-center transition-all duration-500 hover:bg-[var(--t2-brand-color,#1b4b8a)] hover:-translate-y-2 cursor-pointer shadow-sm"
                         >
                             <div className="flex flex-col items-center justify-center transition-transform duration-500 group-hover:-translate-y-1">
-                                <div className="text-gold group-hover:text-white transition-colors duration-500 mb-5">
+                                <div className="text-[var(--t2-blue,#0284c7)] group-hover:!text-white transition-colors duration-500 mb-5">
                                     {item.icon}
                                 </div>
-                                <h4 className="text-[17px] lg:text-[18px] font-heading font-bold text-luxury-black group-hover:text-white transition-colors duration-500 tracking-wide px-2 leading-tight mb-2">
+                                <h4 className="text-[17px] lg:text-[18px] font-heading font-bold text-[var(--t2-navy,#0C2340)] group-hover:!text-white transition-colors duration-500 tracking-wide px-2 leading-tight mb-2">
                                     {item.title}
                                 </h4>
                                 {item.desc && (
-                                    <p className="text-xs text-gray-500 group-hover:text-white/90 transition-colors duration-500 font-sans line-clamp-2">
+                                    <p className="text-xs text-gray-500 group-hover:!text-white/90 transition-colors duration-500 font-sans line-clamp-2">
                                         {item.desc}
                                     </p>
                                 )}

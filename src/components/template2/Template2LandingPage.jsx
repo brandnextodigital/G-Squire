@@ -9,7 +9,6 @@ import './template2.css';
 import Navbar from './Navbar';
 import Hero from './Hero';
 import AboutUs from './AboutUs';
-import LaunchOffer from './LaunchOffer';
 import ProjectHighlights from './ProjectHighlights';
 import PricingTable from './PricingTable';
 import Rooms from './Rooms';
@@ -18,7 +17,6 @@ import LocationHighlights from './LocationHighlights';
 import Gallery from './Gallery';
 import Testimonials from './Testimonials';
 import EnquirySection from './EnquirySection';
-import Footer from './Footer';
 
 const Template2LandingPage = ({ forcedSlug, project: directProject }) => {
   const params = useParams();
@@ -72,7 +70,6 @@ const Template2LandingPage = ({ forcedSlug, project: directProject }) => {
       <main>
         <Hero project={project} />
         <AboutUs project={project} />
-        <LaunchOffer project={project} />
         <ProjectHighlights project={project} />
         <PricingTable project={project} />
         <Rooms project={project} />
@@ -82,7 +79,6 @@ const Template2LandingPage = ({ forcedSlug, project: directProject }) => {
         <Testimonials project={project} />
         <EnquirySection project={project} />
       </main>
-      <Footer project={project} />
     </div>
   );
 };

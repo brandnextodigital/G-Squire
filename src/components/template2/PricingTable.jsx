@@ -43,7 +43,7 @@ const PricingTable = ({ project }) => {
 
     return (
         <section id="pricing" className="section-padding bg-white relative">
-            <div className="lux-container">
+            <div className="lux-container !px-3 sm:!px-6 md:!px-12">
                 {/* Header Section */}
                 <div className="text-center mb-10 md:mb-16 animate-fade-up">
                     <span className="text-gold uppercase tracking-[0.3em] text-[12px] sm:text-[13px] font-bold mb-3 block">
@@ -57,22 +57,19 @@ const PricingTable = ({ project }) => {
                     </p>
                 </div>
 
-                {/* Responsive Table View (Mobile, Tablet & Desktop) */}
+                {/* Single-View Responsive Table (Mobile, Tablet & Desktop) */}
                 <div className="max-w-[70rem] mx-auto animate-fade-up animate-delay-1">
-                    <div className="overflow-x-auto border border-gray-200 rounded-md shadow-sm">
-                        <table className="w-full min-w-[580px] lg:min-w-[850px] border-collapse text-center">
+                    <div className="overflow-hidden border border-gray-200 rounded-md shadow-sm">
+                        <table className="w-full table-fixed sm:table-auto border-collapse text-center">
                             <thead>
                                 <tr className="bg-[var(--t2-brand-navy,#0C2340)] text-white">
-                                    <th className="py-3.5 md:py-5 px-3 md:px-4 font-normal text-xs sm:text-sm md:text-lg border-r border-white/20 tracking-wider md:tracking-widest uppercase">
+                                    <th className="w-[35%] sm:w-auto py-3 px-1.5 sm:py-4 sm:px-3 md:py-5 md:px-4 font-normal text-[10px] sm:text-xs md:text-lg border-r border-white/20 tracking-normal sm:tracking-wider md:tracking-widest uppercase">
                                         Plot Configuration
                                     </th>
-                                    <th className="py-3.5 md:py-5 px-3 md:px-4 font-normal text-xs sm:text-sm md:text-lg border-r border-white/20 tracking-wider md:tracking-widest uppercase">
+                                    <th className="w-[35%] sm:w-auto py-3 px-1.5 sm:py-4 sm:px-3 md:py-5 md:px-4 font-normal text-[10px] sm:text-xs md:text-lg border-r border-white/20 tracking-normal sm:tracking-wider md:tracking-widest uppercase">
                                         Plot Dimension / Area
                                     </th>
-                                    <th className="py-3.5 md:py-5 px-3 md:px-4 font-normal text-xs sm:text-sm md:text-lg border-r border-white/20 tracking-wider md:tracking-widest uppercase">
-                                        Price Range
-                                    </th>
-                                    <th className="py-3.5 md:py-5 px-3 md:px-4 font-normal text-xs sm:text-sm md:text-lg tracking-wider md:tracking-widest uppercase">
+                                    <th className="w-[30%] sm:w-auto py-3 px-1.5 sm:py-4 sm:px-3 md:py-5 md:px-4 font-normal text-[10px] sm:text-xs md:text-lg tracking-normal sm:tracking-wider md:tracking-widest uppercase">
                                         Plan & Details
                                     </th>
                                 </tr>
@@ -80,26 +77,24 @@ const PricingTable = ({ project }) => {
                             <tbody className="bg-white divide-y divide-gray-200">
                                 {pricingData.map((row, index) => (
                                     <tr key={index} className="hover:bg-gray-50 transition-colors">
-                                        <td className="py-4 md:py-6 px-3 md:px-4 text-xs sm:text-sm md:text-lg font-medium text-gray-700 border-r border-gray-200">
+                                        <td className="py-3 px-1.5 sm:py-4 sm:px-3 md:py-6 md:px-4 text-[11px] sm:text-sm md:text-lg font-medium text-gray-700 border-r border-gray-200 break-words">
                                             {row.unitType}
                                         </td>
-                                        <td className="py-4 md:py-6 px-3 md:px-4 text-xs sm:text-sm md:text-lg text-gray-600 border-r border-gray-200">
+                                        <td className="py-3 px-1.5 sm:py-4 sm:px-3 md:py-6 md:px-4 text-[11px] sm:text-sm md:text-lg text-gray-600 border-r border-gray-200 break-words">
                                             {row.area}
                                         </td>
-                                        <td className="py-4 md:py-6 px-3 md:px-4 text-xs sm:text-sm md:text-lg font-semibold text-gold border-r border-gray-200 whitespace-nowrap">
-                                            {row.price}
-                                        </td>
-                                        <td className="py-3.5 md:py-5 px-3 md:px-4">
+                                        <td className="py-2.5 px-1 sm:py-4 sm:px-3 md:py-5 md:px-4">
                                             <div className="flex justify-center">
                                                 <button
                                                     onClick={() => handleOpenPlan(row.unitType)}
-                                                    className="py-2 md:py-2.5 px-3 md:px-5 text-[10px] md:text-[11px] font-bold uppercase tracking-wider inline-flex items-center justify-center gap-1.5 md:gap-2 whitespace-nowrap rounded-md shadow-sm bg-[var(--t2-brand-navy,#0C2340)] hover:bg-[var(--t2-brand-blue,#0284c7)] text-white transition-all duration-300 cursor-pointer font-sans"
+                                                    className="py-1.5 px-2 sm:py-2 sm:px-4 md:py-2.5 md:px-6 text-[9px] sm:text-[10px] md:text-[11px] font-bold uppercase tracking-normal sm:tracking-wider inline-flex items-center justify-center gap-1 md:gap-2 whitespace-nowrap rounded-md shadow-sm bg-[var(--t2-brand-navy,#0C2340)] hover:bg-[var(--t2-brand-blue,#0284c7)] text-white transition-all duration-300 cursor-pointer font-sans"
                                                 >
-                                                    <svg className="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                                                        <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v13m0 0l-4-4m4 4l4-4M3 20h18" />
+                                                    <svg className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                                                        <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                                        <path strokeLinecap="round" strokeLinejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
                                                     </svg>
                                                     <span className="leading-tight">
-                                                        Download Unit Plan
+                                                        View Price
                                                     </span>
                                                 </button>
                                             </div>
@@ -109,9 +104,6 @@ const PricingTable = ({ project }) => {
                             </tbody>
                         </table>
                     </div>
-                    <p className="md:hidden text-[11px] text-gray-400 text-center mt-2.5 font-sans">
-                        Swipe horizontally to view full table details →
-                    </p>
                 </div>
             </div>
 
@@ -119,7 +111,7 @@ const PricingTable = ({ project }) => {
                 isOpen={isModalOpen} 
                 onClose={() => setIsModalOpen(false)} 
                 projectTitle={project?.name}
-                initialAction={`Download Plan - ${selectedUnit}`}
+                initialAction={`View Price - ${selectedUnit}`}
             />
         </section>
     );
