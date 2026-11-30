@@ -8,11 +8,22 @@ const roadImg = '/projects/artistic-enclave/free/free_highway.jpg';
 const entertainmentImg = '/projects/artistic-enclave/free/free_shopping.jpg';
 
 const LocationHighlights = ({ project }) => {
-    // Helper to extract places from project.locationHighlights matching category keywords
+    // Helper to extract and merge all places from project.locationHighlights matching category keywords
     const getPlacesFor = (regex, fallback) => {
         if (!project?.locationHighlights?.length) return fallback;
-        const found = project.locationHighlights.find(c => regex.test(c.category));
-        return found?.places?.length ? found.places : fallback;
+        const matched = project.locationHighlights.filter(c => regex.test(c.category));
+        if (!matched.length) return fallback;
+        const merged = [];
+        const seen = new Set();
+        for (const cat of matched) {
+            for (const place of cat.places || []) {
+                if (!seen.has(place.name)) {
+                    seen.add(place.name);
+                    merged.push(place);
+                }
+            }
+        }
+        return merged.length ? merged : fallback;
     };
 
     const schoolPlaces = getPlacesFor(/school|college|education/i, [
@@ -30,14 +41,14 @@ const LocationHighlights = ({ project }) => {
         { name: "Govt Medical College Hospital", dist: "7.0 Km" }
     ]);
 
-    const transitPlaces = getPlacesFor(/transit|highway|hub|rail|station/i, [
+    const transitPlaces = getPlacesFor(/transit|highway|hub|rail|station|airport|bus/i, [
         { name: "Madurai Road NH 44", dist: "600 M" },
         { name: "Thachanallur Bus Stand", dist: "2.0 Km" },
         { name: "Tirunelveli Railway Junction", dist: "5.0 Km" },
         { name: "ELCOT IT Park (Gangaikondan)", dist: "15.0 Km" }
     ]);
 
-    const leisurePlaces = getPlacesFor(/shopping|leisure|dining|entertainment|landmark/i, [
+    const leisurePlaces = getPlacesFor(/shopping|leisure|dining|restaurant|hotel|entertainment|landmark/i, [
         { name: "City Centre Mall", dist: "3.5 Km" },
         { name: "Big Bazaar Shopping Complex", dist: "4.0 Km" },
         { name: "INOX Multiplex", dist: "4.8 Km" },
@@ -172,9 +183,9 @@ const LocationHighlights = ({ project }) => {
                                             Nearby {loc.title}
                                         </h4>
                                         
-                                        <div className="space-y-2 w-full">
+                                        <div className="space-y-1.5 w-full lg:max-h-[310px] lg:overflow-y-auto pr-1">
                                             {loc.places.map((place, pIdx) => (
-                                                <div key={pIdx} className="flex flex-row items-center justify-between gap-3 group/item border-b border-gray-100 pb-1.5 last:border-0 w-full">
+                                                <div key={pIdx} className="flex flex-row items-center justify-between gap-3 group/item border-b border-gray-100 pb-1 last:border-0 w-full">
                                                     <span className="text-[12px] sm:text-[13px] text-gray-700 font-sans group-hover/item:text-luxury-black transition-colors duration-300 truncate">
                                                         {place.name}
                                                     </span>

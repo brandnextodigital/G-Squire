@@ -835,6 +835,871 @@ export const projectsData = {
         rating: 5
       }
     ]
+  },
+
+  "golden-acre": {
+    id: "golden-acre",
+    slug: "golden-acre",
+    template: 2,
+    aliases: ["g-square-golden-acre", "goldenacre"],
+    name: "G Square Golden Acre",
+    brandName: "G SQUARE",
+    subtitle: "Theni's Grand 26-Acre Secured Villa Plot Community",
+    headline: "G Square Golden Acre - DTCP Approved Villa Plots in Cumbum, Theni",
+    heroDesc: "Spread across 26.24 acres with 503 ready-to-construct residential villa plots along the Cumbum–Kumily Bypass. Prime connectivity to Kollam–Theni Highway (NH 183) with 40 world-class amenities.",
+    city: "Theni",
+    state: "Tamil Nadu",
+    location: "Cumbum–Kumily Bypass, Theni",
+    address: "Along Cumbum–Kumily Bypass, 700m from Hotel Lemurian Heritage, Cumbum, Theni - 625516",
+    area: "26.24 Acres",
+    units: "503 Units",
+    unitType: "Residential Villa Plots",
+    reraId: "TNRERA/21/LO/3262/2025",
+    approval: "DTCP & TNRERA Approved",
+    status: "Ready to Construct",
+    startingSize: "1.34 Cents (584 Sq.ft.) Onwards",
+    startingPrice: "Rs. 4.5 Lakhs / Cent Onwards*",
+    pricePerSqFt: "Approx. Rs. 1,033 / Sq.ft.",
+    phone: "+91 89395 40008",
+    displayPhone: "+91 89395 40008",
+    whatsapp: "918939540008",
+    theme: {
+      primary: "#222021",         // Golden Acre Logo Charcoal Dark
+      primaryDark: "#141213",
+      accent: "#1c6e40",          // Golden Acre Logo Forest Green
+      accentLight: "#289157",
+      accentHover: "#155430",
+      surface: "#f2f9f5",         // Soft Green Tint
+      cardBg: "#FFFFFF",
+      borderLine: "#d1e7da",
+      badgeColor: "#1c6e40",
+      gradient: "from-[#222021] via-[#174b2e] to-[#1c6e40]",
+      heroOverlay: "rgba(28, 110, 64, 0.88)"
+    },
+    assets: {
+      logo: "/projects/golden-acre/logo.webp",
+      heroBanner: "/projects/banners/classic_luxury_manor.jpg",
+      mobileBanner: "/projects/banners/classic_luxury_manor.jpg",
+      aboutImage: "/projects/golden-acre/golden-siteview-2.jpg",
+      layoutPlan: "/projects/golden-acre/golden-siteview-1-500x500.jpg.webp",
+      brochure: "/projects/golden-acre/brochure.pdf",
+      gallery: [
+        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Expansive 26.24-Acre Plotted Community View" },
+        { src: "/projects/golden-acre/golden-siteview-1-500x500.jpg.webp", caption: "Demarcated Residential Plots with Blacktop Roads" },
+        { src: "/projects/golden-acre/golden-siteview-3-500x500.jpg.webp", caption: "Picturesque Western Ghats Backdrop & Clean Air" },
+        { src: "/projects/golden-acre/golden-siteview-4-500x500.jpg.webp", caption: "Wide Bitumen Roads & Avenue Plantations" },
+        { src: "/projects/golden-acre/golden-siteview-5-500x500.jpg.webp", caption: "Underground Infrastructure & Street Lighting" },
+        { src: "/projects/banners/modern_estate_avenue.jpg", caption: "Contemporary Villa Architecture Vision" }
+      ]
+    },
+    video: {
+      youtubeId: "SRQLnRqDMqE",
+      title: "G Square Golden Acre - Official Walkthrough & Aerial Site Tour"
+    },
+    highlights: [
+      { number: "26.24", unit: "Acres", label: "Grand Township", desc: "Theni's largest 26.24-acre residential plot community" },
+      { number: "503", unit: "Plots", label: "Villa Plots", desc: "Well-demarcated ready-to-build residential plots" },
+      { number: "700m", unit: "Distance", label: "Lemurian Heritage", desc: "Prime Cumbum-Kumily Bypass corridor" },
+      { number: "40", unit: "World-Class", label: "Amenities", desc: "Holistic sports, leisure & health amenities" },
+      { number: "100%", unit: "Approved", label: "DTCP & TNRERA", desc: "TNRERA/21/LO/3262/2025 with instant bank loans" },
+      { number: "1.9 km", unit: "Distance", label: "Cumbum GH", desc: "Instant access to healthcare, schools & bus stand" }
+    ],
+    pricingTable: [
+      {
+        type: "Compact Starter Plot",
+        size: "1.34 Cents (584 Sq.ft.)",
+        dimension: "Starting size",
+        price: "Rs. 6.03 Lakhs*",
+        pricePerUnit: "Rs. 1,033 / Sq.ft.",
+        highlight: "Most Affordable"
+      },
+      {
+        type: "Standard Villa Plot",
+        size: "2.0 Cents (871 Sq.ft.)",
+        dimension: "Family Favorite",
+        price: "Rs. 9.00 Lakhs*",
+        pricePerUnit: "Rs. 1,033 / Sq.ft.",
+        highlight: "Popular Choice"
+      },
+      {
+        type: "Premium Corner Plot",
+        size: "3.0 Cents (1,307 Sq.ft.)",
+        dimension: "Corner & Wide Road Facing",
+        price: "Rs. 13.50 Lakhs*",
+        pricePerUnit: "Rs. 1,033 / Sq.ft.",
+        highlight: "High ROI"
+      },
+      {
+        type: "Grand Estate Plot",
+        size: "4.5+ Cents (1,960+ Sq.ft.)",
+        dimension: "Spacious Duplex Villa",
+        price: "Rs. 20.25 Lakhs*",
+        pricePerUnit: "Rs. 1,033 / Sq.ft.",
+        highlight: "Luxury Living"
+      }
+    ],
+    offer: {
+      title: "Lowest Price Match Guarantee in Theni",
+      subtitle: "Unmatched rate for prime Cumbum–Kumily bypass villa plots with 40 amenities!",
+      condition: "Limited period launch price of ₹4.5 Lakhs/Cent. Book your preferred plot today.",
+      tag: "Best Value Deal",
+      image: "/projects/golden-acre/golden-siteview-2.jpg"
+    },
+    salientFeatures: [
+      {
+        title: "Prime Highway Connectivity",
+        desc: "Located on Cumbum–Kumily Bypass with seamless access to Kollam–Theni Highway (NH 183)."
+      },
+      {
+        title: "40 Lifestyle Amenities",
+        desc: "Thoughtfully planned sports, kids play, reflexology, and green leisure zones."
+      },
+      {
+        title: "DTCP & TNRERA Approved",
+        desc: "100% clear legal title, parent deeds, and approvals eligible for instant bank loans."
+      },
+      {
+        title: "1-Year Free Maintenance",
+        desc: "Complete community upkeep, 24x7 security, and landscape care covered for the 1st year."
+      },
+      {
+        title: "24x7 CCTV Surveillance",
+        desc: "Comprehensive security with manned gates and camera coverage across all internal junctions."
+      },
+      {
+        title: "G Square Build Assist",
+        desc: "Expert architectural consultation and contractor network to build your villa hassle-free."
+      }
+    ],
+    amenities: [
+      { name: "Cricket Practice Nets", desc: "Dedicated pitch with safety enclosure", category: "Sports" },
+      { name: "Badminton & Volleyball Court", desc: "Dedicated outdoor courts for sports", category: "Sports" },
+      { name: "Basketball Post", desc: "Half-court basketball practice zone", category: "Sports" },
+      { name: "HIIT Workout & Outdoor Aerobics", desc: "Leg press, chest press & skywalk fitness stations", category: "Fitness" },
+      { name: "Jogging Track & Yoga Lawn", desc: "Scenic tree-lined track & serene yoga lawn", category: "Fitness" },
+      { name: "Reflexology Pathway", desc: "Acupressure pebble path for wellbeing", category: "Wellness" },
+      { name: "Amphitheatre & Bonfire Pit", desc: "Open-air gathering space & party lawn", category: "Leisure" },
+      { name: "Gazebo, Alfresco & Family Swing", desc: "Garden seating & tree court cum seater", category: "Leisure" },
+      { name: "Kids Play Zone & Jungle Gym", desc: "Sandpit, dome climber, see-saw, rope climber & hopscotch", category: "Kids" },
+      { name: "Blacktop Roads & LED Streetlights", desc: "Heavy-duty internal roads & paved walkways", category: "Infrastructure" },
+      { name: "Bicycle Parking & Parks", desc: "Lush green OSR parks & avenue plantations", category: "Nature" },
+      { name: "24x7 Security & CCTV", desc: "Continuous monitoring and gated access", category: "Safety" }
+    ],
+    locationHighlights: [
+      {
+        category: "Schools",
+        icon: "GraduationCap",
+        places: [
+          { name: "Nalandha Innovation School", dist: "1.1 Km", time: "2 mins" },
+          { name: "C.P.U. Hr. Sec. School", dist: "1.4 Km", time: "3 mins" },
+          { name: "M.P.M. High School", dist: "1.7 Km", time: "4 mins" },
+          { name: "Nagamaniammal School", dist: "3.4 Km", time: "6 mins" },
+          { name: "St. Mary's Matriculation School", dist: "4.0 Km", time: "7 mins" },
+          { name: "Anns School", dist: "4.6 Km", time: "8 mins" },
+          { name: "RR International School", dist: "6.1 Km", time: "10 mins" },
+          { name: "SBM School", dist: "7.2 Km", time: "12 mins" },
+          { name: "Ram Jayam School", dist: "7.5 Km", time: "13 mins" }
+        ]
+      },
+      {
+        category: "Colleges",
+        icon: "Building2",
+        places: [
+          { name: "Sri Adi Chunchanagiri Women's College", dist: "1.2 Km", time: "2 mins" },
+          { name: "Vetha Institute", dist: "1.8 Km", time: "4 mins" }
+        ]
+      },
+      {
+        category: "Hospitals",
+        icon: "HeartPulse",
+        places: [
+          { name: "Omkhar Hospital", dist: "1.8 Km", time: "4 mins" },
+          { name: "Cumbum Government Hospital", dist: "1.9 Km", time: "4 mins" },
+          { name: "Rohan Sekar Hospital", dist: "2.0 Km", time: "5 mins" },
+          { name: "Dr. Anand Ortho Hospital", dist: "2.3 Km", time: "5 mins" },
+          { name: "Fathima Hospital", dist: "2.3 Km", time: "5 mins" },
+          { name: "Crescent Clinic", dist: "2.4 Km", time: "6 mins" },
+          { name: "Manivannan Hospital", dist: "2.5 Km", time: "6 mins" }
+        ]
+      },
+      {
+        category: "Transit & Highways",
+        icon: "Train",
+        places: [
+          { name: "Kollam–Theni Highway (NH 183)", dist: "500 m", time: "1 min" },
+          { name: "Cumbum–Kumily Bypass", dist: "Adjoining", time: "0 min" },
+          { name: "Cumbum Bus Stand", dist: "3.2 Km", time: "7 mins" },
+          { name: "Theni Railway Station", dist: "38 Km", time: "45 mins" }
+        ]
+      },
+      {
+        category: "Restaurants & Hotels",
+        icon: "Utensils",
+        places: [
+          { name: "Hotel Lemurian Heritage", dist: "700 m", time: "1 min" },
+          { name: "Chicken Hub", dist: "1.2 Km", time: "3 mins" },
+          { name: "Sri Kumar Hotel", dist: "1.5 Km", time: "4 mins" },
+          { name: "New Lakshmi Hotel (Veg)", dist: "4.2 Km", time: "8 mins" },
+          { name: "Bodi Hotel", dist: "4.2 Km", time: "8 mins" }
+        ]
+      }
+    ],
+    testimonials: [
+      {
+        name: "P. Muthuramalingam",
+        role: "Agricultural Entrepreneur, Theni",
+        quote: "Finding a 26-acre gated layout right on the Cumbum-Kumily bypass at ₹4.5 Lakhs/cent is phenomenal. Clear paperwork and immediate registration.",
+        rating: 5
+      },
+      {
+        name: "Dr. S. Kavitha",
+        role: "Physician, Cumbum",
+        quote: "Just 1.9 km from Cumbum GH and near Sri Adhi Chunchanagiri College. Perfect peaceful residential location with Western Ghat views.",
+        rating: 5
+      },
+      {
+        name: "R. Venkatesh",
+        role: "Business Owner",
+        quote: "The 40 amenities and 1-year free maintenance make this the best plot purchase in Theni district. G Square Build Assist helped plan our villa.",
+        rating: 5
+      }
+    ]
+  },
+
+  "supremee": {
+    id: "supremee",
+    slug: "supremee",
+    template: 2,
+    aliases: ["g-square-supremee", "supreme", "g-square-supreme"],
+    name: "G Square Supremee",
+    brandName: "G SQUARE",
+    subtitle: "Boutique Villa Plots in Sembattu, 2 Mins from Trichy Airport",
+    headline: "G Square Supremee - Exclusive Villa Plots on Pudukkottai Road, Trichy",
+    heroDesc: "A prime boutique enclave across 1.07 acres featuring 38 elite DTCP-approved residential plots along the 80-ft Pudukkottai–Ramanathapuram Highway. Just 2 mins from Trichy International Airport with 24/7 metro water access.",
+    city: "Trichy",
+    state: "Tamil Nadu",
+    location: "Pudukkottai Road, Sembattu, Trichy",
+    address: "Along 80-ft Pudukkottai–Ramanathapuram Highway, Sembattu, 2 mins from Trichy Airport, Trichy - 620007",
+    area: "1.07 Acres",
+    units: "38 Units",
+    unitType: "Exclusive Residential Villa Plots",
+    reraId: "TN/16/Layout/5617/2022",
+    approval: "DTCP & TNRERA Approved",
+    status: "Ready to Construct",
+    startingSize: "818 Sq.ft. Onwards",
+    startingPrice: "Rs. 3,400 / Sq.ft. Onwards*",
+    pricePerSqFt: "Rs. 3,400 / Sq.ft.",
+    phone: "+91 89395 40008",
+    displayPhone: "+91 89395 40008",
+    whatsapp: "918939540008",
+    theme: {
+      primary: "#2b1a16",         // Supremee Logo Deep Charcoal Brown
+      primaryDark: "#1a0f0d",
+      accent: "#512b23",          // Supremee Logo Rich Mahogany Brown
+      accentLight: "#e3a323",     // Supremee Logo Warm Gold
+      accentHover: "#3b1f19",
+      surface: "#fdf8f3",         // Soft Warm Cream Tint
+      cardBg: "#FFFFFF",
+      borderLine: "#eadcd5",
+      badgeColor: "#512b23",
+      gradient: "from-[#2b1a16] via-[#512b23] to-[#e3a323]",
+      heroOverlay: "rgba(81, 43, 35, 0.88)"
+    },
+    assets: {
+      logo: "/projects/supremee/logo.webp",
+      heroBanner: "/projects/banners/elegant_villa_driveway.jpg",
+      mobileBanner: "/projects/banners/elegant_villa_driveway.jpg",
+      aboutImage: "/projects/supremee/g-square-supremee-roads.webp",
+      layoutPlan: "/projects/supremee/2-4.jpg.webp",
+      brochure: "/projects/supremee/brochure.pdf",
+      gallery: [
+        { src: "/projects/supremee/g-square-supremee-roads.webp", caption: "Wide Internal Blacktop Roads & Streetlights" },
+        { src: "/projects/supremee/DJI_0691.jpg.webp", caption: "Aerial Site Overview of G Square Supremee Sembattu" },
+        { src: "/projects/supremee/2-4.jpg.webp", caption: "Prime Highway Frontage & Ready-to-Build Plots" },
+        { src: "/projects/banners/elegant_villa_driveway.jpg", caption: "Contemporary Custom Villa Architecture" },
+        { src: "/projects/luxury_amenity_clubhouse.jpg", caption: "Amphitheatre & Outdoor Badminton Court" }
+      ]
+    },
+    highlights: [
+      { number: "1.07", unit: "Acres", label: "Boutique Enclave", desc: "Exclusive limited-edition community in prime Trichy" },
+      { number: "38", unit: "Plots", label: "Elite Plots", desc: "Limited edition residential villa plots from 818 sq.ft" },
+      { number: "2 mins", unit: "Distance", label: "Trichy Airport", desc: "Unmatched airport & highway corridor location" },
+      { number: "80-ft", unit: "Highway", label: "Road Access", desc: "Direct access along Pudukkottai–Ramanathapuram Highway" },
+      { number: "24/7", unit: "Supply", label: "Metro Water", desc: "Round-the-clock water access & complete infrastructure" },
+      { number: "100%", unit: "Approved", label: "DTCP & TNRERA", desc: "TN/16/Layout/5617/2022 ready with instant home loans" }
+    ],
+    pricingTable: [
+      {
+        type: "Prime City Plot",
+        size: "818 Sq.ft.",
+        dimension: "Compact Villa Plot",
+        price: "Rs. 27.81 Lakhs*",
+        pricePerUnit: "Rs. 3,400 / Sq.ft.",
+        highlight: "Limited Edition"
+      },
+      {
+        type: "Standard Executive Plot",
+        size: "1,000 Sq.ft.",
+        dimension: "Most Preferred Size",
+        price: "Rs. 34.00 Lakhs*",
+        pricePerUnit: "Rs. 3,400 / Sq.ft.",
+        highlight: "Family Favorite"
+      },
+      {
+        type: "Premium Road Facing Plot",
+        size: "1,250 Sq.ft.",
+        dimension: "Wide Road Frontage",
+        price: "Rs. 42.50 Lakhs*",
+        pricePerUnit: "Rs. 3,400 / Sq.ft.",
+        highlight: "High Appreciation"
+      },
+      {
+        type: "Grand Villa Plot",
+        size: "1,500+ Sq.ft.",
+        dimension: "Spacious Duplex / Triplex Ready",
+        price: "Rs. 51.00 Lakhs*",
+        pricePerUnit: "Rs. 3,400 / Sq.ft.",
+        highlight: "Luxury Living"
+      }
+    ],
+    offer: {
+      title: "Airport Corridor Prime Plot Guarantee",
+      subtitle: "Just 2 mins from Trichy International Airport with 24/7 metro water!",
+      condition: "Exclusive launch price of ₹3,400/Sq.ft. Only 38 plots available.",
+      tag: "Limited Inventory",
+      image: "/projects/supremee/g-square-supremee-roads.webp"
+    },
+    salientFeatures: [
+      {
+        title: "2 Mins from Trichy Airport",
+        desc: "Superb connectivity for frequent travelers and investors along 80-ft Pudukkottai Highway."
+      },
+      {
+        title: "24/7 Metro Water Access",
+        desc: "Assured round-the-clock potable water supply connected to each individual plot."
+      },
+      {
+        title: "DTCP & TNRERA Approved",
+        desc: "TN/16/Layout/5617/2022 approved with 100% clear legal documentation and title deed."
+      },
+      {
+        title: "Sports & Amphitheatre",
+        desc: "Dedicated badminton court, community amphitheatre, and landscaped sit-outs."
+      },
+      {
+        title: "1-Year Free Maintenance",
+        desc: "Upkeep of common roads, streetlights, security, and landscape free for the first year."
+      },
+      {
+        title: "G Square Build Assist",
+        desc: "Complete architectural and construction support to build your luxury dream villa."
+      }
+    ],
+    amenities: [
+      { name: "Senior Citizen Area", desc: "Peaceful seating zone for elders", category: "Leisure" },
+      { name: "Panchayat & Family Party Lawn", desc: "Manicured community lawn for gatherings", category: "Leisure" },
+      { name: "Amphitheatre", desc: "Open-air gathering & cultural space", category: "Leisure" },
+      { name: "Aroma & Therapeutic Garden", desc: "Fragrant herbal and wellness gardens", category: "Nature" },
+      { name: "Yoga & Meditation Lawn", desc: "Serene lawn for morning mindfulness", category: "Wellness" },
+      { name: "Reflexology Pathway", desc: "Acupressure stone walking path", category: "Wellness" },
+      { name: "Hammock Garden & Pergola", desc: "Shaded pergola seating & hammock zone", category: "Leisure" },
+      { name: "Kids Play Area & Rope Climber", desc: "Giant board games & hopscotch play zone", category: "Kids" },
+      { name: "Badminton Court", desc: "Dedicated outdoor court for sports", category: "Sports" },
+      { name: "Internal Blacktop Roads", desc: "Wide internal tar roads with LED streetlights", category: "Infrastructure" },
+      { name: "24/7 Metro Water", desc: "Continuous potable water supply", category: "Infrastructure" },
+      { name: "24x7 CCTV Security", desc: "Complete compound wall & CCTV cameras", category: "Safety" }
+    ],
+    locationHighlights: [
+      {
+        category: "Schools",
+        icon: "GraduationCap",
+        places: [
+          { name: "Abbott Marcel RC Higher Secondary School", dist: "1 min", time: "1 min" },
+          { name: "Prashant Public School", dist: "2 mins", time: "2 mins" },
+          { name: "BVM Global School", dist: "3 mins", time: "3 mins" },
+          { name: "Lovedale & Adams Matriculation School", dist: "4 mins", time: "4 mins" },
+          { name: "SBIO Matriculation & Higher Secondary School", dist: "7 mins", time: "7 mins" },
+          { name: "Seventh-Day Adventist High School", dist: "8 mins", time: "8 mins" },
+          { name: "Alpha Cambridge International School (IGCSE)", dist: "8 mins", time: "8 mins" },
+          { name: "Kendriya Vidyalaya Golden Rock", dist: "9 mins", time: "9 mins" },
+          { name: "Alpha Wisdom Vidyashram Senior Secondary School", dist: "11 mins", time: "11 mins" }
+        ]
+      },
+      {
+        category: "Colleges",
+        icon: "Building2",
+        places: [
+          { name: "MIET Arts & Science / Engineering / Polytechnic", dist: "4 mins", time: "4 mins" },
+          { name: "Jai Sai B.Ed. College of Education", dist: "7 mins", time: "7 mins" },
+          { name: "Periyar E.V.R. College", dist: "8 mins", time: "8 mins" },
+          { name: "Jamal Mohamed College", dist: "8 mins", time: "8 mins" },
+          { name: "Pavendar Bharathidasan College", dist: "8 mins", time: "8 mins" },
+          { name: "Jamia Anwarul Uloom Arabic College", dist: "10 mins", time: "10 mins" },
+          { name: "King City Leadership College (KCLC)", dist: "11 mins", time: "11 mins" },
+          { name: "Periyar College of Pharmaceutical Sciences", dist: "12 mins", time: "12 mins" }
+        ]
+      },
+      {
+        category: "Hospitals",
+        icon: "HeartPulse",
+        places: [
+          { name: "Velan Speciality Hospital", dist: "6 mins", time: "6 mins" },
+          { name: "ECHS Hospital", dist: "10 mins", time: "10 mins" },
+          { name: "Apollo Speciality Hospital - Trichy", dist: "13 mins", time: "13 mins" },
+          { name: "KMC Speciality Hospital", dist: "14 mins", time: "14 mins" },
+          { name: "Kauvery Hospital", dist: "14 mins", time: "14 mins" },
+          { name: "Mahatma Gandhi Memorial Govt Hospital", dist: "15 mins", time: "15 mins" },
+          { name: "Maruti Hospital", dist: "16 mins", time: "16 mins" },
+          { name: "CSI Mission General & Cethar Hospital", dist: "20 mins", time: "20 mins" }
+        ]
+      },
+      {
+        category: "Transit & Highways",
+        icon: "Train",
+        places: [
+          { name: "Trichy International Airport", dist: "2 mins", time: "2 mins" },
+          { name: "Sembattu Bus Stop & Pudukkottai Hwy", dist: "2 mins", time: "2 mins" },
+          { name: "National Institute of Technology (NIT Trichy)", dist: "10 mins", time: "10 mins" },
+          { name: "BHEL Township Trichy", dist: "12 mins", time: "12 mins" },
+          { name: "Trichy Central Railway Junction", dist: "12 mins", time: "12 mins" }
+        ]
+      },
+      {
+        category: "Restaurants & Entertainment",
+        icon: "Utensils",
+        places: [
+          { name: "Grill Nights", dist: "3 mins", time: "3 mins" },
+          { name: "Madras Mess & Kabab Hotspot", dist: "4 mins", time: "4 mins" },
+          { name: "Dinosaur Park", dist: "4 mins", time: "4 mins" },
+          { name: "Raagam Garden Restaurant", dist: "7 mins", time: "7 mins" },
+          { name: "Café Foodista & Banana Leaf Restaurant", dist: "8 mins", time: "8 mins" },
+          { name: "Hotel Kannappa & Samy's Family Cuisine", dist: "12 mins", time: "12 mins" },
+          { name: "Sona Mina & Cauvery Theatres", dist: "14 mins", time: "14 mins" },
+          { name: "FSM Mart - Cantonment & Mariyam Theatre", dist: "15 mins", time: "15 mins" }
+        ]
+      }
+    ],
+    testimonials: [
+      {
+        name: "K. S. Narayanan",
+        role: "NRI Investor, Singapore",
+        quote: "Being just 2 mins from Trichy Airport on the 80-ft highway makes G Square Supremee an unbeatable plot investment. Excellent appreciation potential.",
+        rating: 5
+      },
+      {
+        name: "Dr. A. Joseph Raj",
+        role: "Professor, MIET",
+        quote: "Proximity to MIET institutions and having 24/7 metro water access made this our top choice. Clean paperwork and immediate DTCP approval.",
+        rating: 5
+      },
+      {
+        name: "S. Meenakshi Sundaram",
+        role: "Business Owner, Trichy",
+        quote: "A limited 38-unit boutique community ensures privacy and security. The road quality and 1-year free maintenance are wonderful benefits.",
+        rating: 5
+      }
+    ]
+  },
+
+  "nandana": {
+    id: "nandana",
+    slug: "nandana",
+    template: 2,
+    aliases: ["g-square-nandana"],
+    name: "G Square Nandana",
+    brandName: "G SQUARE",
+    subtitle: "51-Acre Mega Secured Plot Community along Arcot–Cheyyar Road",
+    headline: "G Square Nandana - DTCP Approved Villa Plots in Ranipet / Vellore",
+    heroDesc: "A grand 51-acre integrated plotted community with 262 ready-to-construct villa plots along Arcot–Cheyyar Road (SH5). Strategically situated near Adhiparasakthi College of Engineering, SIDCO Industrial Hub, and prime Arcot-Vellore corridors.",
+    city: "Ranipet / Vellore",
+    state: "Tamil Nadu",
+    location: "Arcot – Cheyyar Road (SH5), Ranipet / Vellore",
+    address: "Along Arcot–Cheyyar Road (SH5), Near Adhiparasakthi College & SIDCO Industrial Hub, Ranipet - 632503",
+    area: "51 Acres",
+    units: "262 Units",
+    unitType: "Residential Villa Plots",
+    reraId: "DTCP Approved Layout",
+    approval: "DTCP Approved Layout",
+    status: "Ready to Construct",
+    startingSize: "600 Sq.ft. Onwards",
+    startingPrice: "Rs. 799 / Sq.ft. Onwards*",
+    pricePerSqFt: "Rs. 799 / Sq.ft.",
+    phone: "+91 89395 40008",
+    displayPhone: "+91 89395 40008",
+    whatsapp: "918939540008",
+    theme: {
+      primary: "#064e3b",         // Deep Forest / Emerald
+      primaryDark: "#022c22",
+      accent: "#0d9488",          // Teal Accent
+      accentLight: "#2dd4bf",
+      accentHover: "#0f766e",
+      surface: "#f0fdf4",
+      cardBg: "#FFFFFF",
+      borderLine: "#dcfce7",
+      badgeColor: "#059669",
+      gradient: "from-[#064e3b] via-[#047857] to-[#0d9488]",
+      heroOverlay: "rgba(6, 78, 59, 0.88)"
+    },
+    assets: {
+      logo: "/projects/nandana/logo.svg",
+      heroBanner: "/projects/banners/grand_luxury_villa_palms.jpg",
+      mobileBanner: "/projects/banners/grand_luxury_villa_palms.jpg",
+      aboutImage: "/projects/luxury_aerial_township.jpg",
+      layoutPlan: "/projects/blue_hills_landscape_plots.jpg",
+      brochure: "/projects/artistic-enclave/brochure.pdf",
+      gallery: [
+        { src: "/projects/luxury_aerial_township.jpg", caption: "51-Acre Mega Township Panoramic Overview" },
+        { src: "/projects/banners/grand_luxury_villa_palms.jpg", caption: "Green Avenues & Landscaped Open Spaces" },
+        { src: "/projects/luxury_modern_villa.jpg", caption: "Ready-to-Build Custom Villa Architecture" },
+        { src: "/projects/luxury_park_pathway.jpg", caption: "Pedestrian Walkways & Tree Plantations" },
+        { src: "/projects/multipurpose_court_blue.jpg", caption: "World-Class Sports & Recreation Amenities" }
+      ]
+    },
+    highlights: [
+      { number: "51", unit: "Acres", label: "Mega Township", desc: "Vellore-Ranipet's largest 51-acre secured community" },
+      { number: "262", unit: "Plots", label: "Villa Plots", desc: "Spacious residential plots starting from 600 sq.ft" },
+      { number: "SH5", unit: "Highway", label: "Arcot–Cheyyar", desc: "Direct highway frontage with seamless transit" },
+      { number: "800m", unit: "Distance", label: "Adhiparasakthi", desc: "Adjacent to top schools & engineering colleges" },
+      { number: "SIDCO", unit: "Ecosystem", label: "Industrial Hub", desc: "Close to prime industrial & employment belts" },
+      { number: "100%", unit: "Approved", label: "DTCP Layout", desc: "Clear legal documentation & immediate registration" }
+    ],
+    pricingTable: [
+      {
+        type: "Starter Home Plot",
+        size: "600 Sq.ft.",
+        dimension: "Compact Villa Plot",
+        price: "Rs. 4.79 Lakhs*",
+        pricePerUnit: "Rs. 799 / Sq.ft.",
+        highlight: "Lowest Price"
+      },
+      {
+        type: "Standard Family Plot",
+        size: "1,000 Sq.ft.",
+        dimension: "Most Preferred",
+        price: "Rs. 7.99 Lakhs*",
+        pricePerUnit: "Rs. 799 / Sq.ft.",
+        highlight: "Popular Choice"
+      },
+      {
+        type: "Executive Villa Plot",
+        size: "1,500 Sq.ft.",
+        dimension: "Wide Road Frontage",
+        price: "Rs. 11.98 Lakhs*",
+        pricePerUnit: "Rs. 799 / Sq.ft.",
+        highlight: "High ROI"
+      },
+      {
+        type: "Grand Estate Plot",
+        size: "2,000+ Sq.ft.",
+        dimension: "Spacious Duplex Villa",
+        price: "Rs. 15.98 Lakhs*",
+        pricePerUnit: "Rs. 799 / Sq.ft.",
+        highlight: "Grand Living"
+      }
+    ],
+    offer: {
+      title: "Unmatched Value in Vellore-Ranipet Corridor",
+      subtitle: "51-Acre mega secured layout at just ₹799/Sq.ft.!",
+      condition: "Limited period pre-launch offer. 100% DTCP approved with 1 year free maintenance.",
+      tag: "Best Price Deal",
+      image: "/projects/luxury_aerial_township.jpg"
+    },
+    salientFeatures: [
+      {
+        title: "51-Acre Mega Layout",
+        desc: "Expansive green township with wide bitumen internal roads and comprehensive infrastructure."
+      },
+      {
+        title: "Prime SH5 Highway Access",
+        desc: "Situated right on Arcot–Cheyyar Road with easy access to Arcot, Ranipet, and Vellore."
+      },
+      {
+        title: "Close to SIDCO Industrial Hub",
+        desc: "High rental demand and massive capital appreciation driven by the industrial ecosystem."
+      },
+      {
+        title: "1-Year Free Maintenance",
+        desc: "Complete maintenance of common roads, green parks, and security free for the first year."
+      },
+      {
+        title: "24x7 Security & CCTV",
+        desc: "Gated entrance with round-the-clock security personnel and camera surveillance."
+      },
+      {
+        title: "G Square Build Assist",
+        desc: "End-to-end guidance from plan sanctions to contractor selection to build your dream home."
+      }
+    ],
+    amenities: [
+      { name: "Children Play Area", desc: "Safe play rides & outdoor games", category: "Kids" },
+      { name: "Jogging Track", desc: "Tree-shaded morning walking path", category: "Fitness" },
+      { name: "Landscaped Gardens", desc: "Lush green community parks", category: "Nature" },
+      { name: "Multipurpose Court", desc: "Court for outdoor games", category: "Sports" },
+      { name: "Reflexology Pathway", desc: "Wellness stone walkway", category: "Wellness" },
+      { name: "Wide Tar Roads", desc: "Bitumen roads with streetlights", category: "Infrastructure" },
+      { name: "24x7 Security & CCTV", desc: "Secured community boundary", category: "Safety" }
+    ],
+    locationHighlights: [
+      {
+        category: "Schools",
+        icon: "GraduationCap",
+        places: [
+          { name: "Sri Jayendra Saraswathi Swamigal Matric School", dist: "800 m", time: "2 mins" },
+          { name: "SDA School Vellore", dist: "950 m", time: "2 mins" },
+          { name: "Government Boys Higher Sec School", dist: "2.8 km", time: "6 mins" }
+        ]
+      },
+      {
+        category: "Colleges",
+        icon: "Building2",
+        places: [
+          { name: "Adhiparasakthi College of Arts & Science", dist: "800 m", time: "2 mins" },
+          { name: "Adhiparasakthi Agricultural College", dist: "2.5 km", time: "5 mins" },
+          { name: "Adhiparasakthi Engineering College", dist: "3.2 km", time: "7 mins" }
+        ]
+      },
+      {
+        category: "Hospitals",
+        icon: "HeartPulse",
+        places: [
+          { name: "Arumbakkam Primary Health Centre", dist: "5.0 km", time: "9 mins" },
+          { name: "Arcot Government Hospital", dist: "7.5 km", time: "14 mins" },
+          { name: "CMC Hospital Vellore (Ranipet Campus)", dist: "18 km", time: "25 mins" }
+        ]
+      },
+      {
+        category: "Transit & Dining",
+        icon: "Train",
+        places: [
+          { name: "Bhuvaneshwari Hotel", dist: "650 m", time: "1 min" },
+          { name: "Food Street", dist: "1.4 km", time: "3 mins" },
+          { name: "Arcot Bus Stand", dist: "7 km", time: "12 mins" },
+          { name: "Ranipet Railway Station", dist: "14 km", time: "20 mins" }
+        ]
+      }
+    ],
+    testimonials: [
+      {
+        name: "V. Chandrasekaran",
+        role: "SIDCO Executive, Ranipet",
+        quote: "At ₹799/sq.ft in a 51-acre secured community along SH5, G Square Nandana is the best investment opportunity around Arcot and Ranipet.",
+        rating: 5
+      },
+      {
+        name: "T. Manjunathan",
+        role: "Teacher, Arcot",
+        quote: "Proximity to Sri Jayendra Saraswathi School and Adhiparasakthi College makes it extremely convenient for families. Very peaceful and green surroundings.",
+        rating: 5
+      },
+      {
+        name: "K. Balamurugan",
+        role: "Entrepreneur",
+        quote: "DTCP approval with transparent documentation. 1-year free maintenance and broad blacktop roads give complete confidence.",
+        rating: 5
+      }
+    ]
+  },
+
+  "pearl-county": {
+    id: "pearl-county",
+    slug: "pearl-county",
+    template: 2,
+    aliases: ["g-square-pearl-county", "pearlcounty"],
+    name: "G Square Pearl County",
+    brandName: "G SQUARE",
+    subtitle: "Tuticorin's 1st Secured Villa Plot Community with 20 Amenities",
+    headline: "G Square Pearl County - Premium Ready-to-Build Villa Plots in Tuticorin",
+    heroDesc: "Spread across 8.98 acres featuring 215 DTCP-approved residential villa plots in prime Tuticorin. Situated directly opposite St. Ann's School, just 600m from Hyundai Showroom and 2 km from DMart Supermarket with 20 world-class amenities.",
+    city: "Tuticorin",
+    state: "Tamil Nadu",
+    location: "Opposite St. Ann's School, Tuticorin",
+    address: "Opposite St. Ann's School, 600m from Hyundai Showroom, 2 km from DMart, Tuticorin - 628008",
+    area: "8.98 Acres",
+    units: "215 Units",
+    unitType: "Residential Villa Plots",
+    reraId: "DTCP Approved Layout",
+    approval: "DTCP Approved Layout",
+    status: "Ready to Construct",
+    startingSize: "1.48 Cents (645 Sq.ft.) Onwards",
+    startingPrice: "Rs. 8.9 Lakhs / Cent Onwards*",
+    pricePerSqFt: "Approx. Rs. 2,043 / Sq.ft.",
+    phone: "+91 89395 40008",
+    displayPhone: "+91 89395 40008",
+    whatsapp: "918939540008",
+    theme: {
+      primary: "#0C2340",         // Navy
+      primaryDark: "#061A30",
+      accent: "#0284c7",          // Coastal Pearl Cyan / Blue
+      accentLight: "#38bdf8",
+      accentHover: "#0369a1",
+      surface: "#f0f9ff",
+      cardBg: "#FFFFFF",
+      borderLine: "#e0f2fe",
+      badgeColor: "#0284c7",
+      gradient: "from-[#0C2340] via-[#0369a1] to-[#0284c7]",
+      heroOverlay: "rgba(12, 35, 64, 0.88)"
+    },
+    assets: {
+      logo: "/projects/pearl-county/logo.svg",
+      heroBanner: "/projects/banners/sunny_california_luxury_villa.jpg",
+      mobileBanner: "/projects/banners/sunny_california_luxury_villa.jpg",
+      aboutImage: "/projects/artistic-enclave/free/free_about_villa.jpg",
+      layoutPlan: "/projects/artistic-enclave/layout-plan.webp",
+      brochure: "/projects/artistic-enclave/brochure.pdf",
+      gallery: [
+        { src: "/projects/banners/sunny_california_luxury_villa.jpg", caption: "Grand Modern Villa Architecture Concept" },
+        { src: "/projects/luxury_modern_villa.jpg", caption: "Ready-to-Build Luxury Villa Community" },
+        { src: "/projects/luxury_park_pathway.jpg", caption: "Wide Paved Avenues & Shady Trees" },
+        { src: "/projects/multipurpose_court_blue.jpg", caption: "Multipurpose Sports & Fitness Court" },
+        { src: "/projects/luxury_amenity_clubhouse.jpg", caption: "20 World-Class Lifestyle & Leisure Amenities" }
+      ]
+    },
+    highlights: [
+      { number: "8.98", unit: "Acres", label: "Grand Township", desc: "Tuticorin's premier 8.98-acre secured plot community" },
+      { number: "215", unit: "Plots", label: "Villa Plots", desc: "Well-demarcated residential plots starting from 1.48 cents" },
+      { number: "100m", unit: "Distance", label: "St. Ann's School", desc: "Opposite to top-rated educational institution" },
+      { number: "20", unit: "World-Class", label: "Amenities", desc: "Sports, fitness, leisure & children play amenities" },
+      { number: "2 km", unit: "Distance", label: "DMart Supermarket", desc: "Unrivaled convenience for daily shopping & living" },
+      { number: "100%", unit: "Approved", label: "DTCP Approved", desc: "Clear title, parent deed and bank loan eligibility" }
+    ],
+    pricingTable: [
+      {
+        type: "Compact Villa Plot",
+        size: "1.48 Cents (645 Sq.ft.)",
+        dimension: "Starting size",
+        price: "Rs. 13.17 Lakhs*",
+        pricePerUnit: "Rs. 2,043 / Sq.ft.",
+        highlight: "Ideal Starter Plot"
+      },
+      {
+        type: "Standard Villa Plot",
+        size: "2.5 Cents (1,089 Sq.ft.)",
+        dimension: "Popular Family Choice",
+        price: "Rs. 22.25 Lakhs*",
+        pricePerUnit: "Rs. 2,043 / Sq.ft.",
+        highlight: "Most Preferred"
+      },
+      {
+        type: "Premium Villa Plot",
+        size: "3.5 Cents (1,524 Sq.ft.)",
+        dimension: "Corner & East Facing",
+        price: "Rs. 31.15 Lakhs*",
+        pricePerUnit: "Rs. 2,043 / Sq.ft.",
+        highlight: "Luxury Living"
+      },
+      {
+        type: "Executive Grand Plot",
+        size: "5.0 Cents (2,178 Sq.ft.)",
+        dimension: "Large Duplex Ready",
+        price: "Rs. 44.50 Lakhs*",
+        pricePerUnit: "Rs. 2,043 / Sq.ft.",
+        highlight: "Grand Estate"
+      }
+    ],
+    offer: {
+      title: "Lowest Price Guarantee in Tuticorin",
+      subtitle: "Unmatched price for prime DTCP villa plots with 20 amenities opposite St. Ann's School!",
+      condition: "Launch price of ₹8.9 Lakhs/Cent. Fast-moving plots, book early.",
+      tag: "Best Value Deal",
+      image: "/projects/banners/sunny_california_luxury_villa.jpg"
+    },
+    salientFeatures: [
+      {
+        title: "Opposite St. Ann's School",
+        desc: "Walk your children to school in 1 minute. Premium family-centric residential neighborhood."
+      },
+      {
+        title: "20 World-Class Amenities",
+        desc: "Badminton court, kids play zone, reflexology path, outdoor gym, and lush green parks."
+      },
+      {
+        title: "1-Year Free Maintenance",
+        desc: "Road upkeep, gardening, streetlighting, and security managed completely free for the 1st year."
+      },
+      {
+        title: "DTCP Approved Layout",
+        desc: "100% verified legal documentation with parent deeds and eligibility for all major bank loans."
+      },
+      {
+        title: "24x7 CCTV Surveillance",
+        desc: "Gated entrance with round-the-clock security guards and camera coverage across all roads."
+      },
+      {
+        title: "G Square Build Assist",
+        desc: "Complimentary architectural guidance and trusted contractor connections to build your villa."
+      }
+    ],
+    amenities: [
+      { name: "Cricket Practice Net", desc: "Safety netted cricket pitch", category: "Sports" },
+      { name: "Badminton Court", desc: "Dedicated outdoor court", category: "Sports" },
+      { name: "Children Play Area", desc: "Modern swings, slides & play equipment", category: "Kids" },
+      { name: "Jogging & Walking Track", desc: "Paved pathways with tree canopy", category: "Fitness" },
+      { name: "Outdoor Gym", desc: "Fitness stations for all ages", category: "Fitness" },
+      { name: "Reflexology Pathway", desc: "Acupressure stone walking track", category: "Wellness" },
+      { name: "Lush Community Parks", desc: "Manicured central green lawns", category: "Nature" },
+      { name: "Internal Blacktop Roads", desc: "High-durability tar roads with streetlights", category: "Infrastructure" },
+      { name: "24x7 Security & CCTV", desc: "Secured community boundary", category: "Safety" }
+    ],
+    locationHighlights: [
+      {
+        category: "Schools",
+        icon: "GraduationCap",
+        places: [
+          { name: "St. Ann's School", dist: "100 m", time: "1 min" },
+          { name: "Velavan Vidyalaya School", dist: "1.5 km", time: "3 mins" },
+          { name: "BMC Matriculation School", dist: "2.8 km", time: "6 mins" }
+        ]
+      },
+      {
+        category: "Colleges",
+        icon: "Building2",
+        places: [
+          { name: "A.P.C. Mahalaxmi College for Women", dist: "1.5 km", time: "3 mins" },
+          { name: "V.O. Chidambaram College", dist: "4.2 km", time: "8 mins" },
+          { name: "St. Mary's College", dist: "5.0 km", time: "10 mins" }
+        ]
+      },
+      {
+        category: "Hospitals",
+        icon: "HeartPulse",
+        places: [
+          { name: "Royal Hospital", dist: "500 m", time: "1 min" },
+          { name: "AVM Hospital", dist: "4.5 km", time: "9 mins" },
+          { name: "Tuticorin Government Medical College Hospital", dist: "5.8 km", time: "12 mins" }
+        ]
+      },
+      {
+        category: "Transit & Dining",
+        icon: "Train",
+        places: [
+          { name: "Hyundai Showroom", dist: "600 m", time: "1 min" },
+          { name: "DMart Supermarket", dist: "2.0 km", time: "4 mins" },
+          { name: "Tuticorin New Bus Stand", dist: "4.0 km", time: "8 mins" },
+          { name: "Tuticorin Railway Station", dist: "5.5 km", time: "12 mins" },
+          { name: "Hotel Alwin & Grace Restaurant", dist: "3.2 km", time: "6 mins" }
+        ]
+      }
+    ],
+    testimonials: [
+      {
+        name: "G. Soundarapandian",
+        role: "Port Logistics Executive, Tuticorin",
+        quote: "Being right opposite St. Ann's School and 2 km from DMart makes G Square Pearl County the most convenient place to build a family home in Tuticorin.",
+        rating: 5
+      },
+      {
+        name: "Dr. M. Jebaraj",
+        role: "Physician, Tuticorin",
+        quote: "Royal Hospital is just 500m away. Excellent 20 amenities, broad bitumen roads, and prompt DTCP paperwork.",
+        rating: 5
+      },
+      {
+        name: "S. Ponmathi",
+        role: "Professor, A.P.C. Mahalaxmi College",
+        quote: "We loved the tranquil environment and plot sizes. Just 3 mins from my college and safe for kids with 24x7 security.",
+        rating: 5
+      }
+    ]
   }
 };
 

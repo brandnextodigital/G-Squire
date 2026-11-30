@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 60" width="320" height="60">
+  <image href="/GQuretransporetnLogo.png" x="0" y="5" height="50" width="90" preserveAspectRatio="xMidYMid meet" />
+  <line x1="98" y1="10" x2="98" y2="50" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="110" y="27" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#0C2340" letter-spacing="1.5">G SQUARE</text>
+  <text x="110" y="47" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#059669" letter-spacing="1">NANDANA</text>
+</svg>
