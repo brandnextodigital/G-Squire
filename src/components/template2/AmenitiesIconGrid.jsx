@@ -1,137 +1,107 @@
 import React, { useState } from 'react';
 import EnquiryModal from './EnquiryModal';
 
+const getAmenityIcon = (category = '') => {
+    const cat = category.toLowerCase();
+    if (cat.includes('sport')) {
+        return (
+            <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <circle cx="12" cy="12" r="4" />
+            </svg>
+        );
+    }
+    if (cat.includes('fitness')) {
+        return (
+            <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M6 7v10M18 7v10M4 9a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1V9zm12 0a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1V9zM8 12h8" />
+            </svg>
+        );
+    }
+    if (cat.includes('kid')) {
+        return (
+            <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
+                <circle cx="12" cy="6" r="3" />
+                <path strokeLinecap="round" strokeLinejoin="round" d="M6 18l6-4 6 4M12 9v5" />
+            </svg>
+        );
+    }
+    if (cat.includes('well')) {
+        return (
+            <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path strokeLinecap="round" strokeLinejoin="round" d="M12 7v5l3 3" />
+            </svg>
+        );
+    }
+    if (cat.includes('nature') || cat.includes('env')) {
+        return (
+            <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M12 21v-8m0 0a5 5 0 10-5-5c0 2.5 2 5 5 5zm0 0a5 5 0 115-5c0 2.5-2 5-5 5z" />
+            </svg>
+        );
+    }
+    if (cat.includes('safe')) {
+        return (
+            <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+        );
+    }
+    if (cat.includes('infra')) {
+        return (
+            <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M4 19L8 5m8 0l4 14M12 5v14" />
+            </svg>
+        );
+    }
+    return (
+        <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M3 10l9-7 9 7v11H3V10z" />
+            <path strokeLinecap="round" strokeLinejoin="round" d="M9 21V12h6v9" />
+        </svg>
+    );
+};
+
 const AmenitiesIconGrid = ({ project }) => {
     const [isModalOpen, setIsModalOpen] = useState(false);
 
-    // 12 Signature Major Amenities from Master Layout
-    const majorAmenities = [
-        {
-            title: "Clubhouse & Recreation Hub",
-            tag: "Club Amenity",
-            description: "Grand community clubhouse with indoor games and executive lounge.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                </svg>
-            )
-        },
-        {
-            title: "Outdoor Fitness Stations",
-            tag: "Wellness",
-            description: "State-of-the-art open-air gym equipped with multi-station workout gear.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 7v10M18 7v10M4 9a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1V9zm12 0a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1V9zM8 12h8" />
-                </svg>
-            )
-        },
+    const defaultAmenities = [
         {
             title: "Jogging & Walking Track",
-            tag: "Sports",
-            description: "Dedicated landscaped track with anti-skid paving amidst lush green avenues.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-            )
+            tag: "Fitness",
+            description: "Dedicated landscaped track with anti-skid paving amidst green avenues.",
+            icon: getAmenityIcon('Fitness')
         },
         {
-            title: "Multipurpose Sports Court",
-            tag: "Sports",
-            description: "All-weather marked court for badminton, basketball practice, and volleyball.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <rect x="3" y="3" width="18" height="18" rx="2" />
-                    <line x1="3" y1="12" x2="21" y2="12" />
-                    <circle cx="12" cy="12" r="4" />
-                </svg>
-            )
-        },
-        {
-            title: "Children's Play Park",
+            title: "Children's Play Area",
             tag: "Kids",
-            description: "Safe rubber-matted play zone featuring modern jungle gym, slides, and swings.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <circle cx="12" cy="6" r="3" />
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18l6-4 6 4M12 9v5" />
-                </svg>
-            )
+            description: "Safe play zone featuring modern play equipment and open space.",
+            icon: getAmenityIcon('Kids')
         },
         {
-            title: "Gazebo Seating & Sit-Outs",
-            tag: "Leisure",
-            description: "Shaded designer pergolas and gazebos nestled amidst aromatic flowering shrubs.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M3 10l9-7 9 7v11H3V10z" />
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 21V12h6v9" />
-                </svg>
-            )
-        },
-        {
-            title: "Senior Citizens Corner",
-            tag: "Community",
-            description: "Quiet relaxation plaza with reflexology pathway and ergonomic benches.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <circle cx="12" cy="12" r="9" />
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 7v5l3 3" />
-                </svg>
-            )
-        },
-        {
-            title: "Avenue Tree Plantations",
-            tag: "Greenery",
-            description: "Shaded green corridors with flowering plants along all major interior roads.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 21v-8m0 0a5 5 0 10-5-5c0 2.5 2 5 5 5zm0 0a5 5 0 115-5c0 2.5-2 5-5 5z" />
-                </svg>
-            )
-        },
-        {
-            title: "Blacktop Wide Internal Roads",
+            title: "Blacktop Internal Roads",
             tag: "Infrastructure",
-            description: "Engineered 40ft & 30ft tar roads with underground storm water drainage.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M4 19L8 5m8 0l4 14M12 5v14" />
-                </svg>
-            )
+            description: "Wide blacktop internal roads with dedicated pedestrian walkways.",
+            icon: getAmenityIcon('Infrastructure')
         },
         {
             title: "24x7 Security & CCTV",
             tag: "Safety",
-            description: "Grand entrance arch with security cabin and round-the-clock surveillance.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                </svg>
-            )
-        },
-        {
-            title: "LED Street Lighting",
-            tag: "Infrastructure",
-            description: "Energy-efficient LED street lights illuminating every avenue and pathway.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83" />
-                </svg>
-            )
-        },
-        {
-            title: "Underground EB & Water Lines",
-            tag: "Infrastructure",
-            description: "Concealed electricity conduits and individual water connection provisions.",
-            icon: (
-                <svg className="w-10 h-10 md:w-12 md:h-12" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-            )
+            description: "Grand entrance gate with security cabin and round-the-clock surveillance.",
+            icon: getAmenityIcon('Safety')
         }
     ];
+
+    const majorAmenities = (project?.amenities?.length)
+        ? project.amenities.map(a => ({
+            title: a.name,
+            tag: a.category || 'Community',
+            description: a.desc || '',
+            icon: getAmenityIcon(a.category)
+        }))
+        : defaultAmenities;
 
     return (
         <section id="amenities" className="section-padding bg-white relative overflow-hidden">
@@ -146,11 +116,11 @@ const AmenitiesIconGrid = ({ project }) => {
                         Signature <span className="text-gold italic">Amenities</span>
                     </h2>
                     <p className="text-luxury-text text-sm sm:text-base max-w-2xl mx-auto font-sans leading-relaxed">
-                        Immerse yourself in thoughtfully curated lifestyle features, recreational parks, and community infrastructure designed for every generation.
+                        Immerse yourself in thoughtfully curated lifestyle features, landscaped parks, and community infrastructure designed for every generation.
                     </p>
                 </div>
 
-                {/* 12 Amenities Grid (2 per row on mobile, 2 on sm, 3 on lg, 4 on xl) */}
+                {/* Amenities Grid */}
                 <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6 animate-fade-up animate-delay-1">
                     {majorAmenities.map((amenity, index) => (
                         <div

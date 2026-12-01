@@ -5,7 +5,7 @@ const Gallery = ({ project }) => {
         { id: 1, img: '/projects/artistic-enclave/free/free_hero_villa.jpg', title: "Aerial View", subtitle: "WIDE BLACKTOP ROADS & STREET LIGHTS" },
         { id: 2, img: '/projects/artistic-enclave/free/free_plotted_land.jpg', title: "Avenue Roads", subtitle: "TREE-LINED INTERNAL ROADS" },
         { id: 3, img: '/projects/artistic-enclave/free/free_duplex_villa.jpg', title: "Ready-to-Build Plots", subtitle: "PLOTS MARKED WITH STONES & NUMBERS" },
-        { id: 4, img: '/projects/artistic-enclave/free/free_clubhouse_pool.jpg', title: "Clubhouse & Amenities", subtitle: "RESORT STYLE COMMUNITY LIVING" },
+        { id: 4, img: '/projects/luxury_park_pathway.jpg', title: "Landscaped Parks & Pathways", subtitle: "GREEN OPEN SPACES & WALKWAYS" },
         { id: 5, img: '/projects/artistic-enclave/free/free_community_avenue.jpg', title: "Landscaped Avenues", subtitle: "SHADY GREEN PARKS & WALKWAYS" }
     ];
 
@@ -19,8 +19,6 @@ const Gallery = ({ project }) => {
         : defaultSlides;
 
     const [current, setCurrent] = useState(0);
-    const [isLightboxOpen, setIsLightboxOpen] = useState(false);
-    const [lightboxIdx, setLightboxIdx] = useState(0);
 
     const prev = useCallback(() => {
         setCurrent((c) => (c - 1 + slides.length) % slides.length);
@@ -30,37 +28,12 @@ const Gallery = ({ project }) => {
         setCurrent((c) => (c + 1) % slides.length);
     }, [slides.length]);
 
-    const openLightbox = (index) => {
-        setLightboxIdx(index);
-        setIsLightboxOpen(true);
-    };
-
-    const prevLightbox = useCallback(() => {
-        setLightboxIdx((c) => (c - 1 + slides.length) % slides.length);
-    }, [slides.length]);
-
-    const nextLightbox = useCallback(() => {
-        setLightboxIdx((c) => (c + 1) % slides.length);
-    }, [slides.length]);
-
     useEffect(() => {
-        const handleKeyDown = (e) => {
-            if (!isLightboxOpen) return;
-            if (e.key === 'Escape') setIsLightboxOpen(false);
-            if (e.key === 'ArrowLeft') prevLightbox();
-            if (e.key === 'ArrowRight') nextLightbox();
-        };
-        window.addEventListener('keydown', handleKeyDown);
-        return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [isLightboxOpen, prevLightbox, nextLightbox]);
-
-    useEffect(() => {
-        if (isLightboxOpen) return;
         const timer = setInterval(() => {
             setCurrent((prevIdx) => (prevIdx + 1) % slides.length);
         }, 5000);
         return () => clearInterval(timer);
-    }, [isLightboxOpen, slides.length]);
+    }, [slides.length]);
 
     const visibleSlides = [0, 1, 2].map((offset) => {
         const idx = (current + offset) % slides.length;
@@ -89,19 +62,18 @@ const Gallery = ({ project }) => {
                     {visibleSlides.map((slide) => (
                         <div
                             key={`${slide.id}-${slide.offset}`}
-                            onClick={() => openLightbox(slide.actualIndex)}
-                            className={`relative h-[260px] sm:h-[280px] lg:h-[300px] rounded-2xl overflow-hidden cursor-pointer group shadow-md border border-gray-200/80 ${
+                            className={`relative h-[260px] sm:h-[280px] lg:h-[300px] rounded-2xl overflow-hidden shadow-md border border-gray-200/80 ${
                                 slide.offset > 0 ? 'hidden md:block' : 'block'
                             }`}
                         >
                             <img
                                 src={slide.img}
                                 alt={slide.title}
-                                className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                                className="w-full h-full object-cover"
                             />
 
                             {/* Bottom Gradient Overlay */}
-                            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex items-end justify-between p-5 sm:p-6 gap-3">
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex items-end p-5 sm:p-6">
                                 <div className="min-w-0">
                                     <h3 className="text-lg sm:text-xl font-heading !text-white font-semibold leading-snug drop-shadow-md line-clamp-1">
                                         {slide.title}
@@ -110,15 +82,6 @@ const Gallery = ({ project }) => {
                                         {slide.subtitle}
                                     </p>
                                 </div>
-
-                                <span
-                                    aria-hidden="true"
-                                    className="w-10 h-10 rounded-full bg-[var(--t2-blue,#0284c7)] group-hover:bg-[var(--t2-navy,#0C2340)] text-white flex items-center justify-center shrink-0 shadow-lg transition-colors duration-300"
-                                >
-                                    <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M15 3h6m0 0v6m0-6l-7 7M9 21H3m0 0v-6m0 6l7-7" />
-                                    </svg>
-                                </span>
                             </div>
                         </div>
                     ))}
@@ -164,52 +127,6 @@ const Gallery = ({ project }) => {
                     </button>
                 </div>
             </div>
-
-            {/* Fullscreen Lightbox */}
-            {isLightboxOpen && (
-                <div className="fixed inset-0 z-[150] bg-black/95 flex items-center justify-center p-4">
-                    <button
-                        onClick={() => setIsLightboxOpen(false)}
-                        className="absolute top-6 right-6 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
-                        aria-label="Close Gallery"
-                    >
-                        <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                        </svg>
-                    </button>
-
-                    <button
-                        onClick={prevLightbox}
-                        className="absolute left-4 sm:left-6 top-1/2 -translate-y-1/2 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
-                        aria-label="Previous Fullscreen Image"
-                    >
-                        <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
-                        </svg>
-                    </button>
-
-                    <div className="max-w-5xl max-h-[85vh] flex flex-col items-center">
-                        <img
-                            src={slides[lightboxIdx]?.img}
-                            alt={slides[lightboxIdx]?.title}
-                            className="max-w-full max-h-[75vh] object-contain rounded-lg shadow-2xl"
-                        />
-                        <p className="!text-white font-heading text-lg mt-4 text-center">
-                            {slides[lightboxIdx]?.title}
-                        </p>
-                    </div>
-
-                    <button
-                        onClick={nextLightbox}
-                        className="absolute right-4 sm:right-6 top-1/2 -translate-y-1/2 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
-                        aria-label="Next Fullscreen Image"
-                    >
-                        <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-                        </svg>
-                    </button>
-                </div>
-            )}
         </section>
     );
 };

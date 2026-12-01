@@ -19,7 +19,7 @@ const defaultTestimonials = [
         id: 3,
         name: "Dr. Ananthi V.",
         role: "G Square Customer",
-        quote: "Finding a secured gated community with 24x7 security, grand entrance arch, and clubhouse within city limits was our priority. G Square delivered exactly as promised.",
+        quote: "Finding a secured gated community with 24x7 security, grand entrance arch, and landscaped parks within city limits was our priority. G Square delivered exactly as promised.",
         rating: 5,
     }
 ];

@@ -40,6 +40,9 @@ function App() {
           {/* Project 8: G Square Pearl County (Template 2) */}
           <Route path="/pearl-county" element={<Template2LandingPage forcedSlug="pearl-county" />} />
 
+          {/* Project 9: G Square The Residency (Template 2) */}
+          <Route path="/the-residency" element={<Template2LandingPage forcedSlug="the-residency" />} />
+
           {/* Thank You Routes */}
           <Route path="/:projectSlug/thank-you" element={<ProjectThankYou />} />
           <Route path="/thank-you" element={<ProjectThankYou />} />

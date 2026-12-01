@@ -51,7 +51,7 @@ export const projectsData = {
         { src: "/projects/artistic-enclave/free/free_hero_villa.jpg", caption: "Grand Modern Villa Architecture" },
         { src: "/projects/artistic-enclave/free/free_plotted_land.jpg", caption: "Expansive Green Residential Plotted Community" },
         { src: "/projects/artistic-enclave/free/free_duplex_villa.jpg", caption: "Contemporary Duplex Villa Living" },
-        { src: "/projects/artistic-enclave/free/free_clubhouse_pool.jpg", caption: "Resort Clubhouse & Swimming Pool Amenities" },
+        { src: "/projects/luxury_park_pathway.jpg", caption: "Landscaped Community Parks & Green Avenues" },
         { src: "/projects/artistic-enclave/free/free_community_avenue.jpg", caption: "Paved Internal Avenues & Shady Trees" },
         { src: "/projects/artistic-enclave/site_1_web.jpg", caption: "Aerial View of G Square Artistic Enclave" },
         { src: "/projects/artistic-enclave/site_2_web.jpg", caption: "Secured Gated Community Layout & Parks" },
@@ -107,8 +107,8 @@ export const projectsData = {
     offer: {
       title: "Lowest Price Match Guarantee",
       subtitle: "Found a lower price than ours? Get the plot for just ₹1!",
-      condition: "Valid within 3 km travel distance from project. Limited period launch benefit.",
-      tag: "Limited Period Offer",
+      condition: "Valid within 3 km travel distance from project. Exclusive value benefit for a limited period.",
+      tag: "Exclusive Value Offer",
       image: "/projects/artistic-enclave/free/free_launch_villa.jpg"
     },
     salientFeatures: [
@@ -156,38 +156,38 @@ export const projectsData = {
         category: "Schools",
         icon: "GraduationCap",
         places: [
-          { name: "Amrita Vidyalayam CBSE School", dist: "35 m (Adjoining)", time: "1 min walk" },
-          { name: "Vedic Vidyashram CBSE School", dist: "1.3 km", time: "3 mins" },
-          { name: "Rose Mary Matric Higher Sec School", dist: "3.2 km", time: "6 mins" }
+          { name: "Amrita Vidyalayam CBSE School", dist: "35 m (Adjoining)" },
+          { name: "Vedic Vidyashram CBSE School", dist: "1.3 km" },
+          { name: "Rose Mary Matric Higher Sec School", dist: "3.2 km" }
         ]
       },
       {
         category: "Colleges",
         icon: "Building2",
         places: [
-          { name: "Thamirabharani Engineering College", dist: "2.9 km", time: "5 mins" },
-          { name: "St. Xavier’s College", dist: "5.5 km", time: "10 mins" },
-          { name: "Sarah Tucker College", dist: "6.2 km", time: "12 mins" }
+          { name: "Thamirabharani Engineering College", dist: "2.9 km" },
+          { name: "St. Xavier’s College", dist: "5.5 km" },
+          { name: "Sarah Tucker College", dist: "6.2 km" }
         ]
       },
       {
         category: "Hospitals",
         icon: "HeartPulse",
         places: [
-          { name: "Santhosh Hospitals", dist: "800 m", time: "2 mins" },
-          { name: "Kaveri Hospital", dist: "4.5 km", time: "8 mins" },
-          { name: "ESIC Hospital", dist: "5.6 km", time: "10 mins" },
-          { name: "Tirunelveli Medical College Hospital", dist: "7.0 km", time: "14 mins" }
+          { name: "Santhosh Hospitals", dist: "800 m" },
+          { name: "Kaveri Hospital", dist: "4.5 km" },
+          { name: "ESIC Hospital", dist: "5.6 km" },
+          { name: "Tirunelveli Medical College Hospital", dist: "7.0 km" }
         ]
       },
       {
         category: "Transit & Hubs",
         icon: "Train",
         places: [
-          { name: "Madurai Road NH 44", dist: "600 m", time: "2 mins" },
-          { name: "Thachanallur Bus Stand", dist: "2.0 km", time: "4 mins" },
-          { name: "Tirunelveli Railway Junction", dist: "5.0 km", time: "9 mins" },
-          { name: "ELCOT IT Park (Gangaikondan)", dist: "15.0 km", time: "18 mins" }
+          { name: "Madurai Road NH 44", dist: "600 m" },
+          { name: "Thachanallur Bus Stand", dist: "2.0 km" },
+          { name: "Tirunelveli Railway Junction", dist: "5.0 km" },
+          { name: "ELCOT IT Park (Gangaikondan)", dist: "15.0 km" }
         ]
       }
     ],
@@ -225,7 +225,7 @@ export const projectsData = {
     city: "Dindigul",
     state: "Tamil Nadu",
     location: "Sirumalai Junction, NH 383, Dindigul",
-    address: "2 Mins from Sirumalai Junction on NH 383, Near Soundararaja Vidyalaya CBSE School, Dindigul - 624003",
+    address: "1.2 km from Sirumalai Junction on NH 383, Near Soundararaja Vidyalaya CBSE School, Dindigul - 624003",
     area: "9.09 Acres",
     units: "185 Units",
     unitType: "Villa Plots",
@@ -261,7 +261,7 @@ export const projectsData = {
         { src: "/projects/blue_hills_hero_luxury.jpg", caption: "G Square Blue Hills Panoramic Luxury Villa Plots" },
         { src: "/projects/blue_hills_villa_community.jpg", caption: "High-End Villa Community Living" },
         { src: "/projects/blue_hills_landscape_plots.jpg", caption: "Contemporary Villa Architecture & Open Spaces" },
-        { src: "/projects/luxury_amenity_clubhouse.jpg", caption: "Proposed Resort-Style Clubhouse & Leisure Pool" },
+        { src: "/projects/luxury_park_pathway.jpg", caption: "Landscaped Community Parks & Outdoor Amenities" },
         { src: "/projects/luxury_park_pathway.jpg", caption: "Lush Paved Walkways & Green Avenue Plantations" },
         { src: "/projects/luxury_aerial_township.jpg", caption: "Scenic Hill View & Sprawling Plotted Enclave" },
         { src: "/projects/luxury_modern_villa.jpg", caption: "Grand Independent Villa Designs" },
@@ -276,9 +276,9 @@ export const projectsData = {
     highlights: [
       { number: "9.09", unit: "Acres", label: "Township Area", desc: "Sprawling scenic community in serene location" },
       { number: "185", unit: "Plots", label: "Villa Plots", desc: "Ready-to-construct residential villa plots" },
-      { number: "2 Mins", unit: "Distance", label: "Sirumalai Junction", desc: "Located right on NH 383 Sirumalai route" },
+      { number: "1.2 km", unit: "Distance", label: "Sirumalai Junction", desc: "Located right on NH 383 Sirumalai route" },
       { number: "50", unit: "World-Class", label: "Amenities", desc: "Proposed fitness, wellness & leisure zones" },
-      { number: "5 Mins", unit: "Travel", label: "Dindigul Junction", desc: "Quick access to central railway & bus hub" },
+      { number: "3.5 km", unit: "Travel", label: "Dindigul Junction", desc: "Quick access to central railway & bus hub" },
       { number: "100%", unit: "Clear Title", label: "DTCP Approved", desc: "Approved with G Square Build Assist support" }
     ],
     pricingTable: [
@@ -318,7 +318,7 @@ export const projectsData = {
     offer: {
       title: "Lowest Price Guarantee in Dindigul",
       subtitle: "Unmatched price for prime NH 383 villa plots with 50 amenities!",
-      condition: "Special launch price of ₹1,500/Sq.ft. Book early for best corner & park-facing plots.",
+      condition: "Special price of ₹1,500/Sq.ft. Book early for best corner & park-facing plots.",
       tag: "Best Value Deal",
       image: "/projects/blue_hills_villa_community.jpg"
     },
@@ -371,37 +371,37 @@ export const projectsData = {
         category: "Schools",
         icon: "GraduationCap",
         places: [
-          { name: "Kennedy Matric Higher Sec School", dist: "500 m", time: "2 mins" },
-          { name: "Soundararaja Vidyalaya CBSE School", dist: "750 m", time: "2 mins" },
-          { name: "SMBM National Matric Higher Sec School", dist: "3.5 km", time: "7 mins" }
+          { name: "Kennedy Matric Higher Sec School", dist: "500 m" },
+          { name: "Soundararaja Vidyalaya CBSE School", dist: "750 m" },
+          { name: "SMBM National Matric Higher Sec School", dist: "3.5 km" }
         ]
       },
       {
         category: "Colleges",
         icon: "Building2",
         places: [
-          { name: "Shri Kumaran Institutions", dist: "600 m", time: "2 mins" },
-          { name: "G.T.N. Arts College", dist: "4.5 km", time: "8 mins" },
-          { name: "SSM Institute of Engineering", dist: "6.0 km", time: "11 mins" }
+          { name: "Shri Kumaran Institutions", dist: "600 m" },
+          { name: "G.T.N. Arts College", dist: "4.5 km" },
+          { name: "SSM Institute of Engineering", dist: "6.0 km" }
         ]
       },
       {
         category: "Hospitals",
         icon: "HeartPulse",
         places: [
-          { name: "Dharani Hospital", dist: "2.8 km", time: "5 mins" },
-          { name: "JCB Hospitals", dist: "3.2 km", time: "6 mins" },
-          { name: "Dindigul Government Medical College", dist: "4.8 km", time: "9 mins" }
+          { name: "Dharani Hospital", dist: "2.8 km" },
+          { name: "JCB Hospitals", dist: "3.2 km" },
+          { name: "Dindigul Government Medical College", dist: "4.8 km" }
         ]
       },
       {
         category: "Transit & Dining",
         icon: "Train",
         places: [
-          { name: "Sirumalai Junction (NH 383)", dist: "2 mins", time: "2 mins" },
-          { name: "Prasad Cloud Kitchen", dist: "600 m", time: "2 mins" },
-          { name: "Rusiragam Restaurant", dist: "1.8 km", time: "4 mins" },
-          { name: "Dindigul Railway Station & Bus Stop", dist: "5 mins", time: "5 mins" }
+          { name: "Sirumalai Junction (NH 383)", dist: "1.2 km" },
+          { name: "Prasad Cloud Kitchen", dist: "600 m" },
+          { name: "Rusiragam Restaurant", dist: "1.8 km" },
+          { name: "Dindigul Railway Station & Bus Stop", dist: "3.5 km" }
         ]
       }
     ],
@@ -409,7 +409,7 @@ export const projectsData = {
       {
         name: "K. R. Sundaram",
         role: "Plot Owner, Dindigul",
-        quote: "Finding a DTCP approved plot just 2 mins from Sirumalai Junction at ₹1,500/sq.ft is unheard of in Dindigul. G Square Blue Hills has made our dream villa possible.",
+        quote: "Finding a DTCP approved plot just 1.2 km from Sirumalai Junction at ₹1,500/sq.ft is unheard of in Dindigul. G Square Blue Hills has made our dream villa possible.",
         rating: 5
       },
       {
@@ -528,7 +528,7 @@ export const projectsData = {
       }
     ],
     offer: {
-      title: "Exclusive Launch Privileges in Madurai",
+      title: "Exclusive Value Privileges in Madurai",
       subtitle: "Rare opportunity to own freehold land in the heart of Madurai city!",
       condition: "Only 69 units available. High capital appreciation and rental yield guaranteed.",
       tag: "Ultra Prime Land"
@@ -574,40 +574,40 @@ export const projectsData = {
         category: "Transit & Landmarks",
         icon: "Train",
         places: [
-          { name: "Periyar Bus Stand", dist: "600 m", time: "2 mins" },
-          { name: "Madurai Railway Junction", dist: "1.0 km", time: "3 mins" },
-          { name: "Meenakshi Amman Temple", dist: "2.2 km", time: "6 mins" },
-          { name: "Gandhi Memorial Museum", dist: "4.5 km", time: "10 mins" }
+          { name: "Periyar Bus Stand", dist: "600 m" },
+          { name: "Madurai Railway Junction", dist: "1.0 km" },
+          { name: "Meenakshi Amman Temple", dist: "2.2 km" },
+          { name: "Gandhi Memorial Museum", dist: "4.5 km" }
         ]
       },
       {
         category: "Hospitals",
         icon: "HeartPulse",
         places: [
-          { name: "Vadamalayan Hospital", dist: "650 m", time: "2 mins" },
-          { name: "Chandra Hospitals", dist: "650 m", time: "2 mins" },
-          { name: "Apollo Speciality Hospitals Madurai", dist: "5.2 km", time: "12 mins" }
+          { name: "Vadamalayan Hospital", dist: "650 m" },
+          { name: "Chandra Hospitals", dist: "650 m" },
+          { name: "Apollo Speciality Hospitals Madurai", dist: "5.2 km" }
         ]
       },
       {
         category: "Schools & Colleges",
         icon: "GraduationCap",
         places: [
-          { name: "Nadar Vidhyasalai Higher Sec School", dist: "600 m", time: "2 mins" },
-          { name: "Sri Vani Vidhyalaya Higher Sec School", dist: "650 m", time: "2 mins" },
-          { name: "Tamil Nadu Govt Polytechnic College", dist: "1.2 km", time: "3 mins" },
-          { name: "The Madura College", dist: "1.2 km", time: "3 mins" },
-          { name: "American College", dist: "3.6 km", time: "8 mins" }
+          { name: "Nadar Vidhyasalai Higher Sec School", dist: "600 m" },
+          { name: "Sri Vani Vidhyalaya Higher Sec School", dist: "650 m" },
+          { name: "Tamil Nadu Govt Polytechnic College", dist: "1.2 km" },
+          { name: "The Madura College", dist: "1.2 km" },
+          { name: "American College", dist: "3.6 km" }
         ]
       },
       {
         category: "Dining & Lifestyle",
         icon: "Building2",
         places: [
-          { name: "Next to TVS Petrol Bunk", dist: "Adjacent", time: "1 min" },
-          { name: "The Munchies Veg Restaurant", dist: "2.0 km", time: "5 mins" },
-          { name: "Aaharam Veg Restaurant", dist: "3.2 km", time: "7 mins" },
-          { name: "Milan'em Shopping Mall", dist: "5.0 km", time: "12 mins" }
+          { name: "Next to TVS Petrol Bunk", dist: "Adjacent" },
+          { name: "The Munchies Veg Restaurant", dist: "2.0 km" },
+          { name: "Aaharam Veg Restaurant", dist: "3.2 km" },
+          { name: "Milan'em Shopping Mall", dist: "5.0 km" }
         ]
       }
     ],
@@ -684,7 +684,7 @@ export const projectsData = {
         { src: "/projects/vaigai-crest/DJI_20251218113935_0148_D.JPG", caption: "30-Acre Plotted Layout & Internal Avenues" },
         { src: "/projects/artistic-enclave/free/free_plotted_land.jpg", caption: "Wide Bitumen Roads & Green Open Spaces" },
         { src: "/projects/vaigai-crest/DJI_20251218114230_0152_D.JPG", caption: "Prime Viraganoor Ring Road Connectivity" },
-        { src: "/projects/artistic-enclave/free/free_clubhouse_pool.jpg", caption: "15 World-Class Lifestyle Amenities" }
+        { src: "/projects/luxury_park_pathway.jpg", caption: "15 World-Class Lifestyle Amenities" }
       ]
     },
     video: {
@@ -734,10 +734,10 @@ export const projectsData = {
       }
     ],
     offer: {
-      title: "Grand Launch Privilege in Madurai",
+      title: "Exclusive Plot Privilege in Madurai",
       subtitle: "Own premium ready-to-build villa plots starting at just ₹9.9 Lakhs/Cent*",
-      condition: "No separate road charges. Special early bird pricing for the initial phase bookings.",
-      tag: "Pre-Launch Benefit",
+      condition: "No separate road charges. Transparent all-inclusive plot pricing with zero hidden road charges.",
+      tag: "All-Inclusive Value",
       image: "/projects/artistic-enclave/free/free_launch_villa.jpg"
     },
     salientFeatures: [
@@ -781,37 +781,37 @@ export const projectsData = {
         category: "Hospitals & Healthcare",
         icon: "HeartPulse",
         places: [
-          { name: "Velammal Medical College & Hospital", dist: "600 m", time: "2 mins" },
-          { name: "Rahavendra Hospitals", dist: "11 mins", time: "11 mins" },
-          { name: "Raka Hospitals", dist: "13 mins", time: "13 mins" }
+          { name: "Velammal Medical College & Hospital", dist: "600 m" },
+          { name: "Rahavendra Hospitals", dist: "5.5 km" },
+          { name: "Raka Hospitals", dist: "6.5 km" }
         ]
       },
       {
         category: "Transit & Landmarks",
         icon: "Train",
         places: [
-          { name: "Viraganoor Round Circle", dist: "1.3 km", time: "3 mins" },
-          { name: "Teppakulam", dist: "3.5 km", time: "7 mins" },
-          { name: "Velammal International Cricket Stadium", dist: "3.8 km", time: "8 mins" }
+          { name: "Viraganoor Round Circle", dist: "1.3 km" },
+          { name: "Teppakulam", dist: "3.5 km" },
+          { name: "Velammal International Cricket Stadium", dist: "3.8 km" }
         ]
       },
       {
         category: "Colleges & Higher Education",
         icon: "Building2",
         places: [
-          { name: "KLN Polytechnic College", dist: "2.0 km", time: "4 mins" },
-          { name: "Thiyagarajar College", dist: "10 mins", time: "10 mins" },
-          { name: "Ultra School of Pharmacy", dist: "16 mins", time: "16 mins" }
+          { name: "KLN Polytechnic College", dist: "2.0 km" },
+          { name: "Thiyagarajar College", dist: "5.0 km" },
+          { name: "Ultra School of Pharmacy", dist: "8.0 km" }
         ]
       },
       {
         category: "Schools & Dining",
         icon: "GraduationCap",
         places: [
-          { name: "Elite Public School CBSE", dist: "9 mins", time: "9 mins" },
-          { name: "Smart School Junior", dist: "13 mins", time: "13 mins" },
-          { name: "Kailash Parbat Pure Veg", dist: "10 mins", time: "10 mins" },
-          { name: "Shanmuga Multicuisine Restaurant", dist: "12 mins", time: "12 mins" }
+          { name: "Elite Public School CBSE", dist: "4.5 km" },
+          { name: "Smart School Junior", dist: "6.5 km" },
+          { name: "Kailash Parbat Pure Veg", dist: "5.0 km" },
+          { name: "Shanmuga Multicuisine Restaurant", dist: "6.0 km" }
         ]
       }
     ],
@@ -941,7 +941,7 @@ export const projectsData = {
     offer: {
       title: "Lowest Price Match Guarantee in Theni",
       subtitle: "Unmatched rate for prime Cumbum–Kumily bypass villa plots with 40 amenities!",
-      condition: "Limited period launch price of ₹4.5 Lakhs/Cent. Book your preferred plot today.",
+      condition: "Attractive plot price of ₹4.5 Lakhs/Cent. Book your preferred plot today.",
       tag: "Best Value Deal",
       image: "/projects/golden-acre/golden-siteview-2.jpg"
     },
@@ -990,57 +990,57 @@ export const projectsData = {
         category: "Schools",
         icon: "GraduationCap",
         places: [
-          { name: "Nalandha Innovation School", dist: "1.1 Km", time: "2 mins" },
-          { name: "C.P.U. Hr. Sec. School", dist: "1.4 Km", time: "3 mins" },
-          { name: "M.P.M. High School", dist: "1.7 Km", time: "4 mins" },
-          { name: "Nagamaniammal School", dist: "3.4 Km", time: "6 mins" },
-          { name: "St. Mary's Matriculation School", dist: "4.0 Km", time: "7 mins" },
-          { name: "Anns School", dist: "4.6 Km", time: "8 mins" },
-          { name: "RR International School", dist: "6.1 Km", time: "10 mins" },
-          { name: "SBM School", dist: "7.2 Km", time: "12 mins" },
-          { name: "Ram Jayam School", dist: "7.5 Km", time: "13 mins" }
+          { name: "Nalandha Innovation School", dist: "1.1 Km" },
+          { name: "C.P.U. Hr. Sec. School", dist: "1.4 Km" },
+          { name: "M.P.M. High School", dist: "1.7 Km" },
+          { name: "Nagamaniammal School", dist: "3.4 Km" },
+          { name: "St. Mary's Matriculation School", dist: "4.0 Km" },
+          { name: "Anns School", dist: "4.6 Km" },
+          { name: "RR International School", dist: "6.1 Km" },
+          { name: "SBM School", dist: "7.2 Km" },
+          { name: "Ram Jayam School", dist: "7.5 Km" }
         ]
       },
       {
         category: "Colleges",
         icon: "Building2",
         places: [
-          { name: "Sri Adi Chunchanagiri Women's College", dist: "1.2 Km", time: "2 mins" },
-          { name: "Vetha Institute", dist: "1.8 Km", time: "4 mins" }
+          { name: "Sri Adi Chunchanagiri Women's College", dist: "1.2 Km" },
+          { name: "Vetha Institute", dist: "1.8 Km" }
         ]
       },
       {
         category: "Hospitals",
         icon: "HeartPulse",
         places: [
-          { name: "Omkhar Hospital", dist: "1.8 Km", time: "4 mins" },
-          { name: "Cumbum Government Hospital", dist: "1.9 Km", time: "4 mins" },
-          { name: "Rohan Sekar Hospital", dist: "2.0 Km", time: "5 mins" },
-          { name: "Dr. Anand Ortho Hospital", dist: "2.3 Km", time: "5 mins" },
-          { name: "Fathima Hospital", dist: "2.3 Km", time: "5 mins" },
-          { name: "Crescent Clinic", dist: "2.4 Km", time: "6 mins" },
-          { name: "Manivannan Hospital", dist: "2.5 Km", time: "6 mins" }
+          { name: "Omkhar Hospital", dist: "1.8 Km" },
+          { name: "Cumbum Government Hospital", dist: "1.9 Km" },
+          { name: "Rohan Sekar Hospital", dist: "2.0 Km" },
+          { name: "Dr. Anand Ortho Hospital", dist: "2.3 Km" },
+          { name: "Fathima Hospital", dist: "2.3 Km" },
+          { name: "Crescent Clinic", dist: "2.4 Km" },
+          { name: "Manivannan Hospital", dist: "2.5 Km" }
         ]
       },
       {
         category: "Transit & Highways",
         icon: "Train",
         places: [
-          { name: "Kollam–Theni Highway (NH 183)", dist: "500 m", time: "1 min" },
-          { name: "Cumbum–Kumily Bypass", dist: "Adjoining", time: "0 min" },
-          { name: "Cumbum Bus Stand", dist: "3.2 Km", time: "7 mins" },
-          { name: "Theni Railway Station", dist: "38 Km", time: "45 mins" }
+          { name: "Kollam–Theni Highway (NH 183)", dist: "500 m" },
+          { name: "Cumbum–Kumily Bypass", dist: "Adjoining" },
+          { name: "Cumbum Bus Stand", dist: "3.2 Km" },
+          { name: "Theni Railway Station", dist: "38 Km" }
         ]
       },
       {
         category: "Restaurants & Hotels",
         icon: "Utensils",
         places: [
-          { name: "Hotel Lemurian Heritage", dist: "700 m", time: "1 min" },
-          { name: "Chicken Hub", dist: "1.2 Km", time: "3 mins" },
-          { name: "Sri Kumar Hotel", dist: "1.5 Km", time: "4 mins" },
-          { name: "New Lakshmi Hotel (Veg)", dist: "4.2 Km", time: "8 mins" },
-          { name: "Bodi Hotel", dist: "4.2 Km", time: "8 mins" }
+          { name: "Hotel Lemurian Heritage", dist: "700 m" },
+          { name: "Chicken Hub", dist: "1.2 Km" },
+          { name: "Sri Kumar Hotel", dist: "1.5 Km" },
+          { name: "New Lakshmi Hotel (Veg)", dist: "4.2 Km" },
+          { name: "Bodi Hotel", dist: "4.2 Km" }
         ]
       }
     ],
@@ -1073,13 +1073,13 @@ export const projectsData = {
     aliases: ["g-square-supremee", "supreme", "g-square-supreme"],
     name: "G Square Supremee",
     brandName: "G SQUARE",
-    subtitle: "Boutique Villa Plots in Sembattu, 2 Mins from Trichy Airport",
+    subtitle: "Boutique Villa Plots in Sembattu, 1.5 km from Trichy International Airport",
     headline: "G Square Supremee - Exclusive Villa Plots on Pudukkottai Road, Trichy",
-    heroDesc: "A prime boutique enclave across 1.07 acres featuring 38 elite DTCP-approved residential plots along the 80-ft Pudukkottai–Ramanathapuram Highway. Just 2 mins from Trichy International Airport with 24/7 metro water access.",
+    heroDesc: "A prime boutique enclave across 1.07 acres featuring 38 elite DTCP-approved residential plots along the 80-ft Pudukkottai–Ramanathapuram Highway. Just 1.5 km from Trichy International Airport with 24/7 metro water access.",
     city: "Trichy",
     state: "Tamil Nadu",
     location: "Pudukkottai Road, Sembattu, Trichy",
-    address: "Along 80-ft Pudukkottai–Ramanathapuram Highway, Sembattu, 2 mins from Trichy Airport, Trichy - 620007",
+    address: "Along 80-ft Pudukkottai–Ramanathapuram Highway, Sembattu, 1.5 km from Trichy International Airport, Trichy - 620007",
     area: "1.07 Acres",
     units: "38 Units",
     unitType: "Exclusive Residential Villa Plots",
@@ -1117,13 +1117,13 @@ export const projectsData = {
         { src: "/projects/supremee/DJI_0691.jpg.webp", caption: "Aerial Site Overview of G Square Supremee Sembattu" },
         { src: "/projects/supremee/2-4.jpg.webp", caption: "Prime Highway Frontage & Ready-to-Build Plots" },
         { src: "/projects/banners/elegant_villa_driveway.jpg", caption: "Contemporary Custom Villa Architecture" },
-        { src: "/projects/luxury_amenity_clubhouse.jpg", caption: "Amphitheatre & Outdoor Badminton Court" }
+        { src: "/projects/luxury_park_pathway.jpg", caption: "Amphitheatre & Outdoor Badminton Court" }
       ]
     },
     highlights: [
       { number: "1.07", unit: "Acres", label: "Boutique Enclave", desc: "Exclusive limited-edition community in prime Trichy" },
       { number: "38", unit: "Plots", label: "Elite Plots", desc: "Limited edition residential villa plots from 818 sq.ft" },
-      { number: "2 mins", unit: "Distance", label: "Trichy Airport", desc: "Unmatched airport & highway corridor location" },
+      { number: "1.5 km", unit: "Distance", label: "Trichy Airport", desc: "Unmatched airport & highway corridor location" },
       { number: "80-ft", unit: "Highway", label: "Road Access", desc: "Direct access along Pudukkottai–Ramanathapuram Highway" },
       { number: "24/7", unit: "Supply", label: "Metro Water", desc: "Round-the-clock water access & complete infrastructure" },
       { number: "100%", unit: "Approved", label: "DTCP & TNRERA", desc: "TN/16/Layout/5617/2022 ready with instant home loans" }
@@ -1164,14 +1164,14 @@ export const projectsData = {
     ],
     offer: {
       title: "Airport Corridor Prime Plot Guarantee",
-      subtitle: "Just 2 mins from Trichy International Airport with 24/7 metro water!",
-      condition: "Exclusive launch price of ₹3,400/Sq.ft. Only 38 plots available.",
+      subtitle: "Just 1.5 km from Trichy International Airport with 24/7 metro water!",
+      condition: "Attractive plot price of ₹3,400/Sq.ft. Only 38 plots available.",
       tag: "Limited Inventory",
       image: "/projects/supremee/g-square-supremee-roads.webp"
     },
     salientFeatures: [
       {
-        title: "2 Mins from Trichy Airport",
+        title: "1.5 km from Trichy International Airport",
         desc: "Superb connectivity for frequent travelers and investors along 80-ft Pudukkottai Highway."
       },
       {
@@ -1214,68 +1214,68 @@ export const projectsData = {
         category: "Schools",
         icon: "GraduationCap",
         places: [
-          { name: "Abbott Marcel RC Higher Secondary School", dist: "1 min", time: "1 min" },
-          { name: "Prashant Public School", dist: "2 mins", time: "2 mins" },
-          { name: "BVM Global School", dist: "3 mins", time: "3 mins" },
-          { name: "Lovedale & Adams Matriculation School", dist: "4 mins", time: "4 mins" },
-          { name: "SBIO Matriculation & Higher Secondary School", dist: "7 mins", time: "7 mins" },
-          { name: "Seventh-Day Adventist High School", dist: "8 mins", time: "8 mins" },
-          { name: "Alpha Cambridge International School (IGCSE)", dist: "8 mins", time: "8 mins" },
-          { name: "Kendriya Vidyalaya Golden Rock", dist: "9 mins", time: "9 mins" },
-          { name: "Alpha Wisdom Vidyashram Senior Secondary School", dist: "11 mins", time: "11 mins" }
+          { name: "Abbott Marcel RC Higher Secondary School", dist: "0.5 km" },
+          { name: "Prashant Public School", dist: "1.2 km" },
+          { name: "BVM Global School", dist: "1.5 km" },
+          { name: "Lovedale & Adams Matriculation School", dist: "2.0 km" },
+          { name: "SBIO Matriculation & Higher Secondary School", dist: "3.5 km" },
+          { name: "Seventh-Day Adventist High School", dist: "4.0 km" },
+          { name: "Alpha Cambridge International School (IGCSE)", dist: "4.0 km" },
+          { name: "Kendriya Vidyalaya Golden Rock", dist: "4.5 km" },
+          { name: "Alpha Wisdom Vidyashram Senior Secondary School", dist: "5.5 km" }
         ]
       },
       {
         category: "Colleges",
         icon: "Building2",
         places: [
-          { name: "MIET Arts & Science / Engineering / Polytechnic", dist: "4 mins", time: "4 mins" },
-          { name: "Jai Sai B.Ed. College of Education", dist: "7 mins", time: "7 mins" },
-          { name: "Periyar E.V.R. College", dist: "8 mins", time: "8 mins" },
-          { name: "Jamal Mohamed College", dist: "8 mins", time: "8 mins" },
-          { name: "Pavendar Bharathidasan College", dist: "8 mins", time: "8 mins" },
-          { name: "Jamia Anwarul Uloom Arabic College", dist: "10 mins", time: "10 mins" },
-          { name: "King City Leadership College (KCLC)", dist: "11 mins", time: "11 mins" },
-          { name: "Periyar College of Pharmaceutical Sciences", dist: "12 mins", time: "12 mins" }
+          { name: "MIET Arts & Science / Engineering / Polytechnic", dist: "2.0 km" },
+          { name: "Jai Sai B.Ed. College of Education", dist: "3.5 km" },
+          { name: "Periyar E.V.R. College", dist: "4.0 km" },
+          { name: "Jamal Mohamed College", dist: "4.0 km" },
+          { name: "Pavendar Bharathidasan College", dist: "4.0 km" },
+          { name: "Jamia Anwarul Uloom Arabic College", dist: "5.0 km" },
+          { name: "King City Leadership College (KCLC)", dist: "5.5 km" },
+          { name: "Periyar College of Pharmaceutical Sciences", dist: "6.0 km" }
         ]
       },
       {
         category: "Hospitals",
         icon: "HeartPulse",
         places: [
-          { name: "Velan Speciality Hospital", dist: "6 mins", time: "6 mins" },
-          { name: "ECHS Hospital", dist: "10 mins", time: "10 mins" },
-          { name: "Apollo Speciality Hospital - Trichy", dist: "13 mins", time: "13 mins" },
-          { name: "KMC Speciality Hospital", dist: "14 mins", time: "14 mins" },
-          { name: "Kauvery Hospital", dist: "14 mins", time: "14 mins" },
-          { name: "Mahatma Gandhi Memorial Govt Hospital", dist: "15 mins", time: "15 mins" },
-          { name: "Maruti Hospital", dist: "16 mins", time: "16 mins" },
-          { name: "CSI Mission General & Cethar Hospital", dist: "20 mins", time: "20 mins" }
+          { name: "Velan Speciality Hospital", dist: "3.0 km" },
+          { name: "ECHS Hospital", dist: "5.0 km" },
+          { name: "Apollo Speciality Hospital - Trichy", dist: "6.5 km" },
+          { name: "KMC Speciality Hospital", dist: "7.0 km" },
+          { name: "Kauvery Hospital", dist: "7.0 km" },
+          { name: "Mahatma Gandhi Memorial Govt Hospital", dist: "7.5 km" },
+          { name: "Maruti Hospital", dist: "8.0 km" },
+          { name: "CSI Mission General & Cethar Hospital", dist: "10.0 km" }
         ]
       },
       {
         category: "Transit & Highways",
         icon: "Train",
         places: [
-          { name: "Trichy International Airport", dist: "2 mins", time: "2 mins" },
-          { name: "Sembattu Bus Stop & Pudukkottai Hwy", dist: "2 mins", time: "2 mins" },
-          { name: "National Institute of Technology (NIT Trichy)", dist: "10 mins", time: "10 mins" },
-          { name: "BHEL Township Trichy", dist: "12 mins", time: "12 mins" },
-          { name: "Trichy Central Railway Junction", dist: "12 mins", time: "12 mins" }
+          { name: "Trichy International Airport", dist: "1.2 km" },
+          { name: "Sembattu Bus Stop & Pudukkottai Hwy", dist: "1.2 km" },
+          { name: "National Institute of Technology (NIT Trichy)", dist: "5.0 km" },
+          { name: "BHEL Township Trichy", dist: "6.0 km" },
+          { name: "Trichy Central Railway Junction", dist: "6.0 km" }
         ]
       },
       {
         category: "Restaurants & Entertainment",
         icon: "Utensils",
         places: [
-          { name: "Grill Nights", dist: "3 mins", time: "3 mins" },
-          { name: "Madras Mess & Kabab Hotspot", dist: "4 mins", time: "4 mins" },
-          { name: "Dinosaur Park", dist: "4 mins", time: "4 mins" },
-          { name: "Raagam Garden Restaurant", dist: "7 mins", time: "7 mins" },
-          { name: "Café Foodista & Banana Leaf Restaurant", dist: "8 mins", time: "8 mins" },
-          { name: "Hotel Kannappa & Samy's Family Cuisine", dist: "12 mins", time: "12 mins" },
-          { name: "Sona Mina & Cauvery Theatres", dist: "14 mins", time: "14 mins" },
-          { name: "FSM Mart - Cantonment & Mariyam Theatre", dist: "15 mins", time: "15 mins" }
+          { name: "Grill Nights", dist: "1.5 km" },
+          { name: "Madras Mess & Kabab Hotspot", dist: "2.0 km" },
+          { name: "Dinosaur Park", dist: "2.0 km" },
+          { name: "Raagam Garden Restaurant", dist: "3.5 km" },
+          { name: "Café Foodista & Banana Leaf Restaurant", dist: "4.0 km" },
+          { name: "Hotel Kannappa & Samy's Family Cuisine", dist: "6.0 km" },
+          { name: "Sona Mina & Cauvery Theatres", dist: "7.0 km" },
+          { name: "FSM Mart - Cantonment & Mariyam Theatre", dist: "7.5 km" }
         ]
       }
     ],
@@ -1283,7 +1283,7 @@ export const projectsData = {
       {
         name: "K. S. Narayanan",
         role: "NRI Investor, Singapore",
-        quote: "Being just 2 mins from Trichy Airport on the 80-ft highway makes G Square Supremee an unbeatable plot investment. Excellent appreciation potential.",
+        quote: "Being just 1.5 km from Trichy International Airport on the 80-ft highway makes G Square Supremee an unbeatable plot investment. Excellent appreciation potential.",
         rating: 5
       },
       {
@@ -1400,7 +1400,7 @@ export const projectsData = {
     offer: {
       title: "Unmatched Value in Vellore-Ranipet Corridor",
       subtitle: "51-Acre mega secured layout at just ₹799/Sq.ft.!",
-      condition: "Limited period pre-launch offer. 100% DTCP approved with 1 year free maintenance.",
+      condition: "Attractive value offer. 100% DTCP approved with 1 year free maintenance.",
       tag: "Best Price Deal",
       image: "/projects/luxury_aerial_township.jpg"
     },
@@ -1431,50 +1431,47 @@ export const projectsData = {
       }
     ],
     amenities: [
-      { name: "Children Play Area", desc: "Safe play rides & outdoor games", category: "Kids" },
-      { name: "Jogging Track", desc: "Tree-shaded morning walking path", category: "Fitness" },
-      { name: "Landscaped Gardens", desc: "Lush green community parks", category: "Nature" },
-      { name: "Multipurpose Court", desc: "Court for outdoor games", category: "Sports" },
-      { name: "Reflexology Pathway", desc: "Wellness stone walkway", category: "Wellness" },
-      { name: "Wide Tar Roads", desc: "Bitumen roads with streetlights", category: "Infrastructure" },
-      { name: "24x7 Security & CCTV", desc: "Secured community boundary", category: "Safety" }
+      { name: "24x7 CCTV Surveillance", desc: "Round-the-clock CCTV monitoring across the community", category: "Safety" },
+      { name: "Internal Roads with Streetlights", desc: "Well-laid internal roads with bright street lighting", category: "Infrastructure" },
+      { name: "Ready-to-Construct Plots", desc: "Clear demarcated residential plots ready for immediate build", category: "Infrastructure" },
+      { name: "1-Year Free Maintenance", desc: "Complimentary community upkeep and security for the first year", category: "Safety" }
     ],
     locationHighlights: [
       {
         category: "Schools",
         icon: "GraduationCap",
         places: [
-          { name: "Sri Jayendra Saraswathi Swamigal Matric School", dist: "800 m", time: "2 mins" },
-          { name: "SDA School Vellore", dist: "950 m", time: "2 mins" },
-          { name: "Government Boys Higher Sec School", dist: "2.8 km", time: "6 mins" }
+          { name: "Sri Jayendra Saraswathi Swamigal Matric School", dist: "800 m" },
+          { name: "SDA School Vellore", dist: "950 m" },
+          { name: "Government Boys Higher Sec School", dist: "2.8 km" }
         ]
       },
       {
         category: "Colleges",
         icon: "Building2",
         places: [
-          { name: "Adhiparasakthi College of Arts & Science", dist: "800 m", time: "2 mins" },
-          { name: "Adhiparasakthi Agricultural College", dist: "2.5 km", time: "5 mins" },
-          { name: "Adhiparasakthi Engineering College", dist: "3.2 km", time: "7 mins" }
+          { name: "Adhiparasakthi College of Arts & Science", dist: "800 m" },
+          { name: "Adhiparasakthi Agricultural College", dist: "2.5 km" },
+          { name: "Adhiparasakthi Engineering College", dist: "3.2 km" }
         ]
       },
       {
         category: "Hospitals",
         icon: "HeartPulse",
         places: [
-          { name: "Arumbakkam Primary Health Centre", dist: "5.0 km", time: "9 mins" },
-          { name: "Arcot Government Hospital", dist: "7.5 km", time: "14 mins" },
-          { name: "CMC Hospital Vellore (Ranipet Campus)", dist: "18 km", time: "25 mins" }
+          { name: "Arumbakkam Primary Health Centre", dist: "5.0 km" },
+          { name: "Arcot Government Hospital", dist: "7.5 km" },
+          { name: "CMC Hospital Vellore (Ranipet Campus)", dist: "18 km" }
         ]
       },
       {
         category: "Transit & Dining",
         icon: "Train",
         places: [
-          { name: "Bhuvaneshwari Hotel", dist: "650 m", time: "1 min" },
-          { name: "Food Street", dist: "1.4 km", time: "3 mins" },
-          { name: "Arcot Bus Stand", dist: "7 km", time: "12 mins" },
-          { name: "Ranipet Railway Station", dist: "14 km", time: "20 mins" }
+          { name: "Bhuvaneshwari Hotel", dist: "650 m" },
+          { name: "Food Street", dist: "1.4 km" },
+          { name: "Arcot Bus Stand", dist: "7 km" },
+          { name: "Ranipet Railway Station", dist: "14 km" }
         ]
       }
     ],
@@ -1551,7 +1548,7 @@ export const projectsData = {
         { src: "/projects/luxury_modern_villa.jpg", caption: "Ready-to-Build Luxury Villa Community" },
         { src: "/projects/luxury_park_pathway.jpg", caption: "Wide Paved Avenues & Shady Trees" },
         { src: "/projects/multipurpose_court_blue.jpg", caption: "Multipurpose Sports & Fitness Court" },
-        { src: "/projects/luxury_amenity_clubhouse.jpg", caption: "20 World-Class Lifestyle & Leisure Amenities" }
+        { src: "/projects/luxury_park_pathway.jpg", caption: "20 World-Class Lifestyle & Leisure Amenities" }
       ]
     },
     highlights: [
@@ -1599,14 +1596,14 @@ export const projectsData = {
     offer: {
       title: "Lowest Price Guarantee in Tuticorin",
       subtitle: "Unmatched price for prime DTCP villa plots with 20 amenities opposite St. Ann's School!",
-      condition: "Launch price of ₹8.9 Lakhs/Cent. Fast-moving plots, book early.",
+      condition: "Attractive plot price of ₹8.9 Lakhs/Cent. Fast-moving plots, book early.",
       tag: "Best Value Deal",
       image: "/projects/banners/sunny_california_luxury_villa.jpg"
     },
     salientFeatures: [
       {
         title: "Opposite St. Ann's School",
-        desc: "Walk your children to school in 1 minute. Premium family-centric residential neighborhood."
+        desc: "Walk your children to school in walking distance. Premium family-centric residential neighborhood."
       },
       {
         title: "20 World-Class Amenities",
@@ -1630,53 +1627,48 @@ export const projectsData = {
       }
     ],
     amenities: [
-      { name: "Cricket Practice Net", desc: "Safety netted cricket pitch", category: "Sports" },
-      { name: "Badminton Court", desc: "Dedicated outdoor court", category: "Sports" },
-      { name: "Children Play Area", desc: "Modern swings, slides & play equipment", category: "Kids" },
-      { name: "Jogging & Walking Track", desc: "Paved pathways with tree canopy", category: "Fitness" },
-      { name: "Outdoor Gym", desc: "Fitness stations for all ages", category: "Fitness" },
-      { name: "Reflexology Pathway", desc: "Acupressure stone walking track", category: "Wellness" },
-      { name: "Lush Community Parks", desc: "Manicured central green lawns", category: "Nature" },
-      { name: "Internal Blacktop Roads", desc: "High-durability tar roads with streetlights", category: "Infrastructure" },
-      { name: "24x7 Security & CCTV", desc: "Secured community boundary", category: "Safety" }
+      { name: "24x7 CCTV Surveillance", desc: "Round-the-clock CCTV monitoring across the community", category: "Safety" },
+      { name: "Internal Roads with Streetlights", desc: "Well-laid internal roads with bright street lighting", category: "Infrastructure" },
+      { name: "Ready-to-Construct Plots", desc: "Demarcated villa plots ready for immediate construction", category: "Infrastructure" },
+      { name: "1-Year Free Maintenance", desc: "Complimentary community upkeep and security for the first year", category: "Safety" }
     ],
     locationHighlights: [
       {
         category: "Schools",
         icon: "GraduationCap",
         places: [
-          { name: "St. Ann's School", dist: "100 m", time: "1 min" },
-          { name: "Velavan Vidyalaya School", dist: "1.5 km", time: "3 mins" },
-          { name: "BMC Matriculation School", dist: "2.8 km", time: "6 mins" }
+          { name: "St. Ann's School", dist: "100 m" },
+          { name: "Velavan Vidyalaya School", dist: "1.5 km" },
+          { name: "BMC Matriculation School", dist: "2.8 km" }
         ]
       },
       {
         category: "Colleges",
         icon: "Building2",
         places: [
-          { name: "A.P.C. Mahalaxmi College for Women", dist: "1.5 km", time: "3 mins" },
-          { name: "V.O. Chidambaram College", dist: "4.2 km", time: "8 mins" },
-          { name: "St. Mary's College", dist: "5.0 km", time: "10 mins" }
+          { name: "A.P.C. Mahalaxmi College for Women", dist: "1.5 km" },
+          { name: "V.O. Chidambaram College", dist: "4.2 km" },
+          { name: "St. Mary's College", dist: "5.0 km" }
         ]
       },
       {
         category: "Hospitals",
         icon: "HeartPulse",
         places: [
-          { name: "Royal Hospital", dist: "500 m", time: "1 min" },
-          { name: "AVM Hospital", dist: "4.5 km", time: "9 mins" },
-          { name: "Tuticorin Government Medical College Hospital", dist: "5.8 km", time: "12 mins" }
+          { name: "Royal Hospital", dist: "500 m" },
+          { name: "AVM Hospital", dist: "4.5 km" },
+          { name: "Tuticorin Government Medical College Hospital", dist: "5.8 km" }
         ]
       },
       {
         category: "Transit & Dining",
         icon: "Train",
         places: [
-          { name: "Hyundai Showroom", dist: "600 m", time: "1 min" },
-          { name: "DMart Supermarket", dist: "2.0 km", time: "4 mins" },
-          { name: "Tuticorin New Bus Stand", dist: "4.0 km", time: "8 mins" },
-          { name: "Tuticorin Railway Station", dist: "5.5 km", time: "12 mins" },
-          { name: "Hotel Alwin & Grace Restaurant", dist: "3.2 km", time: "6 mins" }
+          { name: "Hyundai Showroom", dist: "600 m" },
+          { name: "DMart Supermarket", dist: "2.0 km" },
+          { name: "Tuticorin New Bus Stand", dist: "4.0 km" },
+          { name: "Tuticorin Railway Station", dist: "5.5 km" },
+          { name: "Hotel Alwin & Grace Restaurant", dist: "3.2 km" }
         ]
       }
     ],
@@ -1696,7 +1688,229 @@ export const projectsData = {
       {
         name: "S. Ponmathi",
         role: "Professor, A.P.C. Mahalaxmi College",
-        quote: "We loved the tranquil environment and plot sizes. Just 3 mins from my college and safe for kids with 24x7 security.",
+        quote: "We loved the tranquil environment and plot sizes. just 1.5 km from my college and safe for kids with 24x7 security.",
+        rating: 5
+      }
+    ]
+  },
+
+  "the-residency": {
+    id: "the-residency",
+    slug: "the-residency",
+    template: 2,
+    aliases: ["g-square-the-residency", "residency"],
+    name: "G Square The Residency",
+    brandName: "G SQUARE",
+    subtitle: "Coimbatore's Ultra-Luxury Villa Plot Community in Peelamedu",
+    headline: "G Square The Residency - Exclusive DTCP & TNRERA Approved Plots in Peelamedu, Coimbatore",
+    heroDesc: "Spread across 16.10 acres with 247 exclusive residential villa plots in the heart of Peelamedu, close to GV Residency, Race Course, and Rajiv Gandhi Nagar. Direct access to Avinashi Road & Trichy Road with 20+ world-class amenities.",
+    city: "Coimbatore",
+    state: "Tamil Nadu",
+    location: "Peelamedu, Coimbatore",
+    address: "2246+Q7Q, Sowripalayam Rd, Peelamedu, Rajiv Gandhi Nagar, Coimbatore, Tamil Nadu 641028",
+    area: "16.10 Acres",
+    units: "247 Units",
+    unitType: "Luxury Villa Plots",
+    reraId: "TNRERA/11/LO/1144/2026",
+    approval: "DTCP & TNRERA Approved",
+    status: "Ready to Construct",
+    startingSize: "1.38 Cents (601 Sq.ft.) Onwards",
+    startingPrice: "Rs. 39.90 Lakhs / Cent Onwards*",
+    pricePerSqFt: "Approx. Rs. 9,160 / Sq.ft.",
+    phone: "+91 89395 40008",
+    displayPhone: "+91 89395 40008",
+    whatsapp: "918939540008",
+    theme: {
+      primary: "#141440",         // Residency Logo Deep Indigo Navy
+      primaryDark: "#0d0d2b",
+      accent: "#0057ac",          // Residency Logo Royal Blue
+      accentLight: "#144892",
+      accentHover: "#004285",
+      surface: "#f0f5fc",
+      cardBg: "#FFFFFF",
+      borderLine: "#d6e4f7",
+      badgeColor: "#0057ac",
+      gradient: "from-[#141440] via-[#144892] to-[#0057ac]",
+      heroOverlay: "rgba(20, 20, 64, 0.88)"
+    },
+    assets: {
+      logo: "/projects/the-residency/logo.webp",
+      heroBanner: "/projects/banners/modern_glass_villa_lawn.jpg",
+      mobileBanner: "/projects/banners/modern_glass_villa_lawn.jpg",
+      aboutImage: "/projects/the-residency/DJI_20260918170158_0049_D-500x500.jpg.webp",
+      layoutPlan: "/projects/the-residency/DJI_20260918170024_0048_D-500x500.jpg.webp",
+      brochure: "/projects/the-residency/brochure.pdf",
+      gallery: [
+        { src: "/projects/the-residency/DJI_20260918170024_0048_D-500x500.jpg.webp", caption: "Aerial View of G Square The Residency Peelamedu" },
+        { src: "/projects/the-residency/DJI_20260918170158_0049_D-500x500.jpg.webp", caption: "16.10-Acre Secured Plotted Layout" },
+        { src: "/projects/the-residency/DJI_20260922111103_0081_D-500x500.jpg.webp", caption: "Wide Internal Bitumen Roads & Green Avenues" },
+        { src: "/projects/the-residency/DJI_20261003140948_0129_D-500x500.jpg.webp", caption: "Prime Peelamedu Neighborhood & Connectivity" },
+        { src: "/projects/the-residency/DJI_20261003142230_0171_D-500x500.jpg.webp", caption: "Ready-to-Construct Plots with Infrastructure" },
+        { src: "/projects/the-residency/DJI_20261003142417_0180_D-500x500.jpg.webp", caption: "Landscaped Open Spaces & Parks" }
+      ]
+    },
+    video: {
+      youtubeId: "l9-6Wpd42ko",
+      title: "G Square The Residency - Official Walkthrough & Aerial Tour"
+    },
+    highlights: [
+      { number: "16.10", unit: "Acres", label: "Grand Enclave", desc: "Peelamedu's premier 16.10-acre secured villa community" },
+      { number: "247", unit: "Plots", label: "Villa Plots", desc: "Well-demarcated plots starting from 1.38 cents" },
+      { number: "3 km", unit: "Distance", label: "Race Course & PSG", desc: "Close to GV Residency, Race Course & Rajiv Gandhi Nagar" },
+      { number: "20+", unit: "World-Class", label: "Amenities", desc: "Tennis Turf, Pickleball Court, Multipurpose Turf & more" },
+      { number: "100%", unit: "Approved", label: "DTCP & TNRERA", desc: "TNRERA/11/LO/1144/2026 with clear legal title" },
+      { number: "1.8 km", unit: "Distance", label: "Fun Mall & DMart", desc: "Steps away from Coimbatore's top shopping & dining hubs" }
+    ],
+    pricingTable: [
+      {
+        type: "Compact Villa Plot",
+        size: "1.38 Cents (601 Sq.ft.)",
+        dimension: "Starting size",
+        price: "Rs. 55.06 Lakhs*",
+        pricePerUnit: "Rs. 9,160 / Sq.ft.",
+        highlight: "Prime Entry"
+      },
+      {
+        type: "Standard Villa Plot",
+        size: "2.5 Cents (1,089 Sq.ft.)",
+        dimension: "Popular Family Choice",
+        price: "Rs. 99.75 Lakhs*",
+        pricePerUnit: "Rs. 9,160 / Sq.ft.",
+        highlight: "Most Preferred"
+      },
+      {
+        type: "Executive Villa Plot",
+        size: "3.5 Cents (1,524 Sq.ft.)",
+        dimension: "Corner & East Facing",
+        price: "Rs. 1.39 Cr*",
+        pricePerUnit: "Rs. 9,160 / Sq.ft.",
+        highlight: "Luxury Living"
+      },
+      {
+        type: "Grand Estate Plot",
+        size: "5.0 Cents (2,178 Sq.ft.)",
+        dimension: "Bespoke Duplex / Mansion",
+        price: "Rs. 1.99 Cr*",
+        pricePerUnit: "Rs. 9,160 / Sq.ft.",
+        highlight: "Ultra-Luxury"
+      }
+    ],
+    offer: {
+      title: "Luxury Has a New Address in Peelamedu",
+      subtitle: "Exclusive secured villa plots near GV Residency & Race Course with 20+ amenities!",
+      condition: "Limited period price of Rs. 39.90 Lakhs/Cent onwards. TNRERA/11/LO/1144/2026.",
+      tag: "Prime Peelamedu",
+      image: "/projects/the-residency/DJI_20260918170158_0049_D-500x500.jpg.webp"
+    },
+    salientFeatures: [
+      {
+        title: "Prime Peelamedu Address",
+        desc: "Located close to GV Residency, Race Course, and Rajiv Gandhi Nagar with seamless Trichy & Avinashi Road access."
+      },
+      {
+        title: "20+ World-Class Amenities",
+        desc: "Tennis Turf, Pickleball Court, Multipurpose Turf, Joggers Circuit, Pet Park, Amphitheatre & BBQ Pit."
+      },
+      {
+        title: "DTCP & TNRERA Approved",
+        desc: "TNRERA/11/LO/1144/2026 approved with 100% clear documentation, EB provision & storm water drains."
+      },
+      {
+        title: "1-Year Free Maintenance",
+        desc: "Complete community upkeep, 24x7 security, compound wall lighting & landscaping free for the 1st year."
+      },
+      {
+        title: "24x7 CCTV & Security Cabin",
+        desc: "Gated community with entrance plaza, picket fence, security cabin, and round-the-clock CCTV surveillance."
+      },
+      {
+        title: "G Square Build Assist",
+        desc: "Post-purchase villa construction guidance with architectural, Vaasthu & interior design specialists."
+      }
+    ],
+    amenities: [
+      { name: "Tennis Turf", desc: "Dedicated floodlit tennis turf court", category: "Sports" },
+      { name: "Pickleball Court", desc: "Modern outdoor pickleball court", category: "Sports" },
+      { name: "Multipurpose Turf", desc: "Turf for football, cricket & box sports", category: "Sports" },
+      { name: "Half Basketball Court & Cricket Net", desc: "Practice cricket net & half basketball hoop", category: "Sports" },
+      { name: "Joggers Circuit & Outdoor Gym", desc: "Dedicated jogging track & HIIT workout zone", category: "Fitness" },
+      { name: "Yoga / Meditation Deck", desc: "Tranquil open-air yoga & meditation deck", category: "Wellness" },
+      { name: "Pebble Bed Pathway", desc: "Reflexology stone walking pathway", category: "Wellness" },
+      { name: "Kids Play Zone (EPDM)", desc: "Safe EPDM cushioned children play area", category: "Kids" },
+      { name: "Amphitheatre & BBQ Pit", desc: "Community amphitheatre, gazebo & BBQ pit", category: "Leisure" },
+      { name: "Pet Park & Flower Garden", desc: "Dedicated pet park, celebration park & flower garden", category: "Nature" },
+      { name: "Bitumen Roads & EB Provision", desc: "Paved intersections, EB pillar box & solar lights", category: "Infrastructure" },
+      { name: "24x7 CCTV & Security Cabin", desc: "Manned entrance gate, compound wall & CCTV", category: "Safety" }
+    ],
+    locationHighlights: [
+      {
+        category: "Schools",
+        icon: "GraduationCap",
+        places: [
+          { name: "SSVM School Of Excellence", dist: "700 m" },
+          { name: "CS Academy", dist: "2.0 km" },
+          { name: "GRG School of Management", dist: "4.5 km" },
+          { name: "GRD Public School", dist: "5.0 km" }
+        ]
+      },
+      {
+        category: "Colleges",
+        icon: "Building2",
+        places: [
+          { name: "Hindusthan College of Arts and Science", dist: "2.4 km" },
+          { name: "PSG College of Technology", dist: "3.0 km" },
+          { name: "Coimbatore Institute of Technology (CIT)", dist: "3.2 km" },
+          { name: "PSG College of Arts and Science", dist: "4.0 km" }
+        ]
+      },
+      {
+        category: "Hospitals",
+        icon: "HeartPulse",
+        places: [
+          { name: "PSG Hospitals", dist: "1.9 km" },
+          { name: "GEM Hospital", dist: "4.2 km" },
+          { name: "ESI Hospital", dist: "3.5 km" }
+        ]
+      },
+      {
+        category: "Transit & Highways",
+        icon: "Train",
+        places: [
+          { name: "Trichy Road", dist: "1.3 km" },
+          { name: "Singanallur Bus Stand", dist: "1.7 km" },
+          { name: "Race Course", dist: "3.0 km" },
+          { name: "Coimbatore Railway Station", dist: "4.0 km" },
+          { name: "Coimbatore International Airport", dist: "6.0 km" }
+        ]
+      },
+      {
+        category: "Shopping & Entertainment",
+        icon: "ShoppingBag",
+        places: [
+          { name: "Fun Mall", dist: "1.8 km" },
+          { name: "DMart Supermarket", dist: "1.9 km" },
+          { name: "Lulu Hypermarket", dist: "3.2 km" },
+          { name: "Upcoming Phoenix Mall", dist: "Nearby" }
+        ]
+      }
+    ],
+    testimonials: [
+      {
+        name: "Senthil Kumar",
+        role: "Plot Owner, Coimbatore",
+        quote: "Peelamedu near GV Residency and Race Course is the most coveted address in Coimbatore. The 20+ amenities and clear TNRERA approval make it an unmatched choice.",
+        rating: 5
+      },
+      {
+        name: "Venkatesh Durairaj",
+        role: "Investor, Coimbatore",
+        quote: "Close to PSG Hospitals, Fun Mall, and Coimbatore Airport. Strong appreciation potential in a 16-acre gated villa plot community.",
+        rating: 5
+      },
+      {
+        name: "Dr. R. Karthikeyan",
+        role: "Senior Consultant",
+        quote: "We loved the Tennis Turf, Pickleball Court, and EPDM kids play zone. G Square Build Assist is helping us design our dream villa right away.",
         rating: 5
       }
     ]

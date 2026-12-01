@@ -53,7 +53,7 @@ const PricingTable = ({ project }) => {
                         Pricing <span className="text-gold italic">Table</span>
                     </h2>
                     <p className="text-gray-500 text-sm md:text-base max-w-xl mx-auto font-sans">
-                        Attractive pre-launch and early bird price sheets available on request.
+                        Transparent plot pricing and detailed cost sheets available on request.
                     </p>
                 </div>
 

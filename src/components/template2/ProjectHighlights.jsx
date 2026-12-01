@@ -35,8 +35,8 @@ const ProjectHighlights = ({ project }) => {
             )
         },
         {
-            title: "40+ World-Class Amenities",
-            desc: "Resort style clubhouse, parks and sports courts",
+            title: "World-Class Amenities",
+            desc: "Landscaped parks, sports courts and community avenues",
             icon: (
                 <svg className="w-10 h-10 lg:w-12 lg:h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1" d="M2 20h20"/>

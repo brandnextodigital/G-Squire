@@ -1,9 +1,12 @@
 import React, { useState } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
 import PhoneInputField from './PhoneInputField';
 import { submitLead } from '../../utils/submitLead';
 import SuccessModal from './SuccessModal';
 
 const EnquiryModal = ({ isOpen, onClose, projectTitle = "Project Enquiry", initialAction = "Enquire Now" }) => {
+    const navigate = useNavigate();
+    const location = useLocation();
     const [fullName, setFullName] = useState('');
     const [phone, setPhone] = useState('');
     const [isSubmitting, setIsSubmitting] = useState(false);
@@ -23,11 +26,9 @@ const EnquiryModal = ({ isOpen, onClose, projectTitle = "Project Enquiry", initi
         });
 
         setIsSubmitting(false);
-        setShowSuccess(true);
-        setTimeout(() => {
-            setShowSuccess(false);
-            onClose();
-        }, 1500);
+        onClose();
+        const currentSlug = location.pathname.replace(/^\/+|\/+$/g, '').split('/')[0] || 'artistic-enclave';
+        navigate(`/${currentSlug}/thank-you`);
     };
 
     return (

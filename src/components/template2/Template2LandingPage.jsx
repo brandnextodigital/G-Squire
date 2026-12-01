@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import { getProjectBySlug, projectsData } from '../../data/projectsData';
+import { captureTrackingParams } from '../../utils/submitLead';
 
 // Template 2 Styles
 import './template2.css';
@@ -24,6 +25,7 @@ const Template2LandingPage = ({ forcedSlug, project: directProject }) => {
   const project = directProject || getProjectBySlug(slug) || projectsData['artistic-enclave'];
 
   useEffect(() => {
+    captureTrackingParams();
     if (project) {
       document.title = `${project.name} | ${project.approval || "DTCP Approved"} Plots in ${project.city}`;
       const metaDesc = document.querySelector('meta[name="description"]');

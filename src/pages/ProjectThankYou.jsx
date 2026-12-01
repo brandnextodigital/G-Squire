@@ -23,7 +23,7 @@ const ProjectThankYou = () => {
             Thank You!
           </h1>
           <p className="text-xs sm:text-sm text-gray-600 mt-2 leading-relaxed">
-            Your enquiry for <strong>{project.name}</strong> has been received successfully. Our Property Advisor will connect with you within 15 minutes.
+            Your enquiry for <strong>{project.name}</strong> has been received successfully. Our Property Advisor will connect with you shortly.
           </p>
         </div>
 

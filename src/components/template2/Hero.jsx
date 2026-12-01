@@ -1,9 +1,11 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import PhoneInputField from './PhoneInputField';
 import { submitLead } from '../../utils/submitLead';
 import SuccessModal from './SuccessModal';
 
 const Hero = ({ project }) => {
+  const navigate = useNavigate();
   const [fullName, setFullName] = useState('');
   const [phone, setPhone] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -24,7 +26,8 @@ const Hero = ({ project }) => {
     });
 
     setIsSubmitting(false);
-    setShowSuccess(true);
+    const slug = project?.slug || window.location.pathname.replace(/^\/+|\/+$/g, '').split('/')[0] || 'artistic-enclave';
+    navigate(`/${slug}/thank-you`);
   };
 
   return (
