@@ -8,6 +8,7 @@ const Hero = ({ project }) => {
   const navigate = useNavigate();
   const [fullName, setFullName] = useState('');
   const [phone, setPhone] = useState('');
+  const [formError, setFormError] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
 
@@ -16,10 +17,23 @@ const Hero = ({ project }) => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    const digits = (phone || '').replace(/\D/g, '');
+    const isValidPhone = digits.startsWith('91') ? digits.length >= 12 : digits.length >= 10;
+
+    if (fullName.trim().length < 2) {
+      setFormError('Please enter your full name.');
+      return;
+    }
+    if (!isValidPhone) {
+      setFormError('Please enter a valid 10-digit phone number.');
+      return;
+    }
+
+    setFormError('');
     setIsSubmitting(true);
 
     await submitLead({
-      fullName,
+      fullName: fullName.trim(),
       mobile: phone,
       project: project?.name || 'G Square Project',
       formType: 'Hero Enquiry Form'
@@ -69,19 +83,20 @@ const Hero = ({ project }) => {
               </p>
               <form className="space-y-3" onSubmit={handleSubmit}>
                 <div>
-                  <label className="text-[10px] uppercase tracking-[0.2em] text-white lg:text-gray-700 mb-1.5 block font-bold">Full Name *</label>
+                  <label className="text-[10px] uppercase tracking-[0.2em] text-white lg:!text-gray-700 mb-1.5 block font-bold">Full Name *</label>
                   <input
                     type="text"
                     name="fullName"
+                    autoComplete="name"
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     required
                     placeholder="Your Name"
-                    className="w-full bg-white/10 lg:bg-gray-50 border border-white/20 lg:border-gray-300 px-3.5 py-2 text-white lg:text-[#222222] placeholder:text-white/60 lg:placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors"
+                    className="w-full bg-white/10 lg:bg-gray-50 border border-white/20 lg:border-gray-300 px-3.5 py-2 text-white lg:!text-[#222222] placeholder:text-white/60 lg:placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors rounded-sm"
                   />
                 </div>
                 <div>
-                  <label className="text-[10px] uppercase tracking-[0.2em] text-white lg:text-gray-700 mb-1.5 block font-bold">Phone Number *</label>
+                  <label className="text-[10px] uppercase tracking-[0.2em] text-white lg:!text-gray-700 mb-1.5 block font-bold">Phone Number *</label>
                   <div className="lg:hidden">
                     <PhoneInputField theme="dark" value={phone} onChange={setPhone} required={true} placeholder="Phone Number" />
                   </div>
@@ -101,6 +116,11 @@ const Hero = ({ project }) => {
                     {isSubmitting ? 'Submitting...' : 'Submit Now'}
                   </span>
                 </button>
+                {formError && (
+                  <p className="text-[11px] font-semibold text-amber-300 lg:!text-red-600 text-center mt-1.5 font-sans">
+                    {formError}
+                  </p>
+                )}
                 <p className="text-[10px] !text-white lg:!text-gray-500 opacity-90 font-medium text-center mt-2.5 leading-tight font-sans">
                   Your information is secure. We will only contact you regarding your inquiry.
                 </p>

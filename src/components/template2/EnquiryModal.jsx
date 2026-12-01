@@ -9,6 +9,7 @@ const EnquiryModal = ({ isOpen, onClose, projectTitle = "Project Enquiry", initi
     const location = useLocation();
     const [fullName, setFullName] = useState('');
     const [phone, setPhone] = useState('');
+    const [formError, setFormError] = useState('');
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [showSuccess, setShowSuccess] = useState(false);
 
@@ -16,10 +17,23 @@ const EnquiryModal = ({ isOpen, onClose, projectTitle = "Project Enquiry", initi
 
     const handleSubmit = async (e) => {
         e.preventDefault();
+        const digits = (phone || '').replace(/\D/g, '');
+        const isValidPhone = digits.startsWith('91') ? digits.length >= 12 : digits.length >= 10;
+
+        if (fullName.trim().length < 2) {
+            setFormError('Please enter your full name.');
+            return;
+        }
+        if (!isValidPhone) {
+            setFormError('Please enter a valid 10-digit phone number.');
+            return;
+        }
+
+        setFormError('');
         setIsSubmitting(true);
         
         await submitLead({
-            fullName,
+            fullName: fullName.trim(),
             mobile: phone,
             project: projectTitle,
             formType: initialAction
@@ -58,11 +72,12 @@ const EnquiryModal = ({ isOpen, onClose, projectTitle = "Project Enquiry", initi
                                     <input 
                                         type="text" 
                                         name="fullName"
+                                        autoComplete="name"
                                         value={fullName}
                                         onChange={(e) => setFullName(e.target.value)}
                                         required 
                                         placeholder="Your Name" 
-                                        className="w-full bg-gray-50 border border-gray-200 px-4 py-2 text-luxury-black placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors" 
+                                        className="w-full bg-gray-50 border border-gray-200 px-4 py-2 !text-[#222222] placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors" 
                                     />
                                 </div>
                                 <div>
@@ -77,6 +92,11 @@ const EnquiryModal = ({ isOpen, onClose, projectTitle = "Project Enquiry", initi
                                 >
                                     {isSubmitting ? 'Submitting...' : 'Submit Now'}
                                 </button>
+                                {formError && (
+                                    <p className="text-[11px] font-semibold text-red-600 text-center mt-1.5 font-sans">
+                                        {formError}
+                                    </p>
+                                )}
                                 
                                 <p className="text-[10px] text-gray-500 text-center mt-3 font-sans">
                                     Your information is completely safe with us. No spam guarantee.

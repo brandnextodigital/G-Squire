@@ -31,8 +31,8 @@
   color: var(--t2-navy);
 }
 
-.template2-root .text-white {
-  color: #ffffff !important;
+:where(.template2-root .text-white) {
+  color: #ffffff;
 }
 
 .template2-root p {

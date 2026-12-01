@@ -8,6 +8,7 @@ const EnquirySection = ({ project }) => {
     const navigate = useNavigate();
     const [fullName, setFullName] = useState('');
     const [phone, setPhone] = useState('');
+    const [formError, setFormError] = useState('');
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [showSuccess, setShowSuccess] = useState(false);
     const [scrollProgress, setScrollProgress] = useState(0);
@@ -41,10 +42,23 @@ const EnquirySection = ({ project }) => {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
+        const digits = (phone || '').replace(/\D/g, '');
+        const isValidPhone = digits.startsWith('91') ? digits.length >= 12 : digits.length >= 10;
+
+        if (fullName.trim().length < 2) {
+            setFormError('Please enter your full name.');
+            return;
+        }
+        if (!isValidPhone) {
+            setFormError('Please enter a valid 10-digit phone number.');
+            return;
+        }
+
+        setFormError('');
         setIsSubmitting(true);
         
         await submitLead({
-            fullName,
+            fullName: fullName.trim(),
             mobile: phone,
             project: project?.name || 'G Square Project',
             formType: 'Footer Enquiry Section'
@@ -112,11 +126,12 @@ const EnquirySection = ({ project }) => {
                                 <input 
                                     type="text" 
                                     name="fullName"
+                                    autoComplete="name"
                                     value={fullName}
                                     onChange={(e) => setFullName(e.target.value)}
                                     required 
                                     placeholder="Your Full Name" 
-                                    className="w-full bg-gray-50 border border-gray-200 px-4 py-3 text-luxury-black placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors rounded-sm" 
+                                    className="w-full bg-gray-50 border border-gray-200 px-4 py-3 !text-[#222222] placeholder:text-gray-400 text-sm focus:outline-none focus:border-gold transition-colors rounded-sm" 
                                 />
                             </div>
                             <div>
@@ -131,6 +146,11 @@ const EnquirySection = ({ project }) => {
                             >
                                 {isSubmitting ? 'Scheduling Visit...' : 'Book Free Site Visit'}
                             </button>
+                            {formError && (
+                                <p className="text-xs font-semibold text-red-600 text-center mt-2 font-sans">
+                                    {formError}
+                                </p>
+                            )}
                             
                             <p className="text-[11px] text-gray-500 text-center font-sans mt-3">
                                 100% Privacy Guaranteed. We respect your confidentiality.
