@@ -24,6 +24,35 @@ function perProjectMetaPlugin() {
       if (!fs.existsSync(indexHtmlPath)) return;
 
       const baseHtml = fs.readFileSync(indexHtmlPath, 'utf-8');
+      const standaloneSlug = process.env.VITE_STANDALONE_PROJECT;
+
+      if (standaloneSlug && projectsData[standaloneSlug]) {
+        const project = projectsData[standaloneSlug];
+        const title = `${project.name} | ${project.approval || 'DTCP Approved'} Plots in ${project.city}`;
+        const desc = `${project.heroDesc} Starting from ${project.startingPrice}.`;
+        const imagePath = project.assets?.heroBanner || '/projects/artistic-enclave/free/free_hero_villa.jpg';
+        const ogTags = `
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="${escapeAttr(title)}" />
+    <meta property="og:description" content="${escapeAttr(desc)}" />
+    <meta property="og:image" content="${escapeAttr(imagePath)}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${escapeAttr(title)}" />
+    <meta name="twitter:description" content="${escapeAttr(desc)}" />
+    <meta name="twitter:image" content="${escapeAttr(imagePath)}" />`;
+
+        const customHtml = baseHtml
+          .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeAttr(title)}</title>`)
+          .replace(
+            /<meta name="description" content="[^"]*"\s*\/>/,
+            `<meta name="description" content="${escapeAttr(desc)}" />${ogTags}`
+          );
+
+        fs.writeFileSync(indexHtmlPath, customHtml, 'utf-8');
+        console.log(`[per-project-meta-html] Updated standalone dist/index.html for ${standaloneSlug}.`);
+        return;
+      }
+
       let generatedCount = 0;
 
       for (const project of Object.values(projectsData)) {

@@ -470,15 +470,15 @@ export const projectsData = {
       logo: "/projects/tvs/logo.webp",
       heroBanner: "/projects/banners/bright_luxury_mansion_pool.jpg",
       mobileBanner: "/projects/banners/bright_luxury_mansion_pool.jpg",
+      aboutImage: "/projects/tvs/DJI_0408.jpg",
       flyerFull: "/projects/tvs/flyer_web.jpg",
       layoutPlan: "/projects/tvs/flyer_web.jpg",
       brochure: "/projects/tvs/brochure.pdf",
       gallery: [
-        { src: "/projects/tvs/flyer_web.jpg", caption: "Official Project Flyer & Layout Preview" },
-        { src: "/projects/tvs/hero_banner_web.jpg", caption: "G Square Temple View Square Prime Location" },
-        { src: "/projects/tvs/gallery_1.jpg", caption: "Heart of Madurai Living Environment" },
-        { src: "/projects/tvs/gallery_2.jpg", caption: "Community Amenities & Street Infrastructure" },
-        { src: "/projects/tvs/banner_strip.jpg", caption: "Temple Proximity & Prime Heritage Zone" }
+        { src: "/projects/tvs/DJI_0408.jpg", caption: "G Square Temple View Square Grand Entrance & Street Lights" },
+        { src: "/projects/tvs/DJI_0403.jpg", caption: "Top-Down Aerial View of Internal Roads & Plots" },
+        { src: "/projects/tvs/DJI_0432.jpg", caption: "Illuminated Community Layout & Infrastructure" },
+        { src: "/projects/tvs/DJI_0433.jpg", caption: "Ready-to-Construct Plots & Paved Avenues" }
       ]
     },
     video: {

@@ -6,7 +6,25 @@ import GSquareLandingPage from './pages/GSquareLandingPage';
 import Template2LandingPage from './components/template2/Template2LandingPage';
 import ProjectThankYou from './pages/ProjectThankYou';
 
+const standaloneSlug = import.meta.env.VITE_STANDALONE_PROJECT;
+
 function App() {
+  if (standaloneSlug) {
+    return (
+      <Router>
+        <div className="min-h-screen bg-white">
+          <Routes>
+            <Route path="/" element={<Template2LandingPage forcedSlug={standaloneSlug} />} />
+            <Route path={`/${standaloneSlug}`} element={<Template2LandingPage forcedSlug={standaloneSlug} />} />
+            <Route path="/thank-you" element={<ProjectThankYou forcedSlug={standaloneSlug} />} />
+            <Route path="/:projectSlug/thank-you" element={<ProjectThankYou forcedSlug={standaloneSlug} />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </div>
+      </Router>
+    );
+  }
+
   return (
     <Router>
       <div className="min-h-screen bg-white">

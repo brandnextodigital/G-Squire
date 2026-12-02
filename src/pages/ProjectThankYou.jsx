@@ -3,9 +3,9 @@ import { useParams } from 'react-router-dom';
 import { getProjectBySlug, projectsData } from '../data/projectsData';
 import { CheckCircle2, Download, Phone, MessageCircle } from 'lucide-react';
 
-const ProjectThankYou = () => {
+const ProjectThankYou = ({ forcedSlug }) => {
   const { projectSlug } = useParams();
-  const project = getProjectBySlug(projectSlug) || projectsData['artistic-enclave'];
+  const project = getProjectBySlug(forcedSlug || projectSlug) || projectsData['artistic-enclave'];
   const accent = project?.theme?.accent || '#0284c7';
   const primary = project?.theme?.primary || '#0C2340';
 

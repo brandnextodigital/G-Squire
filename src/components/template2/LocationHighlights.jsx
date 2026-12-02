@@ -150,13 +150,13 @@ const LocationHighlights = ({ project }) => {
                                             isActive ? 'scale-105' : 'scale-100'
                                         }`}
                                     />
-                                    {/* Clean gradient overlay that keeps colors vibrant and natural */}
+                                    {/* Dark gradient overlay so white text is always clearly visible */}
                                     <div className={`absolute inset-0 transition-colors duration-500 ${
-                                        isActive ? 'bg-gradient-to-t from-black/75 via-black/25 to-transparent' : 'bg-gradient-to-t from-black/60 via-black/15 to-transparent'
+                                        isActive ? 'bg-gradient-to-t from-black/80 via-black/50 to-black/25' : 'bg-gradient-to-t from-black/75 via-black/40 to-black/20'
                                     }`}></div>
                                     
                                     <div className="absolute inset-0 flex items-center justify-center transition-opacity duration-500 p-4 text-center">
-                                        <h3 className="text-white font-heading text-xl sm:text-2xl lg:text-3xl tracking-wide drop-shadow-md">
+                                        <h3 className="!text-white font-heading text-xl sm:text-2xl lg:text-3xl tracking-wide drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">
                                             {loc.title}
                                         </h3>
                                     </div>

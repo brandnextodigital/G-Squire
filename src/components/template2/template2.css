@@ -26,12 +26,12 @@
   letter-spacing: 0.03em;
 }
 
-/* Default heading color when no explicit text utility is given */
-.template2-root :where(h1, h2, h3, h4, h5, h6) {
+/* Default heading color when no explicit text utility is given (0 specificity) */
+:where(.template2-root) :where(h1, h2, h3, h4, h5, h6) {
   color: var(--t2-navy);
 }
 
-:where(.template2-root .text-white) {
+.template2-root .text-white {
   color: #ffffff;
 }
 
