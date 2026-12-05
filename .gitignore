@@ -1,4 +1,6 @@
 node_modules
 dist
+LiveExports/
+tmp_export/
 .env
 .DS_Store

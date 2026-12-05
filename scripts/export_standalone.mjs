@@ -30,7 +30,10 @@ const SHARED_PUBLIC_FILES = [
   '/projects/artistic-enclave/free/free_about_villa.jpg',
   '/projects/artistic-enclave/free/free_launch_villa.jpg',
   '/projects/luxury_park_pathway.jpg',
-  '/projects/artistic-enclave/layout-plan.webp'
+  '/projects/artistic-enclave/layout-plan.webp',
+  '/projects/partners/Logos_JSW.jpg',
+  '/projects/partners/Logos_Loan.jpg',
+  '/projects/partners/Logos_Yubi.jpg'
 ];
 
 function copyPublicAsset(relWebPath, targetRoot) {

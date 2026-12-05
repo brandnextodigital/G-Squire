@@ -58,12 +58,12 @@ const Hero = ({ project }) => {
         />
       </div>
 
-      {/* Banner Image - Mobile (Full Width View) */}
+      {/* Banner Image - Mobile (Full Width Uncropped View) */}
       <div className="lg:hidden w-full relative z-0 mt-0 overflow-hidden shadow-sm">
         <img
           src={heroMobileBg}
           alt={`${project?.name} Banner`}
-          className="w-full h-auto block object-cover max-h-[300px]"
+          className="w-full h-auto block"
           fetchPriority="high"
           loading="eager"
           decoding="async"

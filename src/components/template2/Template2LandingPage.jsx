@@ -12,6 +12,7 @@ import Hero from './Hero';
 import AboutUs from './AboutUs';
 import ProjectHighlights from './ProjectHighlights';
 import PricingTable from './PricingTable';
+import PartnerBadges from './PartnerBadges';
 import Rooms from './Rooms';
 import AmenitiesIconGrid from './AmenitiesIconGrid';
 import LocationHighlights from './LocationHighlights';
@@ -73,6 +74,9 @@ const Template2LandingPage = ({ forcedSlug, project: directProject }) => {
         <Hero project={project} />
         <AboutUs project={project} />
         <ProjectHighlights project={project} />
+        {['blue-hills', 'artistic-enclave', 'vaigai-crest', 'tvs'].includes(project?.slug) && (
+          <PartnerBadges />
+        )}
         <PricingTable project={project} />
         <Rooms project={project} />
         <AmenitiesIconGrid project={project} />

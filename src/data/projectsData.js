@@ -24,9 +24,9 @@ export const projectsData = {
     startingSize: "1.4 Cents (609.84 Sq.ft.) Onwards",
     startingPrice: "Rs. 6.9 Lakhs / Cent Onwards*",
     pricePerSqFt: "Approx. Rs. 1,584 / Sq.ft.",
-    phone: "+91 89395 40008",
-    displayPhone: "+91 89395 40008",
-    whatsapp: "918939540008",
+    phone: "+91 99620 34004",
+    displayPhone: "+91 99620 34004",
+    whatsapp: "919962034004",
     theme: {
       primary: "#0C2340",         // G Square Navy
       primaryDark: "#061A30",
@@ -42,8 +42,8 @@ export const projectsData = {
     },
     assets: {
       logo: "/projects/artistic-enclave/logo.webp",
-      heroBanner: "/projects/banners/sunny_california_luxury_villa.jpg",
-      mobileBanner: "/projects/banners/sunny_california_luxury_villa.jpg",
+      heroBanner: "/projects/banners/Desktop-Size-AE.jpg",
+      mobileBanner: "/projects/banners/Mobile-Size-AE.jpg",
       aboutImage: "/projects/artistic-enclave/free/free_about_villa.jpg",
       layoutPlan: "/projects/artistic-enclave/layout-plan.webp",
       brochure: "/projects/artistic-enclave/brochure.pdf",
@@ -235,9 +235,9 @@ export const projectsData = {
     startingSize: "284 Sq.ft. Onwards",
     startingPrice: "Rs. 1,500 / Sq.ft. Onwards*",
     pricePerSqFt: "Rs. 1,500 / Sq.ft.",
-    phone: "+91 89395 40008",
-    displayPhone: "+91 89395 40008",
-    whatsapp: "918939540008",
+    phone: "+91 99409 78435",
+    displayPhone: "+91 99409 78435",
+    whatsapp: "919940978435",
     theme: {
       primary: "#2d66af",         // Exact site color requested by user (#2d66af)
       primaryDark: "#1b4b8a",
@@ -253,7 +253,8 @@ export const projectsData = {
     },
     assets: {
       logo: "/BlueHils.png",
-      heroBanner: "/projects/Banner_blueHIlls.png",
+      heroBanner: "/projects/banners/Desktop-Size-Bluehills.jpg",
+      mobileBanner: "/projects/banners/Mobile-Size-Bluehills.jpg",
       aboutImage: "/projects/blue_hills_villa_community.jpg",
       layoutPlan: "/projects/blue-hills/layout-plan.jpg",
       brochure: "/projects/blue-hills/brochure.pdf",
@@ -449,9 +450,9 @@ export const projectsData = {
     startingSize: "777 – 1,129 Sq.ft. Onwards",
     startingPrice: "Rs. 15,990 / Sq.ft. Onwards*",
     pricePerSqFt: "Rs. 15,990 / Sq.ft.",
-    phone: "+91 89395 40008",
-    displayPhone: "+91 89395 40008",
-    whatsapp: "918939540008",
+    phone: "+91 99409 81229",
+    displayPhone: "+91 99409 81229",
+    whatsapp: "919940981229",
     theme: {
       primary: "#14173f",         // TVS Logo Midnight Navy ("G SQUARE")
       primaryDark: "#0c0e27",
@@ -468,8 +469,8 @@ export const projectsData = {
     },
     assets: {
       logo: "/projects/tvs/logo.webp",
-      heroBanner: "/projects/banners/bright_luxury_mansion_pool.jpg",
-      mobileBanner: "/projects/banners/bright_luxury_mansion_pool.jpg",
+      heroBanner: "/projects/banners/Desktop-Size-TVS.jpg",
+      mobileBanner: "/projects/banners/Mobile-Size-TVS.jpg",
       aboutImage: "/projects/tvs/DJI_0408.jpg",
       flyerFull: "/projects/tvs/flyer_web.jpg",
       layoutPlan: "/projects/tvs/flyer_web.jpg",
@@ -656,9 +657,9 @@ export const projectsData = {
     startingSize: "1.48 Cents (645 Sq.ft.) Onwards",
     startingPrice: "Rs. 9.9 Lakhs / Cent Onwards*",
     pricePerSqFt: "Approx. Rs. 2,273 / Sq.ft.",
-    phone: "+91 89395 40008",
-    displayPhone: "+91 89395 40008",
-    whatsapp: "918939540008",
+    phone: "+91 99409 78132",
+    displayPhone: "+91 99409 78132",
+    whatsapp: "919940978132",
     theme: {
       primary: "#0C2340",         // G Square Navy
       primaryDark: "#061A30",
@@ -674,7 +675,8 @@ export const projectsData = {
     },
     assets: {
       logo: "/projects/vaigai-crest/logo.webp",
-      heroBanner: "/projects/artistic-enclave/free/free_hero_villa.jpg",
+      heroBanner: "/projects/banners/Desktop-Size-Vaigai-Crest.jpg",
+      mobileBanner: "/projects/banners/Mobile-Size-Vaigai-Crest.jpg",
       aboutImage: "/projects/artistic-enclave/free/free_about_villa.jpg",
       layoutPlan: "/projects/vaigai-crest/layout-plan.webp",
       brochure: "/projects/vaigai-crest/brochure.pdf",
@@ -1717,9 +1719,9 @@ export const projectsData = {
     startingSize: "1.38 Cents (601 Sq.ft.) Onwards",
     startingPrice: "Rs. 39.90 Lakhs / Cent Onwards*",
     pricePerSqFt: "Approx. Rs. 9,160 / Sq.ft.",
-    phone: "+91 89395 40008",
-    displayPhone: "+91 89395 40008",
-    whatsapp: "918939540008",
+    phone: "+91 89391 28006",
+    displayPhone: "+91 89391 28006",
+    whatsapp: "918939128006",
     theme: {
       primary: "#141440",         // Residency Logo Deep Indigo Navy
       primaryDark: "#0d0d2b",
