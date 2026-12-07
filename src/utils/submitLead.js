@@ -8,6 +8,9 @@ const TRACKED_PARAMS = [
   'subsource',
   'utm_source',
   'utm_medium',
+  'utm_sub_medium',
+  'utm_sub_source',
+  'utm_subsource',
   'utm_campaign',
   'utm_campaignid',
   'utm_adgroup',
@@ -136,6 +139,9 @@ export const submitLead = async (formData) => {
   const firstName = nameParts[0] || 'Lead';
   const lastName = nameParts.length > 1 ? nameParts.slice(1).join(' ') : '-';
 
+  const isSalesforceId = (val) => typeof val === 'string' && /^[a-zA-Z0-9]{15}([a-zA-Z0-9]{3})?$/.test(val.trim());
+  const defaultCampaignLookup = '7015j0000011WjFAAU';
+
   const targetProject = interestedProject || project;
   const { salesforceProject, zone: resolvedZone } = resolveProjectMeta(targetProject, zone);
 
@@ -146,11 +152,13 @@ export const submitLead = async (formData) => {
     Phone__c: cleanMobile,
     Country_Code__c: countryCode,
     Interested_Project__c: salesforceProject,
-    LeadSource: utm.source || utm.utm_source || source || 'Google_Ads',
-    Sub_Source__c: utm.subsource || utm.utm_medium || '',
+    LeadSource: utm.source || utm.utm_source || 'Website',
+    Sub_Source__c: utm.subsource || utm.utm_medium || 'Google_LP_Org',
     Property_Type__c: 'Plot',
-    Last_Campaign_Lookup__c: utm.last_campaign_lookup || utm.campaign_lookup || utm.utm_campaignid || '7015j0000011WjFAAU',
-    Campaign_Lookup__c: utm.campaign_lookup || utm.utm_campaignid || '7015j0000011WjFAAU',
+    Last_Campaign_Lookup__c: isSalesforceId(utm.last_campaign_lookup)
+      ? utm.last_campaign_lookup
+      : (isSalesforceId(utm.campaign_lookup) ? utm.campaign_lookup : defaultCampaignLookup),
+    Campaign_Lookup__c: isSalesforceId(utm.campaign_lookup) ? utm.campaign_lookup : defaultCampaignLookup,
     Ad_Name__c: utm.utm_content || '',
     Ad_Set__c: utm.utm_adgroup || '',
     Description: notes || `${formType} | URL: ${window.location.href}`,
@@ -161,6 +169,12 @@ export const submitLead = async (formData) => {
     UtmMedium: utm.utm_medium || '',
     UtmSource: utm.utm_source || '',
     UtmTerm: utm.utm_term || '',
+    UTM_Source__c: utm.utm_source || utm.source || '',
+    UTM_Medium__c: utm.utm_medium || '',
+    Medium__c: utm.utm_medium || '',
+    UTM_Sub_Medium__c: utm.utm_sub_medium || utm.utm_medium || '',
+    UTM_Content__c: utm.utm_content || '',
+    UTM_Sub_source__c: utm.subsource || utm.utm_sub_source || utm.utm_subsource || 'Google_LP_Org',
     UTM_Keyword__c: utm.utm_term || utm.utm_keyword || '',
     UTM_Display__c: utm.utm_device || utm.utm_display || '',
     UTM_CampaignId__c: utm.utm_campaignid || '',
