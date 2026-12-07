@@ -32,6 +32,7 @@ const PhoneInputField = ({ value, onChange, theme = 'dark', placeholder = "Phone
             <PhoneInput
                 country={'in'}
                 preferredCountries={['in']}
+                countryCodeEditable={false}
                 value={value}
                 onChange={onChange}
                 enableSearch={true}

@@ -21,6 +21,7 @@ const HTACCESS_CONTENT = `<IfModule mod_rewrite.c>
 
 const SHARED_PUBLIC_FILES = [
   '/favicon.png',
+  '/send-lead.php',
   '/GQuretransporetnLogo.png',
   '/projects/artistic-enclave/free/free_school.jpg',
   '/projects/artistic-enclave/free/free_hospital.jpg',
