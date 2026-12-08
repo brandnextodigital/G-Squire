@@ -31,8 +31,8 @@ const AboutUs = ({ project }) => {
     const innerMoveY_Front = 30 - scrollProgress * 60;
     const zoomImg = 1.1 + scrollProgress * 0.15;
 
-    const aboutImg1 = project?.assets?.aboutImage || project?.assets?.gallery?.[0]?.src || '/projects/artistic-enclave/free/free_about_villa.jpg';
-    const aboutImg2 = project?.assets?.gallery?.[1]?.src || '/projects/artistic-enclave/free/free_about_community.jpg';
+    const aboutImg1 = project?.assets?.aboutImage || project?.assets?.gallery?.[0]?.src || '/projects/artistic-enclave/site_1_web.jpg';
+    const aboutImg2 = project?.assets?.gallery?.[1]?.src || '/projects/artistic-enclave/site_2_web.jpg';
 
     const features = [
         { label: "Project", value: project?.name || "G Square Artistic Enclave" },

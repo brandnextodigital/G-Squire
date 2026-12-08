@@ -37,8 +37,8 @@ const EnquirySection = ({ project }) => {
     const innerMoveY_Front = 30 - scrollProgress * 60;
     const zoomImg = 1.1 + scrollProgress * 0.15;
 
-    const img1 = project?.assets?.aboutImage || project?.assets?.gallery?.[0]?.src || '/projects/artistic-enclave/free/free_enquiry_villa.jpg';
-    const img2 = project?.assets?.gallery?.[1]?.src || '/projects/artistic-enclave/free/free_enquiry_community.jpg';
+    const img1 = project?.assets?.aboutImage || project?.assets?.gallery?.[0]?.src || '/projects/artistic-enclave/site_1_web.jpg';
+    const img2 = project?.assets?.gallery?.[1]?.src || '/projects/artistic-enclave/site_2_web.jpg';
 
     const handleSubmit = async (e) => {
         e.preventDefault();

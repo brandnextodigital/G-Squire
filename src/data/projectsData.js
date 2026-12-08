@@ -45,18 +45,16 @@ export const projectsData = {
       logo: "/projects/artistic-enclave/logo.webp",
       heroBanner: "/projects/banners/Desktop-Size-AE.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-AE.jpg",
-      aboutImage: "/projects/artistic-enclave/free/free_about_villa.jpg",
+      aboutImage: "/projects/artistic-enclave/site_1_web.jpg",
       layoutPlan: "/projects/artistic-enclave/layout-plan.webp",
       brochure: "/projects/artistic-enclave/brochure.pdf",
       gallery: [
-        { src: "/projects/artistic-enclave/free/free_hero_villa.jpg", caption: "Grand Modern Villa Architecture" },
-        { src: "/projects/artistic-enclave/free/free_plotted_land.jpg", caption: "Expansive Green Residential Plotted Community" },
-        { src: "/projects/artistic-enclave/free/free_duplex_villa.jpg", caption: "Contemporary Duplex Villa Living" },
-        { src: "/projects/luxury_park_pathway.jpg", caption: "Landscaped Community Parks & Green Avenues" },
-        { src: "/projects/artistic-enclave/free/free_community_avenue.jpg", caption: "Paved Internal Avenues & Shady Trees" },
         { src: "/projects/artistic-enclave/site_1_web.jpg", caption: "Aerial View of G Square Artistic Enclave" },
         { src: "/projects/artistic-enclave/site_2_web.jpg", caption: "Secured Gated Community Layout & Parks" },
-        { src: "/projects/artistic-enclave/site_3_web.jpg", caption: "Wide Bitumen Roads & Avenue Plantations" }
+        { src: "/projects/artistic-enclave/site_3_web.jpg", caption: "Wide Bitumen Roads & Avenue Plantations" },
+        { src: "/projects/artistic-enclave/site_4_web.jpg", caption: "Ready-to-Construct Residential Plots" },
+        { src: "/projects/artistic-enclave/site_5_web.jpg", caption: "Internal Roads & Street Lighting Infrastructure" },
+        { src: "/projects/artistic-enclave/site_6_web.jpg", caption: "Demarcated Plots & Compound Wall Security" }
       ]
     },
     video: {
@@ -110,7 +108,7 @@ export const projectsData = {
       subtitle: "Found a lower price than ours? Get the plot for just ₹1!",
       condition: "Valid within 3 km travel distance from project. Exclusive value benefit for a limited period.",
       tag: "Exclusive Value Offer",
-      image: "/projects/artistic-enclave/free/free_launch_villa.jpg"
+      image: "/projects/artistic-enclave/site_1_web.jpg"
     },
     salientFeatures: [
       {
@@ -257,19 +255,15 @@ export const projectsData = {
       logo: "/BlueHils.png",
       heroBanner: "/projects/banners/Desktop-Size-Bluehills.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Bluehills.jpg",
-      aboutImage: "/projects/blue_hills_villa_community.jpg",
+      aboutImage: "/projects/blue-hills/site_1.webp",
       layoutPlan: "/projects/blue-hills/layout-plan.jpg",
       brochure: "/projects/blue-hills/brochure.pdf",
       gallery: [
-        { src: "/projects/blue_hills_hero_luxury.jpg", caption: "G Square Blue Hills Panoramic Luxury Villa Plots" },
-        { src: "/projects/blue_hills_villa_community.jpg", caption: "High-End Villa Community Living" },
-        { src: "/projects/blue_hills_landscape_plots.jpg", caption: "Contemporary Villa Architecture & Open Spaces" },
-        { src: "/projects/luxury_park_pathway.jpg", caption: "Landscaped Community Parks & Outdoor Amenities" },
-        { src: "/projects/luxury_park_pathway.jpg", caption: "Lush Paved Walkways & Green Avenue Plantations" },
-        { src: "/projects/luxury_aerial_township.jpg", caption: "Scenic Hill View & Sprawling Plotted Enclave" },
-        { src: "/projects/luxury_modern_villa.jpg", caption: "Grand Independent Villa Designs" },
-        { src: "/projects/blue-hills/site_1.webp", caption: "Site Entrance & Infrastructure Readiness" },
-        { src: "/projects/blue-hills/site_3.webp", caption: "Clear Demarcation & Boundary Stones" }
+        { src: "/projects/blue-hills/site_1.webp", caption: "G Square Blue Hills Site Entrance & Layout" },
+        { src: "/projects/blue-hills/site_2.webp", caption: "Wide Internal Roads & Hill Backdrop" },
+        { src: "/projects/blue-hills/site_3.webp", caption: "Clear Demarcation & Boundary Stones" },
+        { src: "/projects/blue-hills/site_4.webp", caption: "Ready-to-Build Villa Plots in Dindigul" },
+        { src: "/projects/blue-hills/site_5.webp", caption: "Secured Community & Street Lighting" }
       ]
     },
     video: {
@@ -323,7 +317,7 @@ export const projectsData = {
       subtitle: "Unmatched price for prime NH 383 villa plots with 50 amenities!",
       condition: "Special price of ₹1,500/Sq.ft. Book early for best corner & park-facing plots.",
       tag: "Best Value Deal",
-      image: "/projects/blue_hills_villa_community.jpg"
+      image: "/projects/blue-hills/site_2.webp"
     },
     salientFeatures: [
       {
@@ -474,15 +468,15 @@ export const projectsData = {
       logo: "/projects/tvs/logo.webp",
       heroBanner: "/projects/banners/Desktop-Size-TVS.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-TVS.jpg",
-      aboutImage: "/projects/tvs/DJI_0408.jpg",
+      aboutImage: "/projects/the-residency/DJI_20261003142417_0180_D-500x500.jpg.webp",
       flyerFull: "/projects/tvs/flyer_web.jpg",
       layoutPlan: "/projects/tvs/flyer_web.jpg",
       brochure: "/projects/tvs/brochure.pdf",
       gallery: [
-        { src: "/projects/tvs/DJI_0408.jpg", caption: "G Square Temple View Square Grand Entrance & Street Lights" },
-        { src: "/projects/tvs/DJI_0403.jpg", caption: "Top-Down Aerial View of Internal Roads & Plots" },
-        { src: "/projects/tvs/DJI_0432.jpg", caption: "Illuminated Community Layout & Infrastructure" },
-        { src: "/projects/tvs/DJI_0433.jpg", caption: "Ready-to-Construct Plots & Paved Avenues" }
+        { src: "/projects/the-residency/DJI_20261003142417_0180_D-500x500.jpg.webp", caption: "G Square Temple View Square Landscaped Park & Site Office" },
+        { src: "/projects/the-residency/DJI_20261003142230_0171_D-500x500.jpg.webp", caption: "Top-Down Aerial View of Internal Roads & Plots" },
+        { src: "/projects/artistic-enclave/site_1_web.jpg", caption: "Developed Community Layout & Play Amenities" },
+        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Ready-to-Construct Plots & Paved Avenues" }
       ]
     },
     video: {
@@ -681,16 +675,16 @@ export const projectsData = {
       logo: "/projects/vaigai-crest/logo.webp",
       heroBanner: "/projects/banners/Desktop-Size-Vaigai-Crest.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Vaigai-Crest.jpg",
-      aboutImage: "/projects/artistic-enclave/free/free_about_villa.jpg",
+      aboutImage: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG",
       layoutPlan: "/projects/vaigai-crest/layout-plan.webp",
       brochure: "/projects/vaigai-crest/brochure.pdf",
       gallery: [
         { src: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG", caption: "Aerial View of G Square Vaigai Crest Community" },
-        { src: "/projects/artistic-enclave/free/free_hero_villa.jpg", caption: "Grand Modern Villa Architecture" },
         { src: "/projects/vaigai-crest/DJI_20251218113935_0148_D.JPG", caption: "30-Acre Plotted Layout & Internal Avenues" },
-        { src: "/projects/artistic-enclave/free/free_plotted_land.jpg", caption: "Wide Bitumen Roads & Green Open Spaces" },
         { src: "/projects/vaigai-crest/DJI_20251218114230_0152_D.JPG", caption: "Prime Viraganoor Ring Road Connectivity" },
-        { src: "/projects/luxury_park_pathway.jpg", caption: "15 World-Class Lifestyle Amenities" }
+        { src: "/projects/vaigai-crest/DJI_20251218114320_0153_D.JPG", caption: "Wide Bitumen Roads & Demarcated Plots" },
+        { src: "/projects/the-residency/DJI_20260922111103_0081_D-500x500.jpg.webp", caption: "Landscaped Green Parks & Sitting Benches" },
+        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Avenue Plantation & Streetlight Infrastructure" }
       ]
     },
     video: {
@@ -744,7 +738,7 @@ export const projectsData = {
       subtitle: "Own premium ready-to-build villa plots starting at just ₹9.9 Lakhs/Cent*",
       condition: "No separate road charges. Transparent all-inclusive plot pricing with zero hidden road charges.",
       tag: "All-Inclusive Value",
-      image: "/projects/artistic-enclave/free/free_launch_villa.jpg"
+      image: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG"
     },
     salientFeatures: [
       {
@@ -895,8 +889,8 @@ export const projectsData = {
         { src: "/projects/golden-acre/golden-siteview-1-500x500.jpg.webp", caption: "Demarcated Residential Plots with Blacktop Roads" },
         { src: "/projects/golden-acre/golden-siteview-3-500x500.jpg.webp", caption: "Picturesque Western Ghats Backdrop & Clean Air" },
         { src: "/projects/golden-acre/golden-siteview-4-500x500.jpg.webp", caption: "Wide Bitumen Roads & Avenue Plantations" },
-        { src: "/projects/golden-acre/golden-siteview-5-500x500.jpg.webp", caption: "Underground Infrastructure & Street Lighting" },
-        { src: "/projects/banners/modern_estate_avenue.jpg", caption: "Contemporary Villa Architecture Vision" }
+        { src: "/projects/golden-acre/golden-siteview-2-500x500.jpg.webp", caption: "Well-Laid Internal Roads & Demarcated Plots" },
+        { src: "/projects/golden-acre/golden-siteview-5-500x500.jpg.webp", caption: "Underground Infrastructure & Street Lighting" }
       ]
     },
     video: {
@@ -1117,15 +1111,15 @@ export const projectsData = {
       logo: "/projects/supremee/logo.webp",
       heroBanner: "/projects/banners/Desktop-Size-Supremee.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Supremee.jpg",
-      aboutImage: "/projects/supremee/g-square-supremee-roads.webp",
+      aboutImage: "/projects/the-residency/DJI_20260922111103_0081_D-500x500.jpg.webp",
       layoutPlan: "/projects/supremee/2-4.jpg.webp",
       brochure: "/projects/supremee/brochure.pdf",
       gallery: [
-        { src: "/projects/supremee/g-square-supremee-roads.webp", caption: "Wide Internal Blacktop Roads & Streetlights" },
-        { src: "/projects/supremee/DJI_0691.jpg.webp", caption: "Aerial Site Overview of G Square Supremee Sembattu" },
-        { src: "/projects/supremee/2-4.jpg.webp", caption: "Prime Highway Frontage & Ready-to-Build Plots" },
-        { src: "/projects/banners/elegant_villa_driveway.jpg", caption: "Contemporary Custom Villa Architecture" },
-        { src: "/projects/luxury_park_pathway.jpg", caption: "Amphitheatre & Outdoor Badminton Court" }
+        { src: "/projects/the-residency/DJI_20260922111103_0081_D-500x500.jpg.webp", caption: "Landscaped Green Park & Community Space" },
+        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Wide Internal Blacktop Roads & Streetlights" },
+        { src: "/projects/the-residency/DJI_20261003140948_0129_D-500x500.jpg.webp", caption: "Aerial Site Overview & Demarcated Villa Plots" },
+        { src: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG", caption: "Kids Play Area & Outdoor Sports Amenities" },
+        { src: "/projects/artistic-enclave/site_2_web.jpg", caption: "Ready-to-Build Plots & Paved Avenues" }
       ]
     },
     highlights: [
@@ -1175,7 +1169,7 @@ export const projectsData = {
       subtitle: "Just 1.5 km from Trichy International Airport with 24/7 metro water!",
       condition: "Attractive plot price of ₹3,400/Sq.ft. Only 38 plots available.",
       tag: "Limited Inventory",
-      image: "/projects/supremee/g-square-supremee-roads.webp"
+      image: "/projects/the-residency/DJI_20260922111103_0081_D-500x500.jpg.webp"
     },
     salientFeatures: [
       {
@@ -1350,18 +1344,18 @@ export const projectsData = {
       heroOverlay: "rgba(6, 78, 59, 0.88)"
     },
     assets: {
-      logo: "/projects/nandana/logo.svg",
+      logo: "/2projectLogoGSQuer.png",
       heroBanner: "/projects/banners/Desktop-Size-Nandana.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Nandana.jpg",
-      aboutImage: "/projects/luxury_aerial_township.jpg",
-      layoutPlan: "/projects/blue_hills_landscape_plots.jpg",
+      aboutImage: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG",
+      layoutPlan: "/projects/artistic-enclave/layout-plan.webp",
       brochure: "/projects/artistic-enclave/brochure.pdf",
       gallery: [
-        { src: "/projects/luxury_aerial_township.jpg", caption: "51-Acre Mega Township Panoramic Overview" },
-        { src: "/projects/banners/grand_luxury_villa_palms.jpg", caption: "Green Avenues & Landscaped Open Spaces" },
-        { src: "/projects/luxury_modern_villa.jpg", caption: "Ready-to-Build Custom Villa Architecture" },
-        { src: "/projects/luxury_park_pathway.jpg", caption: "Pedestrian Walkways & Tree Plantations" },
-        { src: "/projects/multipurpose_court_blue.jpg", caption: "World-Class Sports & Recreation Amenities" }
+        { src: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG", caption: "51-Acre Plotted Community Panoramic View" },
+        { src: "/projects/vaigai-crest/DJI_20251218113935_0148_D.JPG", caption: "Well-Laid Internal Roads & Green Avenues" },
+        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Ready-to-Construct Residential Plots" },
+        { src: "/projects/artistic-enclave/site_2_web.jpg", caption: "Secured Gated Community Layout & Parks" },
+        { src: "/projects/artistic-enclave/site_3_web.jpg", caption: "Wide Bitumen Roads & Street Lighting" }
       ]
     },
     highlights: [
@@ -1411,7 +1405,7 @@ export const projectsData = {
       subtitle: "51-Acre mega secured layout at just ₹799/Sq.ft.!",
       condition: "Attractive value offer. 100% DTCP approved with 1 year free maintenance.",
       tag: "Best Price Deal",
-      image: "/projects/luxury_aerial_township.jpg"
+      image: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG"
     },
     salientFeatures: [
       {
@@ -1547,18 +1541,18 @@ export const projectsData = {
       heroOverlay: "rgba(12, 35, 64, 0.88)"
     },
     assets: {
-      logo: "/projects/pearl-county/logo.svg",
+      logo: "/2projectLogoGSQuer.png",
       heroBanner: "/projects/banners/Desktop-Size-Pearl-County.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Pearl-County.jpg",
-      aboutImage: "/projects/artistic-enclave/free/free_about_villa.jpg",
+      aboutImage: "/projects/artistic-enclave/site_1_web.jpg",
       layoutPlan: "/projects/artistic-enclave/layout-plan.webp",
       brochure: "/projects/artistic-enclave/brochure.pdf",
       gallery: [
-        { src: "/projects/banners/sunny_california_luxury_villa.jpg", caption: "Grand Modern Villa Architecture Concept" },
-        { src: "/projects/luxury_modern_villa.jpg", caption: "Ready-to-Build Luxury Villa Community" },
-        { src: "/projects/luxury_park_pathway.jpg", caption: "Wide Paved Avenues & Shady Trees" },
-        { src: "/projects/multipurpose_court_blue.jpg", caption: "Multipurpose Sports & Fitness Court" },
-        { src: "/projects/luxury_park_pathway.jpg", caption: "20 World-Class Lifestyle & Leisure Amenities" }
+        { src: "/projects/artistic-enclave/site_1_web.jpg", caption: "Aerial View of Secured Plotted Community" },
+        { src: "/projects/artistic-enclave/site_2_web.jpg", caption: "Demarcated Residential Plots & Green Parks" },
+        { src: "/projects/artistic-enclave/site_3_web.jpg", caption: "Wide Internal Bitumen Roads & Avenues" },
+        { src: "/projects/vaigai-crest/DJI_20251218114230_0152_D.JPG", caption: "Ready-to-Build Villa Plots & Infrastructure" },
+        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Planned Township Layout & Streetlights" }
       ]
     },
     highlights: [
@@ -1608,7 +1602,7 @@ export const projectsData = {
       subtitle: "Unmatched price for prime DTCP villa plots with 20 amenities opposite St. Ann's School!",
       condition: "Attractive plot price of ₹8.9 Lakhs/Cent. Fast-moving plots, book early.",
       tag: "Best Value Deal",
-      image: "/projects/banners/sunny_california_luxury_villa.jpg"
+      image: "/projects/artistic-enclave/site_1_web.jpg"
     },
     salientFeatures: [
       {

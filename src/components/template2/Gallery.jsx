@@ -2,11 +2,11 @@ import React, { useState, useEffect, useCallback } from 'react';
 
 const Gallery = ({ project }) => {
     const defaultSlides = [
-        { id: 1, img: '/projects/artistic-enclave/free/free_hero_villa.jpg', title: "Aerial View", subtitle: "WIDE BLACKTOP ROADS & STREET LIGHTS" },
-        { id: 2, img: '/projects/artistic-enclave/free/free_plotted_land.jpg', title: "Avenue Roads", subtitle: "TREE-LINED INTERNAL ROADS" },
-        { id: 3, img: '/projects/artistic-enclave/free/free_duplex_villa.jpg', title: "Ready-to-Build Plots", subtitle: "PLOTS MARKED WITH STONES & NUMBERS" },
-        { id: 4, img: '/projects/luxury_park_pathway.jpg', title: "Landscaped Parks & Pathways", subtitle: "GREEN OPEN SPACES & WALKWAYS" },
-        { id: 5, img: '/projects/artistic-enclave/free/free_community_avenue.jpg', title: "Landscaped Avenues", subtitle: "SHADY GREEN PARKS & WALKWAYS" }
+        { id: 1, img: '/projects/artistic-enclave/site_1_web.jpg', title: "Aerial View", subtitle: "WIDE BLACKTOP ROADS & STREET LIGHTS" },
+        { id: 2, img: '/projects/artistic-enclave/site_2_web.jpg', title: "Avenue Roads", subtitle: "TREE-LINED INTERNAL ROADS" },
+        { id: 3, img: '/projects/artistic-enclave/site_3_web.jpg', title: "Ready-to-Build Plots", subtitle: "PLOTS MARKED WITH STONES & NUMBERS" },
+        { id: 4, img: '/projects/artistic-enclave/site_4_web.jpg', title: "Landscaped Parks & Pathways", subtitle: "GREEN OPEN SPACES & WALKWAYS" },
+        { id: 5, img: '/projects/artistic-enclave/site_5_web.jpg', title: "Landscaped Avenues", subtitle: "SHADY GREEN PARKS & WALKWAYS" }
     ];
 
     const slides = (project?.assets?.gallery?.length)

@@ -4,7 +4,7 @@ import EnquiryModal from './EnquiryModal';
 const LaunchOffer = ({ project }) => {
     const [isModalOpen, setIsModalOpen] = useState(false);
 
-    const bannerImg = project?.offer?.image || '/projects/artistic-enclave/free/free_launch_villa.jpg';
+    const bannerImg = project?.offer?.image || '/projects/artistic-enclave/site_3_web.jpg';
     const city = project?.city || 'Tirunelveli';
     const startingPrice = project?.startingPrice || 'Rs. 6.9 Lakhs / Cent*';
 
