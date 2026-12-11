@@ -69,11 +69,11 @@ const Gallery = ({ project }) => {
                             <img
                                 src={slide.img}
                                 alt={slide.title}
-                                className="w-full h-full object-cover"
+                                className="w-full h-full object-cover brightness-[1.12] contrast-[1.06] saturate-[1.15]"
                             />
 
                             {/* Bottom Gradient Overlay */}
-                            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex items-end p-5 sm:p-6">
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-5 sm:p-6">
                                 <div className="min-w-0">
                                     <h3 className="text-lg sm:text-xl font-heading !text-white font-semibold leading-snug drop-shadow-md line-clamp-1">
                                         {slide.title}

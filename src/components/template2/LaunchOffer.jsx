@@ -35,9 +35,9 @@ const LaunchOffer = ({ project }) => {
                         <img 
                             src={bannerImg} 
                             alt={`${project?.name} Spotlight`} 
-                            className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]" 
+                            className="w-full h-full object-cover brightness-[1.12] contrast-[1.06] saturate-[1.15] transition-transform duration-700 ease-out group-hover:scale-[1.02]" 
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#0C2340]/90 via-black/40 to-transparent flex flex-col justify-end p-6 sm:p-8">
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#0C2340]/85 via-transparent to-transparent flex flex-col justify-end p-6 sm:p-8">
                             <span className="text-xs uppercase tracking-[0.25em] text-[#38bdf8] font-bold mb-1.5 drop-shadow">
                                 {project?.offer?.tag || "Exclusive Value Offer"}
                             </span>

@@ -4,6 +4,7 @@ export const projectsData = {
   "artistic-enclave": {
     id: "artistic-enclave",
     slug: "artistic-enclave",
+    gtmId: "GTM-W484G3V5",
     template: 2,
     aliases: ["g-square-artistic-enclave", "artisticenclave", "template-2", "template2"],
     name: "G Square Artistic Enclave",
@@ -46,6 +47,9 @@ export const projectsData = {
       heroBanner: "/projects/banners/Desktop-Size-AE.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-AE.jpg",
       aboutImage: "/projects/artistic-enclave/site_1_web.jpg",
+      aboutImageSecondary: "/projects/artistic-enclave/site_2_web.jpg",
+      enquiryImage: "/projects/Canvas/artistic_enquiry.png",
+      enquiryImageSecondary: "/projects/artistic-enclave/site_3_web.jpg",
       layoutPlan: "/projects/artistic-enclave/layout-plan.webp",
       brochure: "/projects/artistic-enclave/brochure.pdf",
       gallery: [
@@ -215,6 +219,7 @@ export const projectsData = {
   "blue-hills": {
     id: "blue-hills",
     slug: "blue-hills",
+    gtmId: "GTM-NR87L7GH",
     aliases: ["g-square-blue-hills", "bluehills"],
     name: "G Square Blue Hills",
     salesforceProject: "G Square Blue Hills | Dindigul",
@@ -256,6 +261,9 @@ export const projectsData = {
       heroBanner: "/projects/banners/Desktop-Size-Bluehills.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Bluehills.jpg",
       aboutImage: "/projects/blue-hills/site_1.webp",
+      aboutImageSecondary: "/projects/blue-hills/site_2.webp",
+      enquiryImage: "/projects/blue-hills/site_3.webp",
+      enquiryImageSecondary: "/projects/blue-hills/site_4.webp",
       layoutPlan: "/projects/blue-hills/layout-plan.jpg",
       brochure: "/projects/blue-hills/brochure.pdf",
       gallery: [
@@ -427,6 +435,7 @@ export const projectsData = {
   "tvs": {
     id: "tvs",
     slug: "tvs",
+    gtmId: "GTM-T9KK6G6D",
     aliases: ["temple-view-square", "g-square-tvs", "g-square-temple-view-square"],
     name: "G Square Temple View Square",
     salesforceProject: "G Square Temple View Square | Periyar",
@@ -468,15 +477,18 @@ export const projectsData = {
       logo: "/projects/tvs/logo.webp",
       heroBanner: "/projects/banners/Desktop-Size-TVS.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-TVS.jpg",
-      aboutImage: "/projects/the-residency/DJI_20261003142417_0180_D-500x500.jpg.webp",
+      aboutImage: "/projects/Canvas/tvs_about.png",
+      aboutImageSecondary: "/projects/Canvas/ClientShared/client_grand_avenue_view.png",
+      enquiryImage: "/projects/Canvas/tvs_enquiry.png",
+      enquiryImageSecondary: "/projects/Canvas/ClientShared/client_corner_plots_aerial.png",
       flyerFull: "/projects/tvs/flyer_web.jpg",
       layoutPlan: "/projects/tvs/flyer_web.jpg",
       brochure: "/projects/tvs/brochure.pdf",
       gallery: [
-        { src: "/projects/the-residency/DJI_20261003142417_0180_D-500x500.jpg.webp", caption: "G Square Temple View Square Landscaped Park & Site Office" },
-        { src: "/projects/the-residency/DJI_20261003142230_0171_D-500x500.jpg.webp", caption: "Top-Down Aerial View of Internal Roads & Plots" },
-        { src: "/projects/artistic-enclave/site_1_web.jpg", caption: "Developed Community Layout & Play Amenities" },
-        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Ready-to-Construct Plots & Paved Avenues" }
+        { src: "/projects/Canvas/ClientShared/client_grand_avenue_view.png", caption: "G Square Temple View Square Grand Entrance & Avenue Road" },
+        { src: "/projects/Canvas/ClientShared/client_corner_plots_aerial.png", caption: "Top-Down Aerial View of Internal Roads & Plots" },
+        { src: "/projects/Canvas/ClientShared/client_kids_play_area_1.jpg", caption: "Developed Community Layout & Kids Play Amenities" },
+        { src: "/projects/the-residency/DJI_20261003142417_0180_D-500x500.jpg.webp", caption: "Landscaped Green Park & Site Infrastructure" }
       ]
     },
     video: {
@@ -634,6 +646,7 @@ export const projectsData = {
   "vaigai-crest": {
     id: "vaigai-crest",
     slug: "vaigai-crest",
+    gtmId: "GTM-N3T4WMHM",
     template: 2,
     aliases: ["g-square-vaigai-crest", "vaigaicrest", "vaigai"],
     name: "G Square Vaigai Crest",
@@ -676,6 +689,9 @@ export const projectsData = {
       heroBanner: "/projects/banners/Desktop-Size-Vaigai-Crest.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Vaigai-Crest.jpg",
       aboutImage: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG",
+      aboutImageSecondary: "/projects/vaigai-crest/DJI_20251218113935_0148_D.JPG",
+      enquiryImage: "/projects/Canvas/vaigai_enquiry.png",
+      enquiryImageSecondary: "/projects/vaigai-crest/DJI_20251218114230_0152_D.JPG",
       layoutPlan: "/projects/vaigai-crest/layout-plan.webp",
       brochure: "/projects/vaigai-crest/brochure.pdf",
       gallery: [
@@ -683,8 +699,8 @@ export const projectsData = {
         { src: "/projects/vaigai-crest/DJI_20251218113935_0148_D.JPG", caption: "30-Acre Plotted Layout & Internal Avenues" },
         { src: "/projects/vaigai-crest/DJI_20251218114230_0152_D.JPG", caption: "Prime Viraganoor Ring Road Connectivity" },
         { src: "/projects/vaigai-crest/DJI_20251218114320_0153_D.JPG", caption: "Wide Bitumen Roads & Demarcated Plots" },
-        { src: "/projects/the-residency/DJI_20260922111103_0081_D-500x500.jpg.webp", caption: "Landscaped Green Parks & Sitting Benches" },
-        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Avenue Plantation & Streetlight Infrastructure" }
+        { src: "/projects/Canvas/ClientShared/client_township_roads_aerial.jpg", caption: "Developed Plotted Blocks & Avenue Infrastructure" },
+        { src: "/projects/Canvas/ClientShared/client_kids_play_area_2.jpg", caption: "Landscaped Green Park & Children Play Area" }
       ]
     },
     video: {
@@ -840,6 +856,7 @@ export const projectsData = {
   "golden-acre": {
     id: "golden-acre",
     slug: "golden-acre",
+    gtmId: "GTM-M8SDVNHS",
     template: 2,
     aliases: ["g-square-golden-acre", "goldenacre"],
     name: "G Square Golden Acre",
@@ -882,6 +899,9 @@ export const projectsData = {
       heroBanner: "/projects/banners/Desktop-Size-Golden-Acre.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Golden-Acre.jpg",
       aboutImage: "/projects/golden-acre/golden-siteview-2.jpg",
+      aboutImageSecondary: "/projects/golden-acre/golden-siteview-1-500x500.jpg.webp",
+      enquiryImage: "/projects/Canvas/golden_enquiry.png",
+      enquiryImageSecondary: "/projects/golden-acre/golden-siteview-3-500x500.jpg.webp",
       layoutPlan: "/projects/golden-acre/golden-siteview-1-500x500.jpg.webp",
       brochure: "/projects/golden-acre/brochure.pdf",
       gallery: [
@@ -1070,6 +1090,7 @@ export const projectsData = {
   "supremee": {
     id: "supremee",
     slug: "supremee",
+    gtmId: "GTM-P2RR5G7",
     template: 2,
     aliases: ["g-square-supremee", "supreme", "g-square-supreme"],
     name: "G Square Supremee",
@@ -1111,15 +1132,17 @@ export const projectsData = {
       logo: "/projects/supremee/logo.webp",
       heroBanner: "/projects/banners/Desktop-Size-Supremee.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Supremee.jpg",
-      aboutImage: "/projects/the-residency/DJI_20260922111103_0081_D-500x500.jpg.webp",
+      aboutImage: "/projects/Canvas/supremee_about.png",
+      aboutImageSecondary: "/projects/Canvas/ClientShared/client_avenue_road_flags.jpg",
+      enquiryImage: "/projects/Canvas/supremee_enquiry.png",
+      enquiryImageSecondary: "/projects/Canvas/ClientShared/client_internal_blacktop_road.png",
       layoutPlan: "/projects/supremee/2-4.jpg.webp",
       brochure: "/projects/supremee/brochure.pdf",
       gallery: [
-        { src: "/projects/the-residency/DJI_20260922111103_0081_D-500x500.jpg.webp", caption: "Landscaped Green Park & Community Space" },
-        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Wide Internal Blacktop Roads & Streetlights" },
-        { src: "/projects/the-residency/DJI_20261003140948_0129_D-500x500.jpg.webp", caption: "Aerial Site Overview & Demarcated Villa Plots" },
-        { src: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG", caption: "Kids Play Area & Outdoor Sports Amenities" },
-        { src: "/projects/artistic-enclave/site_2_web.jpg", caption: "Ready-to-Build Plots & Paved Avenues" }
+        { src: "/projects/Canvas/ClientShared/client_avenue_road_flags.jpg", caption: "Wide Internal Blacktop Roads & Avenue Plantation" },
+        { src: "/projects/Canvas/ClientShared/client_internal_blacktop_road.png", caption: "Paved Internal Roads & Solar Streetlights" },
+        { src: "/projects/Canvas/ClientShared/client_plotted_aerial_green.jpg", caption: "Aerial Site Overview & Demarcated Villa Plots" },
+        { src: "/projects/Canvas/ClientShared/client_kids_play_area_1.jpg", caption: "Kids Play Area & Landscaped Community Park" }
       ]
     },
     highlights: [
@@ -1169,7 +1192,7 @@ export const projectsData = {
       subtitle: "Just 1.5 km from Trichy International Airport with 24/7 metro water!",
       condition: "Attractive plot price of ₹3,400/Sq.ft. Only 38 plots available.",
       tag: "Limited Inventory",
-      image: "/projects/the-residency/DJI_20260922111103_0081_D-500x500.jpg.webp"
+      image: "/projects/Canvas/supremee_about.png"
     },
     salientFeatures: [
       {
@@ -1347,15 +1370,17 @@ export const projectsData = {
       logo: "/2projectLogoGSQuer.png",
       heroBanner: "/projects/banners/Desktop-Size-Nandana.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Nandana.jpg",
-      aboutImage: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG",
+      aboutImage: "/projects/Canvas/nandana_about.png",
+      aboutImageSecondary: "/projects/Canvas/ClientShared/client_township_skyline_aerial.jpg",
+      enquiryImage: "/projects/Canvas/nandana_enquiry.png",
+      enquiryImageSecondary: "/projects/Canvas/ClientShared/client_park_avenue_aerial.png",
       layoutPlan: "/projects/artistic-enclave/layout-plan.webp",
       brochure: "/projects/artistic-enclave/brochure.pdf",
       gallery: [
-        { src: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG", caption: "51-Acre Plotted Community Panoramic View" },
-        { src: "/projects/vaigai-crest/DJI_20251218113935_0148_D.JPG", caption: "Well-Laid Internal Roads & Green Avenues" },
-        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Ready-to-Construct Residential Plots" },
-        { src: "/projects/artistic-enclave/site_2_web.jpg", caption: "Secured Gated Community Layout & Parks" },
-        { src: "/projects/artistic-enclave/site_3_web.jpg", caption: "Wide Bitumen Roads & Street Lighting" }
+        { src: "/projects/Canvas/ClientShared/client_township_skyline_aerial.jpg", caption: "51-Acre Plotted Community Panoramic View" },
+        { src: "/projects/Canvas/ClientShared/client_park_avenue_aerial.png", caption: "Well-Laid Internal Roads & Green Avenues" },
+        { src: "/projects/Canvas/ClientShared/client_kids_play_area_2.jpg", caption: "Landscaped Community Park & Kids Play Area" },
+        { src: "/projects/Canvas/ClientShared/client_township_roads_aerial.jpg", caption: "Wide Bitumen Roads & Demarcated Villa Plots" }
       ]
     },
     highlights: [
@@ -1405,7 +1430,7 @@ export const projectsData = {
       subtitle: "51-Acre mega secured layout at just ₹799/Sq.ft.!",
       condition: "Attractive value offer. 100% DTCP approved with 1 year free maintenance.",
       tag: "Best Price Deal",
-      image: "/projects/vaigai-crest/DJI_20251218113917_0147_D.JPG"
+      image: "/projects/Canvas/nandana_about.png"
     },
     salientFeatures: [
       {
@@ -1544,15 +1569,17 @@ export const projectsData = {
       logo: "/2projectLogoGSQuer.png",
       heroBanner: "/projects/banners/Desktop-Size-Pearl-County.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Pearl-County.jpg",
-      aboutImage: "/projects/artistic-enclave/site_1_web.jpg",
+      aboutImage: "/projects/Canvas/pearl_about.png",
+      aboutImageSecondary: "/projects/Canvas/ClientShared/client_plotted_blocks_aerial.jpg",
+      enquiryImage: "/projects/Canvas/pearl_enquiry.png",
+      enquiryImageSecondary: "/projects/Canvas/ClientShared/client_plotted_aerial_green.jpg",
       layoutPlan: "/projects/artistic-enclave/layout-plan.webp",
       brochure: "/projects/artistic-enclave/brochure.pdf",
       gallery: [
-        { src: "/projects/artistic-enclave/site_1_web.jpg", caption: "Aerial View of Secured Plotted Community" },
-        { src: "/projects/artistic-enclave/site_2_web.jpg", caption: "Demarcated Residential Plots & Green Parks" },
-        { src: "/projects/artistic-enclave/site_3_web.jpg", caption: "Wide Internal Bitumen Roads & Avenues" },
-        { src: "/projects/vaigai-crest/DJI_20251218114230_0152_D.JPG", caption: "Ready-to-Build Villa Plots & Infrastructure" },
-        { src: "/projects/golden-acre/golden-siteview-2.jpg", caption: "Planned Township Layout & Streetlights" }
+        { src: "/projects/Canvas/ClientShared/client_plotted_blocks_aerial.jpg", caption: "Aerial View of Secured Plotted Community" },
+        { src: "/projects/Canvas/ClientShared/client_plotted_aerial_green.jpg", caption: "Demarcated Residential Plots & Green Avenues" },
+        { src: "/projects/Canvas/ClientShared/client_kids_play_area_1.jpg", caption: "Landscaped Parks & Children Play Amenities" },
+        { src: "/projects/Canvas/ClientShared/client_avenue_road_flags.jpg", caption: "Wide Internal Bitumen Roads & Streetlights" }
       ]
     },
     highlights: [
@@ -1602,7 +1629,7 @@ export const projectsData = {
       subtitle: "Unmatched price for prime DTCP villa plots with 20 amenities opposite St. Ann's School!",
       condition: "Attractive plot price of ₹8.9 Lakhs/Cent. Fast-moving plots, book early.",
       tag: "Best Value Deal",
-      image: "/projects/artistic-enclave/site_1_web.jpg"
+      image: "/projects/Canvas/pearl_about.png"
     },
     salientFeatures: [
       {
@@ -1701,6 +1728,7 @@ export const projectsData = {
   "the-residency": {
     id: "the-residency",
     slug: "the-residency",
+    gtmId: "GTM-NDPRN3D2",
     template: 2,
     aliases: ["g-square-the-residency", "residency"],
     name: "G Square The Residency",
@@ -1743,6 +1771,9 @@ export const projectsData = {
       heroBanner: "/projects/banners/Desktop-Size-Residency.jpg",
       mobileBanner: "/projects/banners/Mobile-Size-Residency.jpg",
       aboutImage: "/projects/the-residency/DJI_20260918170158_0049_D-500x500.jpg.webp",
+      aboutImageSecondary: "/projects/the-residency/DJI_20260918170024_0048_D-500x500.jpg.webp",
+      enquiryImage: "/projects/Canvas/residency_enquiry.png",
+      enquiryImageSecondary: "/projects/the-residency/DJI_20261003142417_0180_D-500x500.jpg.webp",
       layoutPlan: "/projects/the-residency/DJI_20260918170024_0048_D-500x500.jpg.webp",
       brochure: "/projects/the-residency/brochure.pdf",
       gallery: [

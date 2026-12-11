@@ -51,7 +51,7 @@ function copyPublicAsset(relWebPath, targetRoot) {
 function collectProjectAssets(project) {
   const paths = new Set(SHARED_PUBLIC_FILES);
   const a = project.assets || {};
-  for (const key of ['logo', 'heroBanner', 'mobileBanner', 'aboutImage', 'layoutPlan', 'brochure', 'flyerFull']) {
+  for (const key of ['logo', 'heroBanner', 'mobileBanner', 'aboutImage', 'aboutImageSecondary', 'enquiryImage', 'enquiryImageSecondary', 'layoutPlan', 'brochure', 'flyerFull']) {
     if (a[key]) paths.add(a[key]);
   }
   if (Array.isArray(a.gallery)) {

@@ -20,6 +20,7 @@ import GSquareFloatingBar from '../components/gsquare/GSquareFloatingBar';
 import GSquareFloatingWhatsApp from '../components/gsquare/GSquareFloatingWhatsApp';
 import GSquareModal from '../components/gsquare/GSquareModal';
 import Template2LandingPage from '../components/template2/Template2LandingPage';
+import { injectProjectGtm } from '../utils/gtm';
 
 const GSquareLandingPage = ({ forcedSlug }) => {
   const params = useParams();
@@ -37,6 +38,7 @@ const GSquareLandingPage = ({ forcedSlug }) => {
 
   useEffect(() => {
     if (project) {
+      injectProjectGtm(project.gtmId);
       document.title = `${project.name} | ${project.approval} Plots in ${project.city}`;
       const metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) {

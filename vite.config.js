@@ -15,6 +15,23 @@ function escapeAttr(str = '') {
     .replace(/>/g, '&gt;');
 }
 
+function injectProjectGtmHtml(html, gtmId) {
+  if (!gtmId) return html;
+  const safeId = escapeAttr(gtmId);
+  const headScript = `
+    <!-- Project Google Tag Manager (${safeId}) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=${safeId}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>`;
+  const bodyNoscript = `\n    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${safeId}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`;
+  return html
+    .replace('</head>', `${headScript}\n  </head>`)
+    .replace('<body>', `<body>${bodyNoscript}`);
+}
+
 function perProjectMetaPlugin() {
   return {
     name: 'per-project-meta-html',
@@ -41,12 +58,13 @@ function perProjectMetaPlugin() {
     <meta name="twitter:description" content="${escapeAttr(desc)}" />
     <meta name="twitter:image" content="${escapeAttr(imagePath)}" />`;
 
-        const customHtml = baseHtml
+        let customHtml = baseHtml
           .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeAttr(title)}</title>`)
           .replace(
             /<meta name="description" content="[^"]*"\s*\/>/,
             `<meta name="description" content="${escapeAttr(desc)}" />${ogTags}`
           );
+        customHtml = injectProjectGtmHtml(customHtml, project.gtmId);
 
         fs.writeFileSync(indexHtmlPath, customHtml, 'utf-8');
         console.log(`[per-project-meta-html] Updated standalone dist/index.html for ${standaloneSlug}.`);
@@ -78,12 +96,13 @@ function perProjectMetaPlugin() {
 
         for (const s of new Set(slugs)) {
           const pageUrl = `${SITE_URL}/${s}`;
-          const customHtml = baseHtml
+          let customHtml = baseHtml
             .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeAttr(title)}</title>`)
             .replace(
               /<meta name="description" content="[^"]*"\s*\/>/,
               `<meta name="description" content="${escapeAttr(desc)}" />\n    <meta property="og:url" content="${escapeAttr(pageUrl)}" />${ogTags}`
             );
+          customHtml = injectProjectGtmHtml(customHtml, project.gtmId);
 
           const targetDir = path.join(distDir, s);
           fs.mkdirSync(targetDir, { recursive: true });

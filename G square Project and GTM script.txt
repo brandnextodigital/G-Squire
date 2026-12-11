@@ -1,0 +1,58 @@
+1. G Square Blue Hills: 
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NR87L7GH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>  
+
+2. G Square Artistic Enclave:  
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W484G3V5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script> 
+
+3. G Square Temple View Square:
+
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T9KK6G6D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script> 
+
+4.G Square Vaigai Crest:
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N3T4WMHM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script> 
+
+5.G Square Golden Acre:
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M8SDVNHS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+6.G Square Supremee:
+
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P2RR5G7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+7. G square The Residency: 
+
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NDPRN3D2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>

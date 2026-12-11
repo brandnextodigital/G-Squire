@@ -32,7 +32,7 @@ const AboutUs = ({ project }) => {
     const zoomImg = 1.1 + scrollProgress * 0.15;
 
     const aboutImg1 = project?.assets?.aboutImage || project?.assets?.gallery?.[0]?.src || '/projects/artistic-enclave/site_1_web.jpg';
-    const aboutImg2 = project?.assets?.gallery?.[1]?.src || '/projects/artistic-enclave/site_2_web.jpg';
+    const aboutImg2 = project?.assets?.aboutImageSecondary || project?.assets?.gallery?.[1]?.src || '/projects/artistic-enclave/site_2_web.jpg';
 
     const features = [
         { label: "Project", value: project?.name || "G Square Artistic Enclave" },
@@ -59,7 +59,7 @@ const AboutUs = ({ project }) => {
                                 <img 
                                     src={aboutImg2} 
                                     alt={`${project?.name} Community`} 
-                                    className="w-full h-full object-cover transition-transform duration-500 ease-out will-change-transform"
+                                    className="w-full h-full object-cover brightness-[1.12] contrast-[1.06] saturate-[1.15] transition-transform duration-500 ease-out will-change-transform"
                                     style={{ 
                                         transform: `scale(${zoomImg + 0.1}) translate(${innerMoveX_Back}px, ${innerMoveY_Back}px)` 
                                     }}
@@ -71,7 +71,7 @@ const AboutUs = ({ project }) => {
                                 <img 
                                     src={aboutImg1} 
                                     alt="Luxury Villa Design" 
-                                    className="w-full h-full object-cover transition-transform duration-500 ease-out will-change-transform"
+                                    className="w-full h-full object-cover brightness-[1.12] contrast-[1.06] saturate-[1.15] transition-transform duration-500 ease-out will-change-transform"
                                     style={{ 
                                         transform: `scale(${zoomImg + 0.15}) translate(${innerMoveX_Front}px, ${innerMoveY_Front}px)` 
                                     }}

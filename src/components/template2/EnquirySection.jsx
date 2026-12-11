@@ -37,8 +37,8 @@ const EnquirySection = ({ project }) => {
     const innerMoveY_Front = 30 - scrollProgress * 60;
     const zoomImg = 1.1 + scrollProgress * 0.15;
 
-    const img1 = project?.assets?.aboutImage || project?.assets?.gallery?.[0]?.src || '/projects/artistic-enclave/site_1_web.jpg';
-    const img2 = project?.assets?.gallery?.[1]?.src || '/projects/artistic-enclave/site_2_web.jpg';
+    const img1 = project?.assets?.enquiryImage || project?.assets?.aboutImage || project?.assets?.gallery?.[0]?.src || '/projects/artistic-enclave/site_1_web.jpg';
+    const img2 = project?.assets?.enquiryImageSecondary || project?.assets?.gallery?.[1]?.src || '/projects/artistic-enclave/site_2_web.jpg';
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -85,7 +85,7 @@ const EnquirySection = ({ project }) => {
                                 <img 
                                     src={img2} 
                                     alt="Township Entrance" 
-                                    className="w-full h-full object-cover transition-transform duration-500 ease-out will-change-transform"
+                                    className="w-full h-full object-cover brightness-[1.12] contrast-[1.06] saturate-[1.15] transition-transform duration-500 ease-out will-change-transform"
                                     style={{ 
                                         transform: `scale(${zoomImg + 0.1}) translate(${innerMoveX_Back}px, ${innerMoveY_Back}px)` 
                                     }}
@@ -97,7 +97,7 @@ const EnquirySection = ({ project }) => {
                                 <img 
                                     src={img1} 
                                     alt="Villa Living" 
-                                    className="w-full h-full object-cover transition-transform duration-500 ease-out will-change-transform"
+                                    className="w-full h-full object-cover brightness-[1.12] contrast-[1.06] saturate-[1.15] transition-transform duration-500 ease-out will-change-transform"
                                     style={{ 
                                         transform: `scale(${zoomImg + 0.15}) translate(${innerMoveX_Front}px, ${innerMoveY_Front}px)` 
                                     }}
